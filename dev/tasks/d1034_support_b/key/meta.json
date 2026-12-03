@@ -1,0 +1,20 @@
+{
+ "id": "d1034_support_b",
+ "world": 1034,
+ "split": "dev",
+ "family": "support_b",
+ "title": "Support queue B",
+ "tests": "Tickets answered from what really happened: parcels never taken, failed refunds, lines marked sent, add-on charges, delivery dates per parcel.",
+ "track": "support",
+ "store": "Synthetic store: Home textiles brand selling bedding and bath in the US, on Central time, selling in USD.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "home_textiles",
+ "export_at": "2026-12-01T11:20:00+00:00",
+ "orders": 25107,
+ "draw": "natural",
+ "trap_blind_answer": {},
+ "trap_blind_passes": null,
+ "control": false,
+ "mechanisms_moving_answer": []
+}

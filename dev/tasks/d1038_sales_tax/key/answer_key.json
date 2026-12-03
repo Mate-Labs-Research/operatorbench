@@ -1,0 +1,24 @@
+{
+ "fields": [
+  {
+   "name": "sales_tax_tx",
+   "type": "money",
+   "truth": 1826.01
+  },
+  {
+   "name": "sales_tax_il",
+   "type": "money",
+   "truth": 440.36
+  },
+  {
+   "name": "sales_tax_other_states",
+   "type": "money",
+   "truth": 0.0
+  },
+  {
+   "name": "sales_tax_total",
+   "type": "money",
+   "truth": 2266.37
+  }
+ ]
+}

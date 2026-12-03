@@ -1,0 +1,32 @@
+{
+ "id": "d1038_payout_reconciliation",
+ "world": 1038,
+ "split": "dev",
+ "family": "payout_reconciliation",
+ "title": "Card payouts that landed in August 2026",
+ "tests": "Payouts by the day they landed; a rejected payout's sales reach the bank inside a later payout; payouts carry the previous month's sales; dispute fees sit apart from disputed amounts.",
+ "track": "finance",
+ "store": "Synthetic store: Pet supplies brand in the US, on Pacific time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "pet",
+ "export_at": "2026-11-30T16:27:00+00:00",
+ "orders": 25735,
+ "draw": "natural",
+ "trap_blind_answer": {
+  "deposited": 125978.77,
+  "card_sales_from_month_orders": 150720.23,
+  "card_sales_from_earlier_orders": 0.0,
+  "processing_fees": 5119.81,
+  "refunds": 19523.78,
+  "chargebacks": 22.87
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "payout_sent",
+  "payout_month",
+  "dispute_fee"
+ ]
+}

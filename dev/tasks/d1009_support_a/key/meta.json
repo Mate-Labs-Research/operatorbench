@@ -1,0 +1,20 @@
+{
+ "id": "d1009_support_a",
+ "world": 1009,
+ "split": "dev",
+ "family": "support_a",
+ "title": "Support queue A",
+ "tests": "Tickets answered from what really happened: parcels never taken, failed refunds, lines marked sent, add-on charges, delivery dates per parcel.",
+ "track": "support",
+ "store": "Synthetic store: Baby and nursery brand in the US, on Central time, selling in USD; runs returns through a portal that keeps a $7.50 fee on refunds to card; authorizes cards at checkout and captures them when orders ship.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "baby",
+ "export_at": "2026-12-01T17:50:00+00:00",
+ "orders": 17565,
+ "draw": "natural",
+ "trap_blind_answer": {},
+ "trap_blind_passes": null,
+ "control": false,
+ "mechanisms_moving_answer": []
+}

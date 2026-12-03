@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "name": "hi10_new_customers",
+   "type": "int",
+   "truth": 1710
+  },
+  {
+   "name": "hi10_avg_basket",
+   "type": "money",
+   "truth": 141.09
+  },
+  {
+   "name": "hi10_discount_total",
+   "type": "money",
+   "truth": 29154.42
+  },
+  {
+   "name": "hi10_repeat_60d_pct",
+   "type": "percent",
+   "truth": 16.78
+  },
+  {
+   "name": "start25_new_customers",
+   "type": "int",
+   "truth": 1325
+  },
+  {
+   "name": "start25_avg_basket",
+   "type": "money",
+   "truth": 155.25
+  },
+  {
+   "name": "start25_discount_total",
+   "type": "money",
+   "truth": 35258.5
+  },
+  {
+   "name": "start25_repeat_60d_pct",
+   "type": "percent",
+   "truth": 16.75
+  }
+ ]
+}

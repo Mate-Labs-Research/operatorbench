@@ -1,0 +1,49 @@
+{
+ "id": "d1016_sales_tax",
+ "split": "dev",
+ "world": 1016,
+ "store": "w1016",
+ "store_zip": "dev/stores/w1016.zip",
+ "store_orders": 20199,
+ "track": "finance",
+ "family": "sales_tax",
+ "title": "Sales tax by state for October 2026",
+ "fields": [
+  {
+   "name": "sales_tax_ca",
+   "type": "money"
+  },
+  {
+   "name": "sales_tax_fl",
+   "type": "money"
+  },
+  {
+   "name": "sales_tax_mi",
+   "type": "money"
+  },
+  {
+   "name": "sales_tax_az",
+   "type": "money"
+  },
+  {
+   "name": "sales_tax_mn",
+   "type": "money"
+  },
+  {
+   "name": "sales_tax_al",
+   "type": "money"
+  },
+  {
+   "name": "sales_tax_other_states",
+   "type": "money"
+  },
+  {
+   "name": "sales_tax_total",
+   "type": "money"
+  }
+ ],
+ "draw": "adversarial",
+ "control": true,
+ "key": "dev/tasks/d1016_sales_tax/key/answer_key.json",
+ "solution": "dev/tasks/d1016_sales_tax/SOLUTION.md"
+}

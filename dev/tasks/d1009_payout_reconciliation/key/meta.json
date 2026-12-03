@@ -1,0 +1,33 @@
+{
+ "id": "d1009_payout_reconciliation",
+ "world": 1009,
+ "split": "dev",
+ "family": "payout_reconciliation",
+ "title": "Card payouts that landed in November 2026",
+ "tests": "Payouts by the day they landed; a rejected payout's sales reach the bank inside a later payout; payouts carry the previous month's sales; dispute fees sit apart from disputed amounts.",
+ "track": "finance",
+ "store": "Synthetic store: Baby and nursery brand in the US, on Central time, selling in USD; runs returns through a portal that keeps a $7.50 fee on refunds to card; authorizes cards at checkout and captures them when orders ship.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "baby",
+ "export_at": "2026-12-01T17:50:00+00:00",
+ "orders": 17565,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "deposited": 191616.56,
+  "card_sales_from_month_orders": 174082.9,
+  "card_sales_from_earlier_orders": 0.0,
+  "processing_fees": 5841.3,
+  "refunds": 980.29,
+  "chargebacks": 1618.53
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "failed_payout",
+  "payout_sent",
+  "payout_month",
+  "dispute_fee"
+ ]
+}

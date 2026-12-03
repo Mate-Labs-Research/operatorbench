@@ -1,0 +1,84 @@
+{
+ "fields": [
+  {
+   "name": "t1_can_return",
+   "type": "string",
+   "truth": "no"
+  },
+  {
+   "name": "t1_refund_to_payment",
+   "type": "money",
+   "truth": 0.0
+  },
+  {
+   "name": "t1_store_credit_option",
+   "type": "money",
+   "truth": 0.0
+  },
+  {
+   "name": "t2_net_spend_12m",
+   "type": "money",
+   "truth": 271.84
+  },
+  {
+   "name": "t2_qualifies_for_vip",
+   "type": "string",
+   "truth": "yes"
+  },
+  {
+   "name": "t3_successful_charges",
+   "type": "int",
+   "truth": 2
+  },
+  {
+   "name": "t3_total_charged",
+   "type": "money",
+   "truth": 229.77
+  },
+  {
+   "name": "t3_other_charge_was_for",
+   "type": "string",
+   "truth": "Alpine Quilted Blanket - Bundle Vintage Wash New Premium"
+  },
+  {
+   "name": "t4_carrier_took_parcel",
+   "type": "string",
+   "truth": "yes"
+  },
+  {
+   "name": "t4_already_sent_again",
+   "type": "string",
+   "truth": "none"
+  },
+  {
+   "name": "t5_paid_back_to_payment",
+   "type": "money",
+   "truth": 47.39
+  },
+  {
+   "name": "t5_store_credit_issued",
+   "type": "money",
+   "truth": 0.0
+  },
+  {
+   "name": "t5_still_owed",
+   "type": "money",
+   "truth": 0.0
+  },
+  {
+   "name": "t6_item_left_warehouse",
+   "type": "string",
+   "truth": "yes"
+  },
+  {
+   "name": "t6_already_refunded",
+   "type": "money",
+   "truth": 0.0
+  },
+  {
+   "name": "t6_refund_due_now",
+   "type": "money",
+   "truth": 0.0
+  }
+ ]
+}

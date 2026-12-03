@@ -1,0 +1,20 @@
+{
+ "id": "d1014_support_a",
+ "world": 1014,
+ "split": "dev",
+ "family": "support_a",
+ "title": "Support queue A",
+ "tests": "Tickets answered from what really happened: parcels never taken, failed refunds, lines marked sent, add-on charges, delivery dates per parcel.",
+ "track": "support",
+ "store": "Synthetic store: Home and garden retailer in the US, on Mountain time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "garden",
+ "export_at": "2026-12-01T02:33:00+00:00",
+ "orders": 21023,
+ "draw": "natural",
+ "trap_blind_answer": {},
+ "trap_blind_passes": null,
+ "control": false,
+ "mechanisms_moving_answer": []
+}

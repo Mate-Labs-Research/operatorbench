@@ -1,0 +1,33 @@
+{
+ "id": "d1024_monthly_close",
+ "world": 1024,
+ "split": "dev",
+ "family": "monthly_close",
+ "title": "Sales summary for August 2026",
+ "tests": "Paid sales, products only, returns by the date money really went back.",
+ "track": "finance",
+ "store": "Synthetic store: Loose-leaf tea brand in the US, on Arizona time, selling in USD; runs returns through a portal that keeps a $7.50 fee on refunds to card; authorizes cards at checkout and captures them when orders ship.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "tea",
+ "export_at": "2026-12-02T07:11:00+00:00",
+ "orders": 7141,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "orders": 786,
+  "gross_sales": 95449.36,
+  "discounts": 17962.59,
+  "returns": 989.83,
+  "net_sales": 76496.94,
+  "shipping": 3124.15,
+  "gift_card_sales": 975.0
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "kept_refund",
+  "return_status",
+  "paid_status"
+ ]
+}

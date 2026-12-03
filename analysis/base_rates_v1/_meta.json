@@ -1,0 +1,11 @@
+{
+ "stores_in_list": 538,
+ "stores_with_orders": 536,
+ "stores_100plus": 492,
+ "orders": 9070016,
+ "orders_nontest": 9067576,
+ "m6_stores_eligible": 458,
+ "m12_sample_stores": 40,
+ "m12_sample_orders": 1614822,
+ "m12_sample_customers": 1330516
+}

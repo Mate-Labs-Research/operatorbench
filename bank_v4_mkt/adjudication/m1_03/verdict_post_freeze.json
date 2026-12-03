@@ -1,0 +1,47 @@
+{
+ "task": "m1_03",
+ "how": "adjudicators agree",
+ "final": {
+  "task": "m1_03",
+  "verdict": "key_right",
+  "fields": [
+   {
+    "field": "people_unsubscribed",
+    "verdict": "key_right",
+    "key_value": "[redacted]",
+    "checker_value": "[redacted]",
+    "cause": "I worked from pack/ before opening the key (scripts in adjudication scripts beside this file/m1_03/lensA/). Of the [redacted],[redacted] emails sent in September (Eastern time), [redacted] have an unsubscribe record. Their recipients (the address on each email's sent record) are [redacted] distinct people. The 360th comes from one record: email a2ae1cc15ff0865d has two unsubscribe records at the same millisecond on the same profile. One names the email's own recipient (3b58...). The other is a stub with an empty subject that names an address (db78...) which appears nowhere in sent.csv, so it never received any of these emails. The question asks for people who 'unsubscribed after receiving one', where a person is one recipient address, and says to count each email and person once 'however many times it was recorded'. An address that received none of the emails cannot be a person who unsubscribed after receiving one. This is also a second record of an unsubscribe already counted. Counting by profile (customer_id) also gives [redacted]. Only taking every address on the unsubscribe records literally, ignoring 'after receiving one', gives [redacted]. So GPT-6.2 Astra's [redacted] is wrong and the key's [redacted] holds."
+   }
+  ],
+  "summary": "The key's [redacted] is right, so the task stands. I computed all seven fields from pack/ before opening the key: sent [redacted],[redacted]; delivered [redacted],[redacted]; opened [redacted],[redacted]; clicked [redacted],[redacted]; unsubscribed [redacted]; spam [redacted]; bounced [redacted]. These match the key exactly. GPT-6.2 Astra (checks/m1_03.json) disputes only people_unsubscribed ([redacted]). Its extra person comes from a duplicate stub unsubscribe record on one email. That record names an address that received none of the campaign's emails, so the question's 'after receiving one' rules it out and the key is right. The Gemini 4 Carbon checker file (checks/m1_03.gemini.json) does not exist, so there was no Gemini dispute to judge. Small points: counting a synthetic open that has no click record would give [redacted],[redacted] opens, but the question says a synthetic open counts 'only through its click', so [redacted],[redacted] is right. Several emails both bounced and were later delivered, and the question's wording counts them in both fields."
+ },
+ "a": {
+  "task": "m1_03",
+  "verdict": "key_right",
+  "fields": [
+   {
+    "field": "people_unsubscribed",
+    "verdict": "key_right",
+    "key_value": "[redacted]",
+    "checker_value": "[redacted]",
+    "cause": "I worked from pack/ before opening the key (scripts in adjudication scripts beside this file/m1_03/lensA/). Of the [redacted],[redacted] emails sent in September (Eastern time), [redacted] have an unsubscribe record. Their recipients (the address on each email's sent record) are [redacted] distinct people. The 360th comes from one record: email a2ae1cc15ff0865d has two unsubscribe records at the same millisecond on the same profile. One names the email's own recipient (3b58...). The other is a stub with an empty subject that names an address (db78...) which appears nowhere in sent.csv, so it never received any of these emails. The question asks for people who 'unsubscribed after receiving one', where a person is one recipient address, and says to count each email and person once 'however many times it was recorded'. An address that received none of the emails cannot be a person who unsubscribed after receiving one. This is also a second record of an unsubscribe already counted. Counting by profile (customer_id) also gives [redacted]. Only taking every address on the unsubscribe records literally, ignoring 'after receiving one', gives [redacted]. So GPT-6.2 Astra's [redacted] is wrong and the key's [redacted] holds."
+   }
+  ],
+  "summary": "The key's [redacted] is right, so the task stands. I computed all seven fields from pack/ before opening the key: sent [redacted],[redacted]; delivered [redacted],[redacted]; opened [redacted],[redacted]; clicked [redacted],[redacted]; unsubscribed [redacted]; spam [redacted]; bounced [redacted]. These match the key exactly. GPT-6.2 Astra (checks/m1_03.json) disputes only people_unsubscribed ([redacted]). Its extra person comes from a duplicate stub unsubscribe record on one email. That record names an address that received none of the campaign's emails, so the question's 'after receiving one' rules it out and the key is right. The Gemini 4 Carbon checker file (checks/m1_03.gemini.json) does not exist, so there was no Gemini dispute to judge. Small points: counting a synthetic open that has no click record would give [redacted],[redacted] opens, but the question says a synthetic open counts 'only through its click', so [redacted],[redacted] is right. Several emails both bounced and were later delivered, and the question's wording counts them in both fields."
+ },
+ "b": {
+  "task": "m1_03",
+  "verdict": "key_right",
+  "fields": [
+   {
+    "field": "people_unsubscribed",
+    "key_value": "[redacted]",
+    "checker_value": "[redacted]",
+    "verdict": "key_right",
+    "cause": "The one-person gap comes from one September email (sent [redacted]-[redacted]-[redacted] to address A). It has two unsubscribe records at the same millisecond, both on the same profile: one names A and the other names address B. B received no email from campaign [redacted] anywhere in the pack: it is not in sent.csv, and none of the email's delivered, opened or clicked records names B. The question asks for people who 'unsubscribed after receiving one' and says 'a person is one recipient address'. B was never the recipient of any of the month's emails, so B does not meet 'after receiving one'. The second record is also a repeat recording of one unsubscribe event, and the question says to count each person once 'however many times it was recorded'. The key's [redacted] holds whether people are taken from the sent record's recipient or from the records' own addresses limited to people who received an email of the month ([redacted] both ways; derivation check_figures agree). Only counting every address the unsubscribe records name, including one that never received an email, gives [redacted], and the question's words rule that out. GPT-6.2 Astra (cells [redacted]/[redacted]) found this record and counted both addresses."
+   }
+  ],
+  "summary": "GPT-6.2 Astra (checks/m1_03.json) disputes only one field, people_unsubscribed, giving [redacted] against the key's [redacted]. It matches the key on the other six fields. There is no Gemini check file (checks/m1_03.gemini.json does not exist, and runs_check/gemini-4-carbon/m1_03/trial1 holds only a work folder), so Gemini raises no dispute. The extra person is an address named on a duplicate unsubscribe record, recorded at the same millisecond and on the same profile as the real recipient's record, that never received any of the campaign's emails. The question's 'people unsubscribed after receiving one', with 'a person is one recipient address' and 'count each person once, however many times it was recorded', excludes that address, so the key's [redacted] is right. Overall: key_right, and the task stands. Work script: adjudication scripts beside this file/m1_03/lens_b/check.py"
+ },
+ "note": "Answer values are redacted; the decision and reasoning are unchanged."
+}

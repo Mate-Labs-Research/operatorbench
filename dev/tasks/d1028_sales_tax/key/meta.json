@@ -1,0 +1,32 @@
+{
+ "id": "d1028_sales_tax",
+ "world": 1028,
+ "split": "dev",
+ "family": "sales_tax",
+ "title": "Sales tax by state for November 2026",
+ "tests": "Tax customers really paid, by shipping state, less tax really given back.",
+ "track": "finance",
+ "store": "Synthetic store: Candles and home fragrance brand in the US, on Central time, selling in USD.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "candles",
+ "export_at": "2026-12-01T10:09:00+00:00",
+ "orders": 19686,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "sales_tax_tx": 4150.43,
+  "sales_tax_fl": 3711.32,
+  "sales_tax_ca": 3224.81,
+  "sales_tax_il": 1736.9,
+  "sales_tax_pa": 1701.21,
+  "sales_tax_nc": 1472.67,
+  "sales_tax_other_states": 6508.81,
+  "sales_tax_total": 22506.15
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "addon",
+  "store_time"
+ ]
+}

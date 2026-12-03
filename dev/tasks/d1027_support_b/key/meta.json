@@ -1,0 +1,20 @@
+{
+ "id": "d1027_support_b",
+ "world": 1027,
+ "split": "dev",
+ "family": "support_b",
+ "title": "Support queue B",
+ "tests": "Tickets answered from what really happened: parcels never taken, failed refunds, lines marked sent, add-on charges, delivery dates per parcel.",
+ "track": "support",
+ "store": "Synthetic store: Baby and nursery brand in the US, on Mountain time, selling in USD.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "baby",
+ "export_at": "2026-12-01T23:11:00+00:00",
+ "orders": 8322,
+ "draw": "natural",
+ "trap_blind_answer": {},
+ "trap_blind_passes": null,
+ "control": false,
+ "mechanisms_moving_answer": []
+}

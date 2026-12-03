@@ -1,0 +1,36 @@
+{
+ "id": "d1002_monthly_close",
+ "world": 1002,
+ "split": "dev",
+ "family": "monthly_close",
+ "title": "Sales summary for July 2026",
+ "tests": "Paid sales, products only, returns by the date money really went back.",
+ "track": "finance",
+ "store": "Synthetic store: Pet supplies brand in the US, on Arizona time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "pet",
+ "export_at": "2026-12-01T05:43:00+00:00",
+ "orders": 23837,
+ "draw": "natural",
+ "trap_blind_answer": {
+  "orders": 2818,
+  "gross_sales": 154663.45,
+  "discounts": 34614.1,
+  "returns": 1976.38,
+  "net_sales": 118072.97,
+  "shipping": 12362.83,
+  "gift_card_sales": 125.0
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "failed_refund",
+  "store_time",
+  "cancel_refund",
+  "kept_refund",
+  "return_status",
+  "no_feed",
+  "paid_status"
+ ]
+}

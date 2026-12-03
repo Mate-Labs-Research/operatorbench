@@ -1,0 +1,28 @@
+{
+ "id": "d1032_effective_fee_rate",
+ "world": 1032,
+ "split": "dev",
+ "family": "effective_fee_rate",
+ "title": "What card payments cost us in October 2026",
+ "tests": "Card charges by the day the card was charged; card processor only; cross-border and in-person rates; fees are not returned on refunds.",
+ "track": "finance",
+ "store": "Synthetic store: Home and garden retailer in the US, on Pacific time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "garden",
+ "export_at": "2026-11-30T16:48:00+00:00",
+ "orders": 23498,
+ "draw": "natural",
+ "trap_blind_answer": {
+  "card_charges": 371530.57,
+  "processing_fees": 11894.48,
+  "effective_rate_pct": 3.2,
+  "card_charges_shipped_abroad": 241.82
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "payout_sent"
+ ]
+}

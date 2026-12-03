@@ -1,0 +1,35 @@
+{
+ "id": "d1038_welcome_codes",
+ "world": 1038,
+ "split": "dev",
+ "family": "welcome_codes",
+ "title": "Which welcome code brings in better customers",
+ "tests": "Checkout basket without add-ons accepted after payment; first paid order across all history.",
+ "track": "customers",
+ "store": "Synthetic store: Pet supplies brand in the US, on Pacific time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "pet",
+ "export_at": "2026-11-30T16:27:00+00:00",
+ "orders": 25735,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "newbie15_new_customers": 843,
+  "newbie15_avg_basket": 54.76,
+  "newbie15_discount_total": 9544.11,
+  "newbie15_repeat_60d_pct": 70.82,
+  "hi15_new_customers": 387,
+  "hi15_avg_basket": 99.43,
+  "hi15_discount_total": 7455.19,
+  "hi15_repeat_60d_pct": 72.09
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "addon",
+  "store_time",
+  "cancel_refund",
+  "no_feed",
+  "paid_status"
+ ]
+}

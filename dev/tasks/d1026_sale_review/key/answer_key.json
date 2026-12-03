@@ -1,0 +1,64 @@
+{
+ "fields": [
+  {
+   "name": "units_outerwear",
+   "type": "int",
+   "truth": 238
+  },
+  {
+   "name": "units_accessories",
+   "type": "int",
+   "truth": 909
+  },
+  {
+   "name": "units_pants",
+   "type": "int",
+   "truth": 242
+  },
+  {
+   "name": "units_no_product_type",
+   "type": "int",
+   "truth": 116
+  },
+  {
+   "name": "units_tops",
+   "type": "int",
+   "truth": 396
+  },
+  {
+   "name": "units_dresses",
+   "type": "int",
+   "truth": 145
+  },
+  {
+   "name": "sales_outerwear",
+   "type": "money",
+   "truth": 42609.12
+  },
+  {
+   "name": "sales_accessories",
+   "type": "money",
+   "truth": 38715.07
+  },
+  {
+   "name": "sales_pants",
+   "type": "money",
+   "truth": 25031.85
+  },
+  {
+   "name": "sales_no_product_type",
+   "type": "money",
+   "truth": 19530.0
+  },
+  {
+   "name": "sales_tops",
+   "type": "money",
+   "truth": 19410.98
+  },
+  {
+   "name": "sales_dresses",
+   "type": "money",
+   "truth": 14710.53
+  }
+ ]
+}

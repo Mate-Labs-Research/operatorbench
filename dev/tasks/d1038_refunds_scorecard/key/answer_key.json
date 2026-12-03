@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "name": "paid_orders",
+   "type": "int",
+   "truth": 8176
+  },
+  {
+   "name": "collected",
+   "type": "money",
+   "truth": 493070.48
+  },
+  {
+   "name": "refunded_to_payment",
+   "type": "money",
+   "truth": 36339.1
+  },
+  {
+   "name": "store_credit_issued",
+   "type": "money",
+   "truth": 2781.96
+  },
+  {
+   "name": "refund_rate_pct",
+   "type": "percent",
+   "truth": 7.93
+  },
+  {
+   "name": "store_credit_share_pct",
+   "type": "percent",
+   "truth": 7.11
+  }
+ ],
+ "readings": [
+  {
+   "name": "lenient",
+   "fields": {
+    "refunded_to_payment": 36419.48,
+    "store_credit_issued": 2701.58,
+    "store_credit_share_pct": 6.91
+   }
+  }
+ ]
+}

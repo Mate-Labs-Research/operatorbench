@@ -1,0 +1,38 @@
+{
+ "fields": [
+  {
+   "name": "sales_tax_tx",
+   "type": "money",
+   "truth": 3402.23
+  },
+  {
+   "name": "sales_tax_ga",
+   "type": "money",
+   "truth": 1115.23
+  },
+  {
+   "name": "sales_tax_nj",
+   "type": "money",
+   "truth": 1081.5
+  },
+  {
+   "name": "sales_tax_other_states",
+   "type": "money",
+   "truth": 0.0
+  },
+  {
+   "name": "sales_tax_total",
+   "type": "money",
+   "truth": 5598.96
+  }
+ ],
+ "readings": [
+  {
+   "name": "lenient",
+   "fields": {
+    "sales_tax_tx": 3408.75,
+    "sales_tax_total": 5605.48
+   }
+  }
+ ]
+}

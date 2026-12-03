@@ -1,0 +1,30 @@
+{
+ "id": "d1015_disputes_quarter",
+ "world": 1015,
+ "split": "dev",
+ "family": "disputes_quarter",
+ "title": "Disputes opened in this quarter so far (October 1, 2026 through now)",
+ "tests": "Dispute fees are kept even on won disputes; open disputes in two statuses; refunds that failed or were swaps do not make an order refunded; the store can lose twice.",
+ "track": "finance",
+ "store": "Synthetic store: Haircare brand in the US, on Arizona time, selling in USD; runs returns through a portal that keeps a $5.00 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "haircare",
+ "export_at": "2026-12-02T00:41:00+00:00",
+ "orders": 27582,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "disputes_opened": 41,
+  "disputes_lost": 11,
+  "lost_cost": 1402.66,
+  "disputes_still_open": 28,
+  "still_open_amount": 1858.29,
+  "refunded_before_dispute": 11,
+  "refunded_before_dispute_cost": 1172.09
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "dispute_fee"
+ ]
+}

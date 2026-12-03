@@ -1,0 +1,28 @@
+{
+ "id": "d1038_sales_tax",
+ "world": 1038,
+ "split": "dev",
+ "family": "sales_tax",
+ "title": "Sales tax by state for November 2026",
+ "tests": "Tax customers really paid, by shipping state, less tax really given back.",
+ "track": "finance",
+ "store": "Synthetic store: Pet supplies brand in the US, on Pacific time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "pet",
+ "export_at": "2026-11-30T16:27:00+00:00",
+ "orders": 25735,
+ "draw": "natural",
+ "trap_blind_answer": {
+  "sales_tax_tx": 1826.01,
+  "sales_tax_il": 442.13,
+  "sales_tax_other_states": 0.0,
+  "sales_tax_total": 2268.14
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "addon",
+  "store_time"
+ ]
+}

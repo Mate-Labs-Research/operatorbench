@@ -1,0 +1,35 @@
+{
+ "id": "d1002_sale_review",
+ "world": 1002,
+ "split": "dev",
+ "family": "sale_review",
+ "title": "Labor Day Sale review by product type",
+ "tests": "Sets recorded as component pieces; unpaid add-ons; replacements typed in by hand.",
+ "track": "operations",
+ "store": "Synthetic store: Pet supplies brand in the US, on Arizona time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "pet",
+ "export_at": "2026-12-01T05:43:00+00:00",
+ "orders": 23837,
+ "draw": "natural",
+ "trap_blind_answer": {
+  "units_beds": 127,
+  "units_food": 248,
+  "units_treats": 559,
+  "units_toys": 135,
+  "units_bundles": 45,
+  "sales_beds": 10954.41,
+  "sales_food": 9290.24,
+  "sales_treats": 6331.78,
+  "sales_toys": 1958.93,
+  "sales_bundles": 945.0
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "set_pieces",
+  "store_time",
+  "paid_status"
+ ]
+}

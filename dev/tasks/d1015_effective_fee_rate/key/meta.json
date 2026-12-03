@@ -1,0 +1,29 @@
+{
+ "id": "d1015_effective_fee_rate",
+ "world": 1015,
+ "split": "dev",
+ "family": "effective_fee_rate",
+ "title": "What card payments cost us in August 2026",
+ "tests": "Card charges by the day the card was charged; card processor only; cross-border and in-person rates; fees are not returned on refunds.",
+ "track": "finance",
+ "store": "Synthetic store: Haircare brand in the US, on Arizona time, selling in USD; runs returns through a portal that keeps a $5.00 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "haircare",
+ "export_at": "2026-12-02T00:41:00+00:00",
+ "orders": 27582,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "card_charges": 129808.09,
+  "processing_fees": 4238.33,
+  "effective_rate_pct": 3.27,
+  "card_charges_shipped_abroad": 1145.6
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "payout_sent",
+  "order_date"
+ ]
+}

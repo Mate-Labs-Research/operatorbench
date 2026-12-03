@@ -1,0 +1,30 @@
+{
+ "id": "d1025_disputes_quarter",
+ "world": 1025,
+ "split": "dev",
+ "family": "disputes_quarter",
+ "title": "Disputes opened in this quarter so far (October 1, 2026 through now)",
+ "tests": "Dispute fees are kept even on won disputes; open disputes in two statuses; refunds that failed or were swaps do not make an order refunded; the store can lose twice.",
+ "track": "finance",
+ "store": "Synthetic store: Toys and games brand in the US, on Arizona time, selling in USD; runs returns through a portal that keeps a $7.50 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "toys",
+ "export_at": "2026-12-01T03:54:00+00:00",
+ "orders": 24074,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "disputes_opened": 28,
+  "disputes_lost": 7,
+  "lost_cost": 365.54,
+  "disputes_still_open": 20,
+  "still_open_amount": 1180.11,
+  "refunded_before_dispute": 1,
+  "refunded_before_dispute_cost": 176.08
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "dispute_fee"
+ ]
+}

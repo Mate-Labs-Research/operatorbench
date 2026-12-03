@@ -1,0 +1,63 @@
+name: Key dispute
+description: You think a dev or preview task's answer key is wrong.
+title: "[key] <task id>: <field>"
+labels: ["key dispute"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for checking a key. Dev and preview tasks only: hidden test and real-store tasks are never published.
+        For a dev task, read its `SOLUTION.md` first. It shows which records move each field.
+  - type: input
+    id: task
+    attributes:
+      label: Task id
+      placeholder: d1019_monthly_close
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Kit version
+      description: From CITATION.cff or the release tag.
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: input
+    id: fields
+    attributes:
+      label: Disputed field or fields
+      placeholder: returns
+    validations:
+      required: true
+  - type: textarea
+    id: values
+    attributes:
+      label: The key's value and your value
+      placeholder: "Key: 5347.65. Mine: 5276.56."
+    validations:
+      required: true
+  - type: textarea
+    id: reading
+    attributes:
+      label: How you read the question
+      description: One or two sentences. Quote the words of the question that decide it.
+    validations:
+      required: true
+  - type: textarea
+    id: records
+    attributes:
+      label: The records that decide it
+      description: Order names, row ids, or a short script that reproduces your value.
+      render: python
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I read the task's SOLUTION.md (dev tasks).
+          required: true
+        - label: My value fails `python harness/grade.py` against the key, and the key's value passes.
+          required: false

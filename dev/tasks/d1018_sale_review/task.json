@@ -1,0 +1,49 @@
+{
+ "id": "d1018_sale_review",
+ "split": "dev",
+ "world": 1018,
+ "store": "w1018",
+ "store_zip": "dev/stores/w1018.zip",
+ "store_orders": 8283,
+ "track": "operations",
+ "family": "sale_review",
+ "title": "Memorial Day Sale review by product type",
+ "fields": [
+  {
+   "name": "units_cookware",
+   "type": "int"
+  },
+  {
+   "name": "units_knives",
+   "type": "int"
+  },
+  {
+   "name": "units_tools",
+   "type": "int"
+  },
+  {
+   "name": "units_sets",
+   "type": "int"
+  },
+  {
+   "name": "sales_cookware",
+   "type": "money"
+  },
+  {
+   "name": "sales_knives",
+   "type": "money"
+  },
+  {
+   "name": "sales_tools",
+   "type": "money"
+  },
+  {
+   "name": "sales_sets",
+   "type": "money"
+  }
+ ],
+ "draw": "natural",
+ "control": false,
+ "key": "dev/tasks/d1018_sale_review/key/answer_key.json",
+ "solution": "dev/tasks/d1018_sale_review/SOLUTION.md"
+}

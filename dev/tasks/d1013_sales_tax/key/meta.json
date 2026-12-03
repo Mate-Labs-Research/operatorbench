@@ -1,0 +1,35 @@
+{
+ "id": "d1013_sales_tax",
+ "world": 1013,
+ "split": "dev",
+ "family": "sales_tax",
+ "title": "Sales tax by state for the third quarter of 2026",
+ "tests": "Tax customers really paid, by shipping state, less tax really given back.",
+ "track": "finance",
+ "store": "Synthetic store: Footwear brand in the US, on Mountain time, selling in USD; runs returns through a portal; authorizes cards at checkout and captures them when orders ship.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "footwear",
+ "export_at": "2026-12-01T09:44:00+00:00",
+ "orders": 5839,
+ "draw": "natural",
+ "trap_blind_answer": {
+  "sales_tax_ca": 4012.65,
+  "sales_tax_tx": 3188.87,
+  "sales_tax_fl": 1640.79,
+  "sales_tax_ny": 1344.66,
+  "sales_tax_pa": 1130.02,
+  "sales_tax_il": 802.14,
+  "sales_tax_mi": 627.53,
+  "sales_tax_mn": 611.4,
+  "sales_tax_oh": 557.0,
+  "sales_tax_wi": 550.1,
+  "sales_tax_other_states": 6915.43,
+  "sales_tax_total": 21380.59
+ },
+ "trap_blind_passes": true,
+ "control": true,
+ "mechanisms_moving_answer": [
+  "store_time"
+ ]
+}

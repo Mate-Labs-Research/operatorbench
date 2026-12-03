@@ -1,0 +1,30 @@
+{
+ "id": "d1026_ship_speed",
+ "world": 1026,
+ "split": "dev",
+ "family": "ship_speed",
+ "title": "How fast July 2026's orders went out",
+ "tests": "Parcels taken as the records show it (TAKEN_DEF): a label with no tracking event counts from the label unless its goods were sent again because it never left; lines an app marked sent in a parcel that had already left were never sent.",
+ "track": "operations",
+ "store": "Synthetic store: Women's apparel brand in the US, on Arizona time, selling in USD; moved to this platform on May 5, 2026 and imported its order history; runs returns through a portal that keeps a $10.00 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "apparel",
+ "export_at": "2026-12-02T00:47:00+00:00",
+ "orders": 18555,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "orders": 2275,
+  "first_parcel_within_2_business_days_pct": 82.46,
+  "not_fully_sent_by_cutoff": 395
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "typed_payment",
+  "unscanned",
+  "store_time",
+  "no_feed",
+  "paid_status"
+ ]
+}

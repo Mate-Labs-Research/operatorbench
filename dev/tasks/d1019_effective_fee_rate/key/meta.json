@@ -1,0 +1,27 @@
+{
+ "id": "d1019_effective_fee_rate",
+ "world": 1019,
+ "split": "dev",
+ "family": "effective_fee_rate",
+ "title": "What card payments cost us in November 2026",
+ "tests": "Card charges by the day the card was charged; card processor only; cross-border and in-person rates; fees are not returned on refunds.",
+ "track": "finance",
+ "store": "Synthetic store: Outdoor bags and gear brand in the US, on Arizona time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "outdoor",
+ "export_at": "2026-12-02T16:32:00+00:00",
+ "orders": 2786,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "card_charges": 4928.83,
+  "processing_fees": 150.11,
+  "effective_rate_pct": 3.05,
+  "card_charges_shipped_abroad": 0.0
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "payout_sent"
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "d1041_card_approvals",
+ "split": "dev",
+ "world": 1041,
+ "store": "w1041",
+ "store_zip": "dev/stores/w1041.zip",
+ "store_orders": 28583,
+ "track": "finance",
+ "family": "card_approvals",
+ "title": "Card approvals we can still collect",
+ "fields": [
+  {
+   "name": "orders_awaiting_capture",
+   "type": "int"
+  },
+  {
+   "name": "amount_capturable",
+   "type": "money"
+  },
+  {
+   "name": "orders_lost",
+   "type": "int"
+  },
+  {
+   "name": "amount_lost",
+   "type": "money"
+  }
+ ],
+ "draw": "adversarial",
+ "control": false,
+ "key": "dev/tasks/d1041_card_approvals/key/answer_key.json",
+ "solution": "dev/tasks/d1041_card_approvals/SOLUTION.md"
+}

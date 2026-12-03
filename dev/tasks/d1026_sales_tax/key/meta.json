@@ -1,0 +1,32 @@
+{
+ "id": "d1026_sales_tax",
+ "world": 1026,
+ "split": "dev",
+ "family": "sales_tax",
+ "title": "Sales tax by state for the third quarter of 2026",
+ "tests": "Tax customers really paid, by shipping state, less tax really given back.",
+ "track": "finance",
+ "store": "Synthetic store: Women's apparel brand in the US, on Arizona time, selling in USD; moved to this platform on May 5, 2026 and imported its order history; runs returns through a portal that keeps a $10.00 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "apparel",
+ "export_at": "2026-12-02T00:47:00+00:00",
+ "orders": 18555,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "sales_tax_ca": 9235.23,
+  "sales_tax_tx": 7066.19,
+  "sales_tax_sd": 445.84,
+  "sales_tax_other_states": 0.0,
+  "sales_tax_total": 16747.26
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "typed_payment",
+  "failed_refund",
+  "addon",
+  "store_time",
+  "paid_status"
+ ]
+}

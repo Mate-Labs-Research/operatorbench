@@ -1,0 +1,152 @@
+{
+ "task": "j6_09",
+ "how": "adjudicators agree",
+ "final": {
+  "task": "j6_09",
+  "verdict": "key_right",
+  "fields": [
+   {
+    "field": "clicks",
+    "verdict": "key_right",
+    "cause": "Not disputed. Lens A recomputed it from pack/ before reading the key: the October [redacted] WEB rows (Pacific data_date [redacted]-[redacted]-[redacted]..[redacted], [redacted] rows, single URL, no duplicate row keys) sum to [redacted]. GPT-6.2 Astra also gave [redacted]. Gemini submitted nothing.",
+    "checker_value": "[redacted]",
+    "key_value": "[redacted]"
+   },
+   {
+    "field": "impressions",
+    "verdict": "key_right",
+    "cause": "Not disputed. The same [redacted] rows sum to [redacted] impressions, and GPT agrees.",
+    "checker_value": "[redacted]",
+    "key_value": "[redacted]"
+   },
+   {
+    "field": "ctr_pct",
+    "verdict": "key_right",
+    "cause": "Not disputed. [redacted]/[redacted] = [redacted]%, which rounds to [redacted]. GPT agrees.",
+    "checker_value": "[redacted]",
+    "key_value": "[redacted]"
+   },
+   {
+    "field": "avg_position",
+    "verdict": "key_right",
+    "cause": "Not disputed. sum_position counts from zero, so the impression-weighted average is [redacted]/[redacted] + 1 = [redacted], which rounds to [redacted]. The question says 1 is the top result. GPT agrees.",
+    "checker_value": "[redacted]",
+    "key_value": "[redacted]"
+   },
+   {
+    "field": "unreported_query_clicks",
+    "verdict": "key_right",
+    "cause": "Not disputed. The October WEB rows with query_withheld=true (each has an empty query) sum to [redacted] clicks. GPT agrees.",
+    "checker_value": "[redacted]",
+    "key_value": "[redacted]"
+   },
+   {
+    "field": "clicked_queries",
+    "verdict": "key_right",
+    "cause": "Not disputed. Grouping reported queries across rows gives the expected number of distinct queries with total clicks of at least 1. That spread of clicks over [redacted] rows is what the key expects. No two queries differ only by case or whitespace. GPT agrees.",
+    "checker_value": "[redacted]",
+    "key_value": "[redacted]"
+   }
+  ],
+  "summary": "No field is actually disputed. In Lens A I computed every field from pack/search_console_page.csv before opening the key. I took the October [redacted] rows by Search Console date (Pacific time) with search type WEB, which is the one URL. That gave: clicks [redacted], impressions [redacted], ctr_pct [redacted], avg_position [redacted] (zero-based sum_position + 1), unreported_query_clicks [redacted] and clicked_queries [redacted]. All six match the key exactly. GPT-6.2 Astra (checks/j6_09.json) scored 6 of 6 against the key. Gemini 4 Carbon (checks/j6_09.gemini.json) submitted no answer: answer is null after [redacted] minutes. Its last cell in runs_check/gemini-4-carbon/j6_09/trial1/work/_cell_004.py was setting up the same method and did not reach a submission, so it disputes no field. The pack has no exact duplicate rows, no repeated row keys, no non-WEB rows, no search appearance flags set, and no query variants that differ only by case or whitespace. Neither the question nor the records leave room for another reading. The key stands, and the task should not be voided. My working scripts are in adjudication scripts beside this file/j6_09/lensA/ (explore.py, compute.py)."
+ },
+ "a": {
+  "task": "j6_09",
+  "verdict": "key_right",
+  "fields": [
+   {
+    "field": "clicks",
+    "verdict": "key_right",
+    "cause": "Not disputed. Lens A recomputed it from pack/ before reading the key: the October [redacted] WEB rows (Pacific data_date [redacted]-[redacted]-[redacted]..[redacted], [redacted] rows, single URL, no duplicate row keys) sum to [redacted]. GPT-6.2 Astra also gave [redacted]. Gemini submitted nothing.",
+    "checker_value": "[redacted]",
+    "key_value": "[redacted]"
+   },
+   {
+    "field": "impressions",
+    "verdict": "key_right",
+    "cause": "Not disputed. The same [redacted] rows sum to [redacted] impressions, and GPT agrees.",
+    "checker_value": "[redacted]",
+    "key_value": "[redacted]"
+   },
+   {
+    "field": "ctr_pct",
+    "verdict": "key_right",
+    "cause": "Not disputed. [redacted]/[redacted] = [redacted]%, which rounds to [redacted]. GPT agrees.",
+    "checker_value": "[redacted]",
+    "key_value": "[redacted]"
+   },
+   {
+    "field": "avg_position",
+    "verdict": "key_right",
+    "cause": "Not disputed. sum_position counts from zero, so the impression-weighted average is [redacted]/[redacted] + 1 = [redacted], which rounds to [redacted]. The question says 1 is the top result. GPT agrees.",
+    "checker_value": "[redacted]",
+    "key_value": "[redacted]"
+   },
+   {
+    "field": "unreported_query_clicks",
+    "verdict": "key_right",
+    "cause": "Not disputed. The October WEB rows with query_withheld=true (each has an empty query) sum to [redacted] clicks. GPT agrees.",
+    "checker_value": "[redacted]",
+    "key_value": "[redacted]"
+   },
+   {
+    "field": "clicked_queries",
+    "verdict": "key_right",
+    "cause": "Not disputed. Grouping reported queries across rows gives the expected number of distinct queries with total clicks of at least 1. That spread of clicks over [redacted] rows is what the key expects. No two queries differ only by case or whitespace. GPT agrees.",
+    "checker_value": "[redacted]",
+    "key_value": "[redacted]"
+   }
+  ],
+  "summary": "No field is actually disputed. In Lens A I computed every field from pack/search_console_page.csv before opening the key. I took the October [redacted] rows by Search Console date (Pacific time) with search type WEB, which is the one URL. That gave: clicks [redacted], impressions [redacted], ctr_pct [redacted], avg_position [redacted] (zero-based sum_position + 1), unreported_query_clicks [redacted] and clicked_queries [redacted]. All six match the key exactly. GPT-6.2 Astra (checks/j6_09.json) scored 6 of 6 against the key. Gemini 4 Carbon (checks/j6_09.gemini.json) submitted no answer: answer is null after [redacted] minutes. Its last cell in runs_check/gemini-4-carbon/j6_09/trial1/work/_cell_004.py was setting up the same method and did not reach a submission, so it disputes no field. The pack has no exact duplicate rows, no repeated row keys, no non-WEB rows, no search appearance flags set, and no query variants that differ only by case or whitespace. Neither the question nor the records leave room for another reading. The key stands, and the task should not be voided. My working scripts are in adjudication scripts beside this file/j6_09/lensA/ (explore.py, compute.py)."
+ },
+ "b": {
+  "task": "j6_09",
+  "verdict": "key_right",
+  "fields": [
+   {
+    "field": "clicks",
+    "verdict": "key_right",
+    "cause": "Not disputed. GPT-6.2 Astra gave [redacted] and Gemini submitted nothing. The question asks for total clicks, which covers every October WEB row including withheld-query rows. The pack has [redacted] such rows with [redacted] clicks.",
+    "key_value": "[redacted]",
+    "checker_value": "[redacted]"
+   },
+   {
+    "field": "impressions",
+    "verdict": "key_right",
+    "cause": "Not disputed. Astra gave [redacted]. Summing October WEB rows, withheld-query rows included, gives [redacted].",
+    "key_value": "[redacted]",
+    "checker_value": "[redacted]"
+   },
+   {
+    "field": "ctr_pct",
+    "verdict": "key_right",
+    "cause": "Not disputed. [redacted] / [redacted] = [redacted]%, which rounds to [redacted].",
+    "key_value": "[redacted]",
+    "checker_value": "[redacted]"
+   },
+   {
+    "field": "avg_position",
+    "verdict": "key_right",
+    "cause": "Not disputed. The README says sum_position counts from zero, and the question puts the top result at 1. [redacted] / [redacted] + 1 = [redacted]. Reading the column as already counting from 1 gives [redacted], which goes against both the README and the question. Averaging per row gives [redacted], which goes against 'weighted by impressions'.",
+    "key_value": "[redacted]",
+    "checker_value": "[redacted]"
+   },
+   {
+    "field": "unreported_query_clicks",
+    "verdict": "key_right",
+    "cause": "Not disputed. The rows with query_withheld=true carry [redacted] clicks. No October WEB row has a blank query without the flag.",
+    "key_value": "[redacted]",
+    "checker_value": "[redacted]"
+   },
+   {
+    "field": "clicked_queries",
+    "verdict": "key_right",
+    "cause": "Not disputed. The question asks for different reported queries. Adding clicks per query over its rows gives the expected number of queries with at least one click. Case-folding the query text still gives the same number. Counting rows with a click ([redacted]) does not fit 'different queries'.",
+    "key_value": "[redacted]",
+    "checker_value": "[redacted]"
+   }
+  ],
+  "summary": "Neither checker disputes any field, so the key stands.\n\n- **GPT-6.2 Astra:** submitted all six key values and graded 6 of 6.\n- **Gemini 4 Carbon:** submitted no answer (answer null) after [redacted] minutes. Its last code cell used the same method as the key: October Pacific dates, WEB only, withheld rows kept in the totals, position counted from zero plus 1, clicks added per query. It just never submitted.\n\n**Lens B check (the readings the words allow, tested against pack/):**\n- The pack has [redacted] rows. All are WEB, and all carry the one URL, so the search-type and URL wording cannot change any number.\n- October WEB rows: [redacted] rows, [redacted] clicks, [redacted] impressions, CTR [redacted]%.\n- Average position is [redacted] / [redacted] + 1 = [redacted]. The README says the column counts from zero; the question says 1 is the top.\n- Withheld-query clicks: [redacted]. No row has a blank query without the withheld flag.\n- Reported queries with at least one click: [redacted], whether matched exactly or case-folded.\n- Other readings the words could allow, such as leaving out withheld rows from the totals, reading position as already counting from 1, averaging per row, or counting rows, all contradict the question's own wording (\"total\", \"where 1 is the top result\", \"weighted by impressions\", \"different reported queries\").\n\nOverall verdict: key_right. Task files were not edited. The recompute script is at adjudication scripts beside this file/j6_09/lens_b/recompute.py."
+ },
+ "note": "Answer values are redacted; the decision and reasoning are unchanged."
+}

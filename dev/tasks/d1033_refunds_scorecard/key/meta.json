@@ -1,0 +1,33 @@
+{
+ "id": "d1033_refunds_scorecard",
+ "world": 1033,
+ "split": "dev",
+ "family": "refunds_scorecard",
+ "title": "Refund scorecard for the third quarter of 2026",
+ "tests": "Money really collected and really paid back; hand-typed payments and failed refunds.",
+ "track": "finance",
+ "store": "Synthetic store: Haircare brand in the US, on Mountain time, selling in USD; runs returns through a portal; authorizes cards at checkout and captures them when orders ship.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "haircare",
+ "export_at": "2026-11-30T16:43:00+00:00",
+ "orders": 21205,
+ "draw": "natural",
+ "trap_blind_answer": {
+  "paid_orders": 7977,
+  "collected": 949382.91,
+  "refunded_to_payment": 25619.81,
+  "store_credit_issued": 1898.85,
+  "refund_rate_pct": 2.9,
+  "store_credit_share_pct": 6.9
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "test_flag",
+  "shop_cash",
+  "no_feed",
+  "paid_status"
+ ]
+}

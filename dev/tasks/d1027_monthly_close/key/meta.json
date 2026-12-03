@@ -1,0 +1,35 @@
+{
+ "id": "d1027_monthly_close",
+ "world": 1027,
+ "split": "dev",
+ "family": "monthly_close",
+ "title": "Sales summary for June 2026",
+ "tests": "Paid sales, products only, returns by the date money really went back.",
+ "track": "finance",
+ "store": "Synthetic store: Baby and nursery brand in the US, on Mountain time, selling in USD.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "baby",
+ "export_at": "2026-12-01T23:11:00+00:00",
+ "orders": 8322,
+ "draw": "natural",
+ "trap_blind_answer": {
+  "orders": 811,
+  "gross_sales": 97724.53,
+  "discounts": 10314.2,
+  "returns": 296.94,
+  "net_sales": 87113.39,
+  "shipping": 2608.94,
+  "gift_card_sales": 425.0
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "cancel_refund",
+  "kept_refund",
+  "return_status",
+  "no_feed",
+  "paid_status"
+ ]
+}

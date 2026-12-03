@@ -1,0 +1,36 @@
+{
+ "id": "d1034_sales_tax",
+ "world": 1034,
+ "split": "dev",
+ "family": "sales_tax",
+ "title": "Sales tax by state for November 2026",
+ "tests": "Tax customers really paid, by shipping state, less tax really given back.",
+ "track": "finance",
+ "store": "Synthetic store: Home textiles brand selling bedding and bath in the US, on Central time, selling in USD.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "home_textiles",
+ "export_at": "2026-12-01T11:20:00+00:00",
+ "orders": 25107,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "sales_tax_ca": 9501.28,
+  "sales_tax_tx": 7689.96,
+  "sales_tax_ny": 2713.96,
+  "sales_tax_fl": 2651.62,
+  "sales_tax_pa": 2373.97,
+  "sales_tax_il": 1825.73,
+  "sales_tax_nj": 1704.44,
+  "sales_tax_nc": 1677.66,
+  "sales_tax_ga": 1506.86,
+  "sales_tax_oh": 1426.48,
+  "sales_tax_other_states": 16440.34,
+  "sales_tax_total": 49512.3
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "addon",
+  "store_time"
+ ]
+}

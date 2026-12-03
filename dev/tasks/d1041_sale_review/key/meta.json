@@ -1,0 +1,34 @@
+{
+ "id": "d1041_sale_review",
+ "world": 1041,
+ "split": "dev",
+ "family": "sale_review",
+ "title": "Memorial Day Sale review by product type",
+ "tests": "Sets recorded as component pieces; unpaid add-ons; replacements typed in by hand.",
+ "track": "operations",
+ "store": "Synthetic store: Wellness supplements brand in the US, on Eastern time, selling in USD; runs returns through a portal; authorizes cards at checkout and captures them when orders ship.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "supplements",
+ "export_at": "2026-12-02T15:06:00+00:00",
+ "orders": 28583,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "units_powders": 632,
+  "units_capsules": 477,
+  "units_accessories": 276,
+  "units_starter_kits": 36,
+  "sales_powders": 34405.12,
+  "sales_capsules": 16813.94,
+  "sales_accessories": 6668.01,
+  "sales_starter_kits": 1132.2
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "set_pieces",
+  "store_time",
+  "no_feed",
+  "paid_status"
+ ]
+}

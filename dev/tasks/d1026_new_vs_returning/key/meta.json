@@ -1,0 +1,33 @@
+{
+ "id": "d1026_new_vs_returning",
+ "world": 1026,
+ "split": "dev",
+ "family": "new_vs_returning",
+ "title": "New versus returning customers in September 2026",
+ "tests": "First paid order across the store's whole history; paid orders only.",
+ "track": "customers",
+ "store": "Synthetic store: Women's apparel brand in the US, on Arizona time, selling in USD; moved to this platform on May 5, 2026 and imported its order history; runs returns through a portal that keeps a $10.00 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "apparel",
+ "export_at": "2026-12-02T00:47:00+00:00",
+ "orders": 18555,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "new_customers": 1077,
+  "returning_customers": 1370,
+  "new_customer_orders": 1124,
+  "new_customer_product_sales": 218228.65,
+  "returning_customer_product_sales": 259707.0
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "typed_payment",
+  "addon",
+  "store_time",
+  "return_status",
+  "paid_status",
+  "order_count"
+ ]
+}

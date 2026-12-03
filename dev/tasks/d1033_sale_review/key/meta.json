@@ -1,0 +1,35 @@
+{
+ "id": "d1033_sale_review",
+ "world": 1033,
+ "split": "dev",
+ "family": "sale_review",
+ "title": "Labor Day Sale review by product type",
+ "tests": "Sets recorded as component pieces; unpaid add-ons; replacements typed in by hand.",
+ "track": "operations",
+ "store": "Synthetic store: Haircare brand in the US, on Mountain time, selling in USD; runs returns through a portal; authorizes cards at checkout and captures them when orders ship.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "haircare",
+ "export_at": "2026-11-30T16:43:00+00:00",
+ "orders": 21205,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "units_tools": 469,
+  "units_conditioner": 788,
+  "units_shampoo": 364,
+  "units_styling": 244,
+  "units_kits": 162,
+  "sales_tools": 44026.57,
+  "sales_conditioner": 19960.73,
+  "sales_shampoo": 8699.51,
+  "sales_styling": 5539.42,
+  "sales_kits": 2803.88
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "set_pieces",
+  "store_time",
+  "paid_status"
+ ]
+}

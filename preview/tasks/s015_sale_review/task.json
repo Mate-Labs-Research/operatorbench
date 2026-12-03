@@ -1,0 +1,47 @@
+{
+ "id": "s015_sale_review",
+ "split": "preview",
+ "world": 15,
+ "store": "w015",
+ "store_zip": "preview/stores/w015.zip",
+ "store_orders": 5822,
+ "track": "operations",
+ "family": "sale_review",
+ "title": "Memorial Day Sale review by product type",
+ "fields": [
+  {
+   "name": "units_outdoor_decor",
+   "type": "int"
+  },
+  {
+   "name": "units_planters",
+   "type": "int"
+  },
+  {
+   "name": "units_tools",
+   "type": "int"
+  },
+  {
+   "name": "units_tool_sets",
+   "type": "int"
+  },
+  {
+   "name": "sales_outdoor_decor",
+   "type": "money"
+  },
+  {
+   "name": "sales_planters",
+   "type": "money"
+  },
+  {
+   "name": "sales_tools",
+   "type": "money"
+  },
+  {
+   "name": "sales_tool_sets",
+   "type": "money"
+  }
+ ],
+ "matched": false,
+ "key": "preview/tasks/s015_sale_review/key/answer_key.json"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "d1013_sale_review",
+ "split": "dev",
+ "world": 1013,
+ "store": "w1013",
+ "store_zip": "dev/stores/w1013.zip",
+ "store_orders": 5839,
+ "track": "operations",
+ "family": "sale_review",
+ "title": "Memorial Day Sale review by product type",
+ "fields": [
+  {
+   "name": "units_boots",
+   "type": "int"
+  },
+  {
+   "name": "units_sandals",
+   "type": "int"
+  },
+  {
+   "name": "units_sneakers",
+   "type": "int"
+  },
+  {
+   "name": "units_care",
+   "type": "int"
+  },
+  {
+   "name": "sales_boots",
+   "type": "money"
+  },
+  {
+   "name": "sales_sandals",
+   "type": "money"
+  },
+  {
+   "name": "sales_sneakers",
+   "type": "money"
+  },
+  {
+   "name": "sales_care",
+   "type": "money"
+  }
+ ],
+ "draw": "adversarial",
+ "control": false,
+ "key": "dev/tasks/d1013_sale_review/key/answer_key.json",
+ "solution": "dev/tasks/d1013_sale_review/SOLUTION.md"
+}

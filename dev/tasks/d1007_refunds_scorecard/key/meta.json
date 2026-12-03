@@ -1,0 +1,32 @@
+{
+ "id": "d1007_refunds_scorecard",
+ "world": 1007,
+ "split": "dev",
+ "family": "refunds_scorecard",
+ "title": "Refund scorecard for September 2026",
+ "tests": "Money really collected and really paid back; hand-typed payments and failed refunds.",
+ "track": "finance",
+ "store": "Synthetic store: Toys and games brand in the US, on Central time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "toys",
+ "export_at": "2026-12-02T13:29:00+00:00",
+ "orders": 23705,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "paid_orders": 3656,
+  "collected": 276231.99,
+  "refunded_to_payment": 24415.96,
+  "store_credit_issued": 60.34,
+  "refund_rate_pct": 8.86,
+  "store_credit_share_pct": 0.25
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "failed_refund",
+  "store_time",
+  "cancel_refund",
+  "paid_status"
+ ]
+}

@@ -1,0 +1,29 @@
+name: Task question
+description: A question, a rule or a column of the data dictionary is unclear.
+title: "[question] <task id or family>"
+labels: ["task question"]
+body:
+  - type: markdown
+    attributes:
+      value: Dev tasks only. If you think a key is wrong, use the key dispute template instead.
+  - type: input
+    id: task
+    attributes:
+      label: Task id or family
+      placeholder: d1019_monthly_close
+    validations:
+      required: true
+  - type: textarea
+    id: unclear
+    attributes:
+      label: What is unclear
+      description: Quote the words of the question or the README.md column description.
+    validations:
+      required: true
+  - type: textarea
+    id: readings
+    attributes:
+      label: The readings you see
+      description: How each reading would change the answer, if you know.
+    validations:
+      required: false

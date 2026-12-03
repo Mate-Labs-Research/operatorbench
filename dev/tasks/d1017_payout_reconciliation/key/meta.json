@@ -1,0 +1,32 @@
+{
+ "id": "d1017_payout_reconciliation",
+ "world": 1017,
+ "split": "dev",
+ "family": "payout_reconciliation",
+ "title": "Card payouts that landed in September 2026",
+ "tests": "Payouts by the day they landed; a rejected payout's sales reach the bank inside a later payout; payouts carry the previous month's sales; dispute fees sit apart from disputed amounts.",
+ "track": "finance",
+ "store": "Synthetic store: Fine jewelry brand in the US, on Pacific time, selling in USD; moved to this platform on May 6, 2026 and imported its order history; runs returns through a portal that keeps a $5.00 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "jewelry",
+ "export_at": "2026-12-01T02:01:00+00:00",
+ "orders": 26542,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "deposited": 2117179.96,
+  "card_sales_from_month_orders": 2247996.0,
+  "card_sales_from_earlier_orders": 0.0,
+  "processing_fees": 66163.73,
+  "refunds": 57246.12,
+  "chargebacks": 7181.19
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "payout_sent",
+  "payout_month",
+  "dispute_fee"
+ ]
+}

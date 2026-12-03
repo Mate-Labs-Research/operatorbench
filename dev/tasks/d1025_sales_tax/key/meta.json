@@ -1,0 +1,27 @@
+{
+ "id": "d1025_sales_tax",
+ "world": 1025,
+ "split": "dev",
+ "family": "sales_tax",
+ "title": "Sales tax by state for August 2026",
+ "tests": "Tax customers really paid, by shipping state, less tax really given back.",
+ "track": "finance",
+ "store": "Synthetic store: Toys and games brand in the US, on Arizona time, selling in USD; runs returns through a portal that keeps a $7.50 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "toys",
+ "export_at": "2026-12-01T03:54:00+00:00",
+ "orders": 24074,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "sales_tax_tx": 1977.61,
+  "sales_tax_other_states": 0.0,
+  "sales_tax_total": 1977.61
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "swap",
+  "store_time"
+ ]
+}

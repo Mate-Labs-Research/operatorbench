@@ -1,0 +1,217 @@
+{
+ "n": {
+  "real": 105,
+  "v1": 41,
+  "v20": 16
+ },
+ "comparisons": {
+  "v20_vs_real": {
+   "features": 121,
+   "logistic": {
+    "auc_mean": 1.0,
+    "auc_repeat_lo": 1.0,
+    "auc_repeat_hi": 1.0,
+    "auc_avg_score": 1.0,
+    "auc_boot_lo": 0.9999999999999999,
+    "auc_boot_hi": 1.0
+   },
+   "forest": {
+    "auc_mean": 1.0,
+    "auc_repeat_lo": 0.9999999999999999,
+    "auc_repeat_hi": 1.0,
+    "auc_avg_score": 1.0,
+    "auc_boot_lo": 0.9999999999999999,
+    "auc_boot_hi": 1.0
+   },
+   "top_permutation": {
+    "disc_auto_titles_distinct": 0.0,
+    "ship_titles_distinct": 0.0,
+    "tax_titles_distinct": 0.0,
+    "note_top_share": 0.0,
+    "price_other_cents_share": 0.0,
+    "li_variant_blank_share": 0.0,
+    "li_sku_blank_share": 0.0,
+    "li_vendor_distinct": 0.0,
+    "price_99_share": 0.0,
+    "price_00_share": 0.0,
+    "vol_orders_per_day": 0.0,
+    "cat_type_blank_share": 0.0
+   },
+   "ablation": [
+    {
+     "removed_top_k": 0,
+     "features_left": 121,
+     "forest_auc": 1.0,
+     "lo": 1.0,
+     "hi": 1.0
+    },
+    {
+     "removed_top_k": 5,
+     "features_left": 116,
+     "forest_auc": 1.0,
+     "lo": 1.0,
+     "hi": 1.0
+    },
+    {
+     "removed_top_k": 10,
+     "features_left": 111,
+     "forest_auc": 1.0,
+     "lo": 1.0,
+     "hi": 1.0
+    },
+    {
+     "removed_top_k": 20,
+     "features_left": 101,
+     "forest_auc": 1.0,
+     "lo": 1.0,
+     "hi": 1.0
+    },
+    {
+     "removed_top_k": 30,
+     "features_left": 91,
+     "forest_auc": 1.0,
+     "lo": 1.0,
+     "hi": 1.0
+    },
+    {
+     "removed_top_k": 40,
+     "features_left": 81,
+     "forest_auc": 1.0,
+     "lo": 1.0,
+     "hi": 1.0
+    }
+   ],
+   "features_univariate_auc_ge_0.9": 25,
+   "features_univariate_auc_ge_0.75": 63
+  },
+  "v1_vs_real": {
+   "features": 120,
+   "logistic": {
+    "auc_mean": 0.9984088269454123,
+    "auc_repeat_lo": 0.9832926829268293,
+    "auc_repeat_hi": 1.0,
+    "auc_avg_score": 1.0,
+    "auc_boot_lo": 0.9999999999999999,
+    "auc_boot_hi": 1.0
+   },
+   "forest": {
+    "auc_mean": 1.0,
+    "auc_repeat_lo": 0.9999999999999999,
+    "auc_repeat_hi": 1.0,
+    "auc_avg_score": 1.0,
+    "auc_boot_lo": 0.9999999999999999,
+    "auc_boot_hi": 1.0
+   },
+   "top_permutation": {
+    "ts_created_processed_diff_share": 0.0,
+    "vol_orders_per_day": 0.0,
+    "cat_top_product_share": 0.0,
+    "li_no_shipping_share": 0.0,
+    "li_selling_plan_share": 0.0,
+    "li_compare_at_share": 0.0,
+    "price_other_cents_share": 0.0,
+    "price_00_share": 0.0,
+    "price_99_share": 0.0,
+    "li_vendor_distinct": 0.0,
+    "li_sku_blank_share": 0.0,
+    "li_variant_blank_share": 0.0
+   },
+   "ablation": [
+    {
+     "removed_top_k": 0,
+     "features_left": 120,
+     "forest_auc": 1.0,
+     "lo": 0.9999999999999999,
+     "hi": 1.0
+    },
+    {
+     "removed_top_k": 5,
+     "features_left": 115,
+     "forest_auc": 1.0,
+     "lo": 1.0,
+     "hi": 1.0
+    },
+    {
+     "removed_top_k": 10,
+     "features_left": 110,
+     "forest_auc": 1.0,
+     "lo": 1.0,
+     "hi": 1.0
+    },
+    {
+     "removed_top_k": 20,
+     "features_left": 100,
+     "forest_auc": 1.0,
+     "lo": 1.0,
+     "hi": 1.0
+    },
+    {
+     "removed_top_k": 30,
+     "features_left": 90,
+     "forest_auc": 1.0,
+     "lo": 1.0,
+     "hi": 1.0
+    },
+    {
+     "removed_top_k": 40,
+     "features_left": 80,
+     "forest_auc": 0.9998257839721254,
+     "lo": 0.9995528455284552,
+     "hi": 1.0
+    }
+   ],
+   "features_univariate_auc_ge_0.9": 14,
+   "features_univariate_auc_ge_0.75": 35
+  }
+ },
+ "schema_only_in_synthetic": [
+  "balance_transactions.amount",
+  "balance_transactions.available_on",
+  "balance_transactions.balance_transaction_id",
+  "balance_transactions.created_at",
+  "balance_transactions.fee",
+  "balance_transactions.net",
+  "balance_transactions.order_id",
+  "balance_transactions.payout_id",
+  "balance_transactions.transaction_id",
+  "balance_transactions.type",
+  "disputes.amount",
+  "disputes.dispute_id",
+  "disputes.evidence_due_by",
+  "disputes.opened_at",
+  "disputes.order_id",
+  "disputes.reason",
+  "disputes.resolved_at",
+  "disputes.status",
+  "disputes.transaction_id",
+  "fulfillment_line_items.fulfillment_id",
+  "fulfillment_line_items.line_id",
+  "fulfillment_line_items.order_id",
+  "fulfillment_line_items.quantity",
+  "fulfillments.tracking_ids",
+  "line_items.line_item_group_id",
+  "line_items.line_item_group_quantity",
+  "line_items.line_item_group_title",
+  "payouts.adjustments_gross",
+  "payouts.amount",
+  "payouts.arrival_date",
+  "payouts.charges_gross",
+  "payouts.currency",
+  "payouts.disputes_gross",
+  "payouts.fees_total",
+  "payouts.issued_at",
+  "payouts.payout_id",
+  "payouts.refunds_gross",
+  "payouts.status",
+  "refund_line_items.line_id",
+  "refund_line_items.order_id",
+  "refund_line_items.quantity",
+  "refund_line_items.refund_id",
+  "refund_line_items.restock_type",
+  "refund_line_items.subtotal",
+  "refund_line_items.total_tax",
+  "refunds.shipping_amount",
+  "refunds.shipping_tax"
+ ],
+ "schema_only_in_real": []
+}

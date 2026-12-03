@@ -1,0 +1,29 @@
+{
+ "id": "d1017_ship_speed",
+ "world": 1017,
+ "split": "dev",
+ "family": "ship_speed",
+ "title": "How fast September 2026's orders went out",
+ "tests": "Parcels taken as the records show it (TAKEN_DEF): a label with no tracking event counts from the label unless its goods were sent again because it never left; lines an app marked sent in a parcel that had already left were never sent.",
+ "track": "operations",
+ "store": "Synthetic store: Fine jewelry brand in the US, on Pacific time, selling in USD; moved to this platform on May 6, 2026 and imported its order history; runs returns through a portal that keeps a $5.00 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "jewelry",
+ "export_at": "2026-12-01T02:01:00+00:00",
+ "orders": 26542,
+ "draw": "natural",
+ "trap_blind_answer": {
+  "orders": 3508,
+  "first_parcel_within_3_business_days_pct": 53.42,
+  "not_fully_sent_by_cutoff": 1868
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "unscanned",
+  "store_time",
+  "no_feed",
+  "paid_status"
+ ]
+}

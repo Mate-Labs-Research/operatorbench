@@ -1,0 +1,33 @@
+{
+ "id": "d1009_new_vs_returning",
+ "world": 1009,
+ "split": "dev",
+ "family": "new_vs_returning",
+ "title": "New versus returning customers in September 2026",
+ "tests": "First paid order across the store's whole history; paid orders only.",
+ "track": "customers",
+ "store": "Synthetic store: Baby and nursery brand in the US, on Central time, selling in USD; runs returns through a portal that keeps a $7.50 fee on refunds to card; authorizes cards at checkout and captures them when orders ship.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "baby",
+ "export_at": "2026-12-01T17:50:00+00:00",
+ "orders": 17565,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "new_customers": 1681,
+  "returning_customers": 564,
+  "new_customer_orders": 1743,
+  "new_customer_product_sales": 113744.59,
+  "returning_customer_product_sales": 40726.08
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "cancel_refund",
+  "kept_refund",
+  "return_status",
+  "paid_status",
+  "order_count"
+ ]
+}

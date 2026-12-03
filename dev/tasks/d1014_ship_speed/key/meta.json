@@ -1,0 +1,29 @@
+{
+ "id": "d1014_ship_speed",
+ "world": 1014,
+ "split": "dev",
+ "family": "ship_speed",
+ "title": "How fast July 2026's orders went out",
+ "tests": "Parcels taken as the records show it (TAKEN_DEF): a label with no tracking event counts from the label unless its goods were sent again because it never left; lines an app marked sent in a parcel that had already left were never sent.",
+ "track": "operations",
+ "store": "Synthetic store: Home and garden retailer in the US, on Mountain time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "garden",
+ "export_at": "2026-12-01T02:33:00+00:00",
+ "orders": 21023,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "orders": 2135,
+  "first_parcel_within_2_business_days_pct": 27.26,
+  "not_fully_sent_by_cutoff": 1636
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "false_fulfillment",
+  "store_time",
+  "no_feed",
+  "paid_status"
+ ]
+}

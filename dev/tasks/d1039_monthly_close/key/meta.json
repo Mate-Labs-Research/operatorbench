@@ -1,0 +1,35 @@
+{
+ "id": "d1039_monthly_close",
+ "world": 1039,
+ "split": "dev",
+ "family": "monthly_close",
+ "title": "Sales summary for June 2026",
+ "tests": "Paid sales, products only, returns by the date money really went back.",
+ "track": "finance",
+ "store": "Synthetic store: Skincare brand in the US, on Eastern time, selling in USD.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "skincare",
+ "export_at": "2026-12-01T03:46:00+00:00",
+ "orders": 22224,
+ "draw": "natural",
+ "trap_blind_answer": {
+  "orders": 1681,
+  "gross_sales": 116095.87,
+  "discounts": 20995.73,
+  "returns": 0.0,
+  "net_sales": 95100.14,
+  "shipping": 7132.51,
+  "gift_card_sales": 175.0
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "kept_refund",
+  "return_status",
+  "no_feed",
+  "paid_status",
+  "shipping_basis"
+ ]
+}

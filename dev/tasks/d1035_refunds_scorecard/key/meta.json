@@ -1,0 +1,32 @@
+{
+ "id": "d1035_refunds_scorecard",
+ "world": 1035,
+ "split": "dev",
+ "family": "refunds_scorecard",
+ "title": "Refund scorecard for June 2026",
+ "tests": "Money really collected and really paid back; hand-typed payments and failed refunds.",
+ "track": "finance",
+ "store": "Synthetic store: Fine jewelry brand in the US, on Eastern time, selling in USD; runs returns through a portal; authorizes cards at checkout and captures them when orders ship.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "jewelry",
+ "export_at": "2026-12-01T06:40:00+00:00",
+ "orders": 21559,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "paid_orders": 2159,
+  "collected": 3034352.22,
+  "refunded_to_payment": 230997.48,
+  "store_credit_issued": 49352.11,
+  "refund_rate_pct": 9.24,
+  "store_credit_share_pct": 17.6
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "shop_cash",
+  "no_feed",
+  "paid_status"
+ ]
+}

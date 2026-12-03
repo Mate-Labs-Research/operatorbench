@@ -1,0 +1,33 @@
+{
+ "id": "d1011_payout_reconciliation",
+ "world": 1011,
+ "split": "dev",
+ "family": "payout_reconciliation",
+ "title": "Card payouts that landed in July 2026",
+ "tests": "Payouts by the day they landed; a rejected payout's sales reach the bank inside a later payout; payouts carry the previous month's sales; dispute fees sit apart from disputed amounts.",
+ "track": "finance",
+ "store": "Synthetic store: Specialty coffee roaster in the US, on Arizona time, selling in USD.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "coffee",
+ "export_at": "2026-12-01T06:06:00+00:00",
+ "orders": 24109,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "deposited": 100231.85,
+  "card_sales_from_month_orders": 108792.99,
+  "card_sales_from_earlier_orders": 0.0,
+  "processing_fees": 3684.07,
+  "refunds": 21986.04,
+  "chargebacks": 1612.1
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "failed_payout",
+  "payout_sent",
+  "payout_month",
+  "dispute_fee"
+ ]
+}

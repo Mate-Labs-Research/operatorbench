@@ -1,0 +1,35 @@
+{
+ "id": "d1023_welcome_codes",
+ "world": 1023,
+ "split": "dev",
+ "family": "welcome_codes",
+ "title": "Which welcome code brings in better customers",
+ "tests": "Checkout basket without add-ons accepted after payment; first paid order across all history.",
+ "track": "customers",
+ "store": "Synthetic store: Wellness supplements brand in the US, on Eastern time, selling in USD; moved to this platform on May 11, 2026 and imported its order history; runs returns through a portal that keeps a $7.50 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "supplements",
+ "export_at": "2026-12-02T04:34:00+00:00",
+ "orders": 24071,
+ "draw": "natural",
+ "trap_blind_answer": {
+  "hello10_new_customers": 1646,
+  "hello10_avg_basket": 73.22,
+  "hello10_discount_total": 20585.11,
+  "hello10_repeat_60d_pct": 14.88,
+  "newbie10_new_customers": 1139,
+  "newbie10_avg_basket": 93.89,
+  "newbie10_discount_total": 16420.3,
+  "newbie10_repeat_60d_pct": 17.47
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "addon",
+  "imported",
+  "store_time",
+  "cancel_refund",
+  "paid_status"
+ ]
+}

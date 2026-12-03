@@ -1,0 +1,39 @@
+{
+ "id": "s013_sale_review",
+ "split": "preview",
+ "world": 13,
+ "store": "w013",
+ "store_zip": "preview/stores/w013.zip",
+ "store_orders": 9463,
+ "track": "operations",
+ "family": "sale_review",
+ "title": "Memorial Day Sale review by product type",
+ "fields": [
+  {
+   "name": "units_rings",
+   "type": "int"
+  },
+  {
+   "name": "units_earrings",
+   "type": "int"
+  },
+  {
+   "name": "units_necklaces",
+   "type": "int"
+  },
+  {
+   "name": "sales_rings",
+   "type": "money"
+  },
+  {
+   "name": "sales_earrings",
+   "type": "money"
+  },
+  {
+   "name": "sales_necklaces",
+   "type": "money"
+  }
+ ],
+ "matched": false,
+ "key": "preview/tasks/s013_sale_review/key/answer_key.json"
+}

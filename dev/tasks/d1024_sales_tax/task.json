@@ -1,0 +1,57 @@
+{
+ "id": "d1024_sales_tax",
+ "split": "dev",
+ "world": 1024,
+ "store": "w1024",
+ "store_zip": "dev/stores/w1024.zip",
+ "store_orders": 7141,
+ "track": "finance",
+ "family": "sales_tax",
+ "title": "Sales tax by state for the third quarter of 2026",
+ "fields": [
+  {
+   "name": "sales_tax_ca",
+   "type": "money"
+  },
+  {
+   "name": "sales_tax_wa",
+   "type": "money"
+  },
+  {
+   "name": "sales_tax_oh",
+   "type": "money"
+  },
+  {
+   "name": "sales_tax_tn",
+   "type": "money"
+  },
+  {
+   "name": "sales_tax_in",
+   "type": "money"
+  },
+  {
+   "name": "sales_tax_va",
+   "type": "money"
+  },
+  {
+   "name": "sales_tax_md",
+   "type": "money"
+  },
+  {
+   "name": "sales_tax_mi",
+   "type": "money"
+  },
+  {
+   "name": "sales_tax_other_states",
+   "type": "money"
+  },
+  {
+   "name": "sales_tax_total",
+   "type": "money"
+  }
+ ],
+ "draw": "adversarial",
+ "control": false,
+ "key": "dev/tasks/d1024_sales_tax/key/answer_key.json",
+ "solution": "dev/tasks/d1024_sales_tax/SOLUTION.md"
+}

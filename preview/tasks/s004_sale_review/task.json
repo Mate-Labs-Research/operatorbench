@@ -1,0 +1,55 @@
+{
+ "id": "s004_sale_review",
+ "split": "preview",
+ "world": 4,
+ "store": "w004",
+ "store_zip": "preview/stores/w004.zip",
+ "store_orders": 10743,
+ "track": "operations",
+ "family": "sale_review",
+ "title": "Memorial Day Sale review by product type",
+ "fields": [
+  {
+   "name": "units_sheets",
+   "type": "int"
+  },
+  {
+   "name": "units_blankets",
+   "type": "int"
+  },
+  {
+   "name": "units_pillows",
+   "type": "int"
+  },
+  {
+   "name": "units_towels",
+   "type": "int"
+  },
+  {
+   "name": "units_bath_sets",
+   "type": "int"
+  },
+  {
+   "name": "sales_sheets",
+   "type": "money"
+  },
+  {
+   "name": "sales_blankets",
+   "type": "money"
+  },
+  {
+   "name": "sales_pillows",
+   "type": "money"
+  },
+  {
+   "name": "sales_towels",
+   "type": "money"
+  },
+  {
+   "name": "sales_bath_sets",
+   "type": "money"
+  }
+ ],
+ "matched": false,
+ "key": "preview/tasks/s004_sale_review/key/answer_key.json"
+}

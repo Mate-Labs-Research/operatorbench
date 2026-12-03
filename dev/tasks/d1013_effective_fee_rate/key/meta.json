@@ -1,0 +1,28 @@
+{
+ "id": "d1013_effective_fee_rate",
+ "world": 1013,
+ "split": "dev",
+ "family": "effective_fee_rate",
+ "title": "What card payments cost us in August 2026",
+ "tests": "Card charges by the day the card was charged; card processor only; cross-border and in-person rates; fees are not returned on refunds.",
+ "track": "finance",
+ "store": "Synthetic store: Footwear brand in the US, on Mountain time, selling in USD; runs returns through a portal; authorizes cards at checkout and captures them when orders ship.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "footwear",
+ "export_at": "2026-12-01T09:44:00+00:00",
+ "orders": 5839,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "card_charges": 83705.34,
+  "processing_fees": 2574.56,
+  "effective_rate_pct": 3.08,
+  "card_charges_shipped_abroad": 0.0
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "payout_sent",
+  "order_date"
+ ]
+}

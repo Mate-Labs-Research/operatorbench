@@ -1,0 +1,33 @@
+{
+ "id": "d1034_new_vs_returning",
+ "world": 1034,
+ "split": "dev",
+ "family": "new_vs_returning",
+ "title": "New versus returning customers in June 2026",
+ "tests": "First paid order across the store's whole history; paid orders only.",
+ "track": "customers",
+ "store": "Synthetic store: Home textiles brand selling bedding and bath in the US, on Central time, selling in USD.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "home_textiles",
+ "export_at": "2026-12-01T11:20:00+00:00",
+ "orders": 25107,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "new_customers": 1819,
+  "returning_customers": 445,
+  "new_customer_orders": 1986,
+  "new_customer_product_sales": 293521.74,
+  "returning_customer_product_sales": 72707.04
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "addon",
+  "store_time",
+  "test_flag",
+  "kept_refund",
+  "return_status",
+  "order_count"
+ ]
+}

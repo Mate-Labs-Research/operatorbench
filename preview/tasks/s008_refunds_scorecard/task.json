@@ -1,0 +1,39 @@
+{
+ "id": "s008_refunds_scorecard",
+ "split": "preview",
+ "world": 8,
+ "store": "w008",
+ "store_zip": "preview/stores/w008.zip",
+ "store_orders": 7092,
+ "track": "finance",
+ "family": "refunds_scorecard",
+ "title": "Refund scorecard for the third quarter of 2026",
+ "fields": [
+  {
+   "name": "paid_orders",
+   "type": "int"
+  },
+  {
+   "name": "collected",
+   "type": "money"
+  },
+  {
+   "name": "refunded_to_payment",
+   "type": "money"
+  },
+  {
+   "name": "store_credit_issued",
+   "type": "money"
+  },
+  {
+   "name": "refund_rate_pct",
+   "type": "percent"
+  },
+  {
+   "name": "store_credit_share_pct",
+   "type": "percent"
+  }
+ ],
+ "matched": true,
+ "key": "preview/tasks/s008_refunds_scorecard/key/answer_key.json"
+}

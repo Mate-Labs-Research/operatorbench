@@ -1,0 +1,33 @@
+{
+ "id": "d1035_effective_fee_rate",
+ "split": "dev",
+ "world": 1035,
+ "store": "w1035",
+ "store_zip": "dev/stores/w1035_payments.zip",
+ "store_orders": 21559,
+ "track": "finance",
+ "family": "effective_fee_rate",
+ "title": "What card payments cost us in September 2026",
+ "fields": [
+  {
+   "name": "card_charges",
+   "type": "money"
+  },
+  {
+   "name": "processing_fees",
+   "type": "money"
+  },
+  {
+   "name": "effective_rate_pct",
+   "type": "percent"
+  },
+  {
+   "name": "card_charges_shipped_abroad",
+   "type": "money"
+  }
+ ],
+ "draw": "adversarial",
+ "control": false,
+ "key": "dev/tasks/d1035_effective_fee_rate/key/answer_key.json",
+ "solution": "dev/tasks/d1035_effective_fee_rate/SOLUTION.md"
+}

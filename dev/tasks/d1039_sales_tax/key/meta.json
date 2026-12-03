@@ -1,0 +1,26 @@
+{
+ "id": "d1039_sales_tax",
+ "world": 1039,
+ "split": "dev",
+ "family": "sales_tax",
+ "title": "Sales tax by state for July 2026",
+ "tests": "Tax customers really paid, by shipping state, less tax really given back.",
+ "track": "finance",
+ "store": "Synthetic store: Skincare brand in the US, on Eastern time, selling in USD.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "skincare",
+ "export_at": "2026-12-01T03:46:00+00:00",
+ "orders": 22224,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "sales_tax_mn": 242.91,
+  "sales_tax_mi": 205.69,
+  "sales_tax_ne": 64.95,
+  "sales_tax_other_states": 0.0,
+  "sales_tax_total": 513.55
+ },
+ "trap_blind_passes": true,
+ "control": true,
+ "mechanisms_moving_answer": []
+}

@@ -1,0 +1,35 @@
+{
+ "id": "d1012_welcome_codes",
+ "world": 1012,
+ "split": "dev",
+ "family": "welcome_codes",
+ "title": "Which welcome code brings in better customers",
+ "tests": "Checkout basket without add-ons accepted after payment; first paid order across all history.",
+ "track": "customers",
+ "store": "Synthetic store: Home fitness brand in the US, on Pacific time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "fitness",
+ "export_at": "2026-12-01T11:58:00+00:00",
+ "orders": 25618,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "hi10_new_customers": 1709,
+  "hi10_avg_basket": 141.9,
+  "hi10_discount_total": 29174.56,
+  "hi10_repeat_60d_pct": 17.2,
+  "start25_new_customers": 1324,
+  "start25_avg_basket": 157.42,
+  "start25_discount_total": 35408.85,
+  "start25_repeat_60d_pct": 17.07
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "addon",
+  "store_time",
+  "cancel_refund",
+  "no_feed",
+  "paid_status"
+ ]
+}

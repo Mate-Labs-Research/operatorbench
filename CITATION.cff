@@ -1,0 +1,72 @@
+cff-version: 1.2.0
+message: "If you use OperatorBench, please cite it as below."
+type: dataset
+title: "OperatorBench V1"
+version: 1.0.0
+date-released: "2026-12-03"
+abstract: >-
+  A benchmark of whether AI agents can do an online store's back-office work (month-end finance, operations,
+  customers and support) from the store's own exported records. Each task asks a business question with an exact,
+  multi-field answer. The release holds a dev split with keys and solution notes, the preview's synthetic benchmark
+  with keys, the store simulator that generates the dev split, the agent harness and grader, and the paper. A hidden
+  test split and real-store splits stay private; Mate scores submitted models on them.
+authors:
+  - given-names: Rory
+    family-names: Garton-Smith
+    affiliation: "Mate Labs, Checkmate Intelligence Inc."
+  - given-names: Elliot
+    family-names: Rampono
+    affiliation: "Mate Labs, Checkmate Intelligence Inc."
+  - given-names: Cody
+    family-names: George
+    affiliation: "Mate Labs, Checkmate Intelligence Inc."
+  - given-names: Harry
+    family-names: Dixon
+    affiliation: "Mate Labs, Checkmate Intelligence Inc."
+  - given-names: Fletcher
+    family-names: Ehlers
+    affiliation: "Mate Labs, Checkmate Intelligence Inc."
+  - given-names: Sofia
+    family-names: DeMay
+    affiliation: "Mate Labs, Checkmate Intelligence Inc."
+  - given-names: Shounak
+    family-names: Chattopadhyay
+    affiliation: "Mate Labs, Checkmate Intelligence Inc."
+  - given-names: Ashley
+    family-names: Volpert
+    affiliation: "Mate Labs, Checkmate Intelligence Inc."
+repository-code: "https://github.com/MateFrontier/operatorbench"
+url: "https://labs.usemate.ai/operatorbench"
+license:
+  - CC-BY-4.0
+  - MIT
+keywords:
+  - benchmark
+  - AI agents
+  - ecommerce
+  - accounting
+  - synthetic data
+preferred-citation:
+  type: report
+  title: "OperatorBench V1: Frontier Agents Ace Synthetic Stores and Stumble on Real Ones"
+  authors:
+    - given-names: Rory
+      family-names: Garton-Smith
+    - given-names: Elliot
+      family-names: Rampono
+    - given-names: Cody
+      family-names: George
+    - given-names: Harry
+      family-names: Dixon
+    - given-names: Fletcher
+      family-names: Ehlers
+    - given-names: Sofia
+      family-names: DeMay
+    - given-names: Shounak
+      family-names: Chattopadhyay
+    - given-names: Ashley
+      family-names: Volpert
+  institution:
+    name: "Mate Labs, Checkmate Intelligence Inc."
+  year: 2026
+  url: "https://labs.usemate.ai/operatorbench"

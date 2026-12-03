@@ -1,0 +1,33 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12", "3.13", "3.14"]
+    env:
+      CB_SANDBOX: none  # the runner is a throwaway VM; on macOS the harness uses sandbox-exec
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install
+        run: python -m pip install -r requirements-dev.txt
+      - name: Checksums
+        run: |
+          if [ -f SHA256SUMS ]; then python scripts/release_checks.py checksums; else echo "no SHA256SUMS yet"; fi
+      - name: Solution notes
+        run: |
+          if [ -f tasks.json ]; then python scripts/release_checks.py notes; else echo "no dev split yet"; fi
+      - name: Tests
+        run: python -m pytest -q

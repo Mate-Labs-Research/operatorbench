@@ -1,0 +1,35 @@
+{
+ "id": "d1003_sales_tax",
+ "world": 1003,
+ "split": "dev",
+ "family": "sales_tax",
+ "title": "Sales tax by state for the third quarter of 2026",
+ "tests": "Tax customers really paid, by shipping state, less tax really given back.",
+ "track": "finance",
+ "store": "Synthetic store: Skincare brand in the US, on Eastern time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "skincare",
+ "export_at": "2026-12-02T14:49:00+00:00",
+ "orders": 23426,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "sales_tax_tx": 5014.09,
+  "sales_tax_ca": 4250.05,
+  "sales_tax_ny": 2454.7,
+  "sales_tax_oh": 2373.25,
+  "sales_tax_il": 2004.62,
+  "sales_tax_nc": 1663.86,
+  "sales_tax_pa": 1418.61,
+  "sales_tax_mi": 1315.97,
+  "sales_tax_nj": 1099.55,
+  "sales_tax_co": 1025.01,
+  "sales_tax_other_states": 6262.92,
+  "sales_tax_total": 28882.63
+ },
+ "trap_blind_passes": true,
+ "control": true,
+ "mechanisms_moving_answer": [
+  "store_time"
+ ]
+}

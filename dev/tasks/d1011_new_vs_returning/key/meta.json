@@ -1,0 +1,34 @@
+{
+ "id": "d1011_new_vs_returning",
+ "world": 1011,
+ "split": "dev",
+ "family": "new_vs_returning",
+ "title": "New versus returning customers in July 2026",
+ "tests": "First paid order across the store's whole history; paid orders only.",
+ "track": "customers",
+ "store": "Synthetic store: Specialty coffee roaster in the US, on Arizona time, selling in USD.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "coffee",
+ "export_at": "2026-12-01T06:06:00+00:00",
+ "orders": 24109,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "new_customers": 1895,
+  "returning_customers": 574,
+  "new_customer_orders": 2018,
+  "new_customer_product_sales": 105059.91,
+  "returning_customer_product_sales": 31203.65
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "cancel_refund",
+  "kept_refund",
+  "return_status",
+  "no_feed",
+  "paid_status",
+  "order_count"
+ ]
+}

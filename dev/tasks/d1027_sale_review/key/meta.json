@@ -1,0 +1,36 @@
+{
+ "id": "d1027_sale_review",
+ "world": 1027,
+ "split": "dev",
+ "family": "sale_review",
+ "title": "Memorial Day Sale review by product type",
+ "tests": "Sets recorded as component pieces; unpaid add-ons; replacements typed in by hand.",
+ "track": "operations",
+ "store": "Synthetic store: Baby and nursery brand in the US, on Mountain time, selling in USD.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "baby",
+ "export_at": "2026-12-01T23:11:00+00:00",
+ "orders": 8322,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "units_nursery": 134,
+  "units_sleepwear": 164,
+  "units_swaddles": 70,
+  "units_feeding": 70,
+  "units_gift_sets": 56,
+  "sales_nursery": 13522.65,
+  "sales_sleepwear": 5432.06,
+  "sales_swaddles": 2326.51,
+  "sales_feeding": 1607.3,
+  "sales_gift_sets": 1134.0
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "set_pieces",
+  "store_time",
+  "no_feed",
+  "paid_status"
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "id": "d1035_sales_tax",
+ "world": 1035,
+ "split": "dev",
+ "family": "sales_tax",
+ "title": "Sales tax by state for September 2026",
+ "tests": "Tax customers really paid, by shipping state, less tax really given back.",
+ "track": "finance",
+ "store": "Synthetic store: Fine jewelry brand in the US, on Eastern time, selling in USD; runs returns through a portal; authorizes cards at checkout and captures them when orders ship.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "jewelry",
+ "export_at": "2026-12-01T06:40:00+00:00",
+ "orders": 21559,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "sales_tax_ca": 24491.64,
+  "sales_tax_tx": 20980.81,
+  "sales_tax_ny": 15487.22,
+  "sales_tax_fl": 12826.1,
+  "sales_tax_il": 12140.94,
+  "sales_tax_oh": 10189.39,
+  "sales_tax_other_states": 57439.89,
+  "sales_tax_total": 153555.99
+ },
+ "trap_blind_passes": true,
+ "control": true,
+ "mechanisms_moving_answer": [
+  "store_time"
+ ]
+}

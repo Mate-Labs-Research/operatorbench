@@ -1,0 +1,33 @@
+{
+ "id": "d1021_welcome_codes",
+ "world": 1021,
+ "split": "dev",
+ "family": "welcome_codes",
+ "title": "Which welcome code brings in better customers",
+ "tests": "Checkout basket without add-ons accepted after payment; first paid order across all history.",
+ "track": "customers",
+ "store": "Synthetic store: Skincare brand in the US, on Central time, selling in USD; runs returns through a portal that keeps a $5.00 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "skincare",
+ "export_at": "2026-12-02T14:52:00+00:00",
+ "orders": 22634,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "join20_new_customers": 400,
+  "join20_avg_basket": 79.2,
+  "join20_discount_total": 10076.86,
+  "join20_repeat_60d_pct": 70.75,
+  "newbie20_new_customers": 236,
+  "newbie20_avg_basket": 121.82,
+  "newbie20_discount_total": 6854.57,
+  "newbie20_repeat_60d_pct": 74.15
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "cancel_refund",
+  "paid_status"
+ ]
+}

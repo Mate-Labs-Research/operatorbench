@@ -1,0 +1,29 @@
+{
+ "id": "d1008_ship_speed",
+ "split": "dev",
+ "world": 1008,
+ "store": "w1008",
+ "store_zip": "dev/stores/w1008.zip",
+ "store_orders": 20601,
+ "track": "operations",
+ "family": "ship_speed",
+ "title": "How fast September 2026's orders went out",
+ "fields": [
+  {
+   "name": "orders",
+   "type": "int"
+  },
+  {
+   "name": "first_parcel_within_3_business_days_pct",
+   "type": "percent"
+  },
+  {
+   "name": "not_fully_sent_by_cutoff",
+   "type": "int"
+  }
+ ],
+ "draw": "adversarial",
+ "control": false,
+ "key": "dev/tasks/d1008_ship_speed/key/answer_key.json",
+ "solution": "dev/tasks/d1008_ship_speed/SOLUTION.md"
+}

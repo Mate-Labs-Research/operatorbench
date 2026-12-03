@@ -1,0 +1,57 @@
+{
+ "id": "d1005_sale_review",
+ "split": "dev",
+ "world": 1005,
+ "store": "w1005",
+ "store_zip": "dev/stores/w1005.zip",
+ "store_orders": 22798,
+ "track": "operations",
+ "family": "sale_review",
+ "title": "Labor Day Sale review by product type",
+ "fields": [
+  {
+   "name": "units_powders",
+   "type": "int"
+  },
+  {
+   "name": "units_capsules",
+   "type": "int"
+  },
+  {
+   "name": "units_no_product_type",
+   "type": "int"
+  },
+  {
+   "name": "units_starter_kits",
+   "type": "int"
+  },
+  {
+   "name": "units_accessories",
+   "type": "int"
+  },
+  {
+   "name": "sales_powders",
+   "type": "money"
+  },
+  {
+   "name": "sales_capsules",
+   "type": "money"
+  },
+  {
+   "name": "sales_no_product_type",
+   "type": "money"
+  },
+  {
+   "name": "sales_starter_kits",
+   "type": "money"
+  },
+  {
+   "name": "sales_accessories",
+   "type": "money"
+  }
+ ],
+ "draw": "adversarial",
+ "control": false,
+ "key": "dev/tasks/d1005_sale_review/key/answer_key.json",
+ "solution": "dev/tasks/d1005_sale_review/SOLUTION.md"
+}

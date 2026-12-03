@@ -1,0 +1,49 @@
+{
+ "id": "d1041_sale_review",
+ "split": "dev",
+ "world": 1041,
+ "store": "w1041",
+ "store_zip": "dev/stores/w1041.zip",
+ "store_orders": 28583,
+ "track": "operations",
+ "family": "sale_review",
+ "title": "Memorial Day Sale review by product type",
+ "fields": [
+  {
+   "name": "units_powders",
+   "type": "int"
+  },
+  {
+   "name": "units_capsules",
+   "type": "int"
+  },
+  {
+   "name": "units_accessories",
+   "type": "int"
+  },
+  {
+   "name": "units_starter_kits",
+   "type": "int"
+  },
+  {
+   "name": "sales_powders",
+   "type": "money"
+  },
+  {
+   "name": "sales_capsules",
+   "type": "money"
+  },
+  {
+   "name": "sales_accessories",
+   "type": "money"
+  },
+  {
+   "name": "sales_starter_kits",
+   "type": "money"
+  }
+ ],
+ "draw": "adversarial",
+ "control": false,
+ "key": "dev/tasks/d1041_sale_review/key/answer_key.json",
+ "solution": "dev/tasks/d1041_sale_review/SOLUTION.md"
+}

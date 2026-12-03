@@ -1,0 +1,54 @@
+{
+ "fields": [
+  {
+   "name": "units_board_games",
+   "type": "int",
+   "truth": 492
+  },
+  {
+   "name": "units_no_product_type",
+   "type": "int",
+   "truth": 492
+  },
+  {
+   "name": "units_building_sets",
+   "type": "int",
+   "truth": 34
+  },
+  {
+   "name": "units_puzzles",
+   "type": "int",
+   "truth": 79
+  },
+  {
+   "name": "units_plush",
+   "type": "int",
+   "truth": 58
+  },
+  {
+   "name": "sales_board_games",
+   "type": "money",
+   "truth": 19888.3
+  },
+  {
+   "name": "sales_no_product_type",
+   "type": "money",
+   "truth": 15013.12
+  },
+  {
+   "name": "sales_building_sets",
+   "type": "money",
+   "truth": 2707.25
+  },
+  {
+   "name": "sales_puzzles",
+   "type": "money",
+   "truth": 2469.25
+  },
+  {
+   "name": "sales_plush",
+   "type": "money",
+   "truth": 1717.0
+  }
+ ]
+}

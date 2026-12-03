@@ -1,0 +1,32 @@
+{
+ "id": "d1001_new_vs_returning",
+ "world": 1001,
+ "split": "dev",
+ "family": "new_vs_returning",
+ "title": "New versus returning customers in November 2026",
+ "tests": "First paid order across the store's whole history; paid orders only.",
+ "track": "customers",
+ "store": "Synthetic store: Outdoor bags and gear brand in the US, on Pacific time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "outdoor",
+ "export_at": "2026-11-30T08:30:00+00:00",
+ "orders": 21575,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "new_customers": 2540,
+  "returning_customers": 1043,
+  "new_customer_orders": 2618,
+  "new_customer_product_sales": 414117.59,
+  "returning_customer_product_sales": 171228.05
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "cancel_refund",
+  "return_status",
+  "paid_status",
+  "order_count"
+ ]
+}

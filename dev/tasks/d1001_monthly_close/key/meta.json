@@ -1,0 +1,34 @@
+{
+ "id": "d1001_monthly_close",
+ "world": 1001,
+ "split": "dev",
+ "family": "monthly_close",
+ "title": "Sales summary for October 2026",
+ "tests": "Paid sales, products only, returns by the date money really went back.",
+ "track": "finance",
+ "store": "Synthetic store: Outdoor bags and gear brand in the US, on Pacific time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "outdoor",
+ "export_at": "2026-11-30T08:30:00+00:00",
+ "orders": 21575,
+ "draw": "natural",
+ "trap_blind_answer": {
+  "orders": 2645,
+  "gross_sales": 456239.94,
+  "discounts": 41622.64,
+  "returns": 580.99,
+  "net_sales": 414036.31,
+  "shipping": 6922.38,
+  "gift_card_sales": 725.0
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "cancel_refund",
+  "return_status",
+  "paid_status",
+  "shipping_basis"
+ ]
+}

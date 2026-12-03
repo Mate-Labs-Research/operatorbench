@@ -1,0 +1,35 @@
+{
+ "id": "d1035_monthly_close",
+ "world": 1035,
+ "split": "dev",
+ "family": "monthly_close",
+ "title": "Sales summary for June 2026",
+ "tests": "Paid sales, products only, returns by the date money really went back.",
+ "track": "finance",
+ "store": "Synthetic store: Fine jewelry brand in the US, on Eastern time, selling in USD; runs returns through a portal; authorizes cards at checkout and captures them when orders ship.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "jewelry",
+ "export_at": "2026-12-01T06:40:00+00:00",
+ "orders": 21559,
+ "draw": "natural",
+ "trap_blind_answer": {
+  "orders": 2159,
+  "gross_sales": 3256964.05,
+  "discounts": 375214.27,
+  "returns": 273357.2,
+  "net_sales": 2608392.58,
+  "shipping": 8651.85,
+  "gift_card_sales": 975.0
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "kept_refund",
+  "return_status",
+  "no_feed",
+  "paid_status",
+  "shipping_basis"
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "id": "d1007_monthly_close",
+ "world": 1007,
+ "split": "dev",
+ "family": "monthly_close",
+ "title": "Sales summary for September 2026",
+ "tests": "Paid sales, products only, returns by the date money really went back.",
+ "track": "finance",
+ "store": "Synthetic store: Toys and games brand in the US, on Central time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "toys",
+ "export_at": "2026-12-02T13:29:00+00:00",
+ "orders": 23705,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "orders": 3656,
+  "gross_sales": 300520.72,
+  "discounts": 56620.88,
+  "returns": 20073.56,
+  "net_sales": 223826.28,
+  "shipping": 20800.8,
+  "gift_card_sales": 2000.0
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "failed_refund",
+  "store_time",
+  "cancel_refund",
+  "kept_refund",
+  "return_status",
+  "no_feed",
+  "paid_status"
+ ]
+}

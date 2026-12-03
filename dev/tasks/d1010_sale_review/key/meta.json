@@ -1,0 +1,39 @@
+{
+ "id": "d1010_sale_review",
+ "world": 1010,
+ "split": "dev",
+ "family": "sale_review",
+ "title": "Memorial Day Sale review by product type",
+ "tests": "Sets recorded as component pieces; unpaid add-ons; replacements typed in by hand.",
+ "track": "operations",
+ "store": "Synthetic store: Candles and home fragrance brand in the US, on Mountain time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "candles",
+ "export_at": "2026-12-01T23:45:00+00:00",
+ "orders": 22849,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "units_accessories": 607,
+  "units_candles": 281,
+  "units_room_sprays": 397,
+  "units_diffusers": 147,
+  "units_gift_sets": 224,
+  "units_no_product_type": 95,
+  "sales_accessories": 17901.22,
+  "sales_candles": 10936.32,
+  "sales_room_sprays": 8609.34,
+  "sales_diffusers": 6333.4,
+  "sales_gift_sets": 3045.94,
+  "sales_no_product_type": 1993.32
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "set_pieces",
+  "store_time",
+  "cancel_refund",
+  "no_feed",
+  "paid_status"
+ ]
+}

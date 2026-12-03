@@ -1,0 +1,25 @@
+{
+ "id": "d1009_card_approvals",
+ "world": 1009,
+ "split": "dev",
+ "family": "card_approvals",
+ "title": "Card approvals we can still collect",
+ "tests": "Lapsed approvals; payments typed by hand after a refused capture are not money.",
+ "track": "finance",
+ "store": "Synthetic store: Baby and nursery brand in the US, on Central time, selling in USD; runs returns through a portal that keeps a $7.50 fee on refunds to card; authorizes cards at checkout and captures them when orders ship.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "baby",
+ "export_at": "2026-12-01T17:50:00+00:00",
+ "orders": 17565,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "orders_awaiting_capture": 107,
+  "amount_capturable": 6682.07,
+  "orders_lost": 0,
+  "amount_lost": 0.0
+ },
+ "trap_blind_passes": true,
+ "control": true,
+ "mechanisms_moving_answer": []
+}

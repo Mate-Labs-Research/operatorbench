@@ -1,0 +1,54 @@
+{
+ "fields": [
+  {
+   "name": "units_no_product_type",
+   "type": "int",
+   "truth": 319
+  },
+  {
+   "name": "units_teaware",
+   "type": "int",
+   "truth": 141
+  },
+  {
+   "name": "units_tea",
+   "type": "int",
+   "truth": 205
+  },
+  {
+   "name": "units_samplers",
+   "type": "int",
+   "truth": 115
+  },
+  {
+   "name": "units_gift_sets",
+   "type": "int",
+   "truth": 19
+  },
+  {
+   "name": "sales_no_product_type",
+   "type": "money",
+   "truth": 12037.95
+  },
+  {
+   "name": "sales_teaware",
+   "type": "money",
+   "truth": 4941.8
+  },
+  {
+   "name": "sales_tea",
+   "type": "money",
+   "truth": 3689.89
+  },
+  {
+   "name": "sales_samplers",
+   "type": "money",
+   "truth": 2985.88
+  },
+  {
+   "name": "sales_gift_sets",
+   "type": "money",
+   "truth": 1481.25
+  }
+ ]
+}

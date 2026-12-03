@@ -1,0 +1,35 @@
+{
+ "id": "d1010_monthly_close",
+ "world": 1010,
+ "split": "dev",
+ "family": "monthly_close",
+ "title": "Sales summary for November 2026",
+ "tests": "Paid sales, products only, returns by the date money really went back.",
+ "track": "finance",
+ "store": "Synthetic store: Candles and home fragrance brand in the US, on Mountain time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "candles",
+ "export_at": "2026-12-01T23:45:00+00:00",
+ "orders": 22849,
+ "draw": "natural",
+ "trap_blind_answer": {
+  "orders": 5069,
+  "gross_sales": 370612.96,
+  "discounts": 17757.96,
+  "returns": 179.1,
+  "net_sales": 352675.9,
+  "shipping": 40167.8,
+  "gift_card_sales": 2625.0
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "cancel_refund",
+  "kept_refund",
+  "return_status",
+  "no_feed",
+  "paid_status"
+ ]
+}

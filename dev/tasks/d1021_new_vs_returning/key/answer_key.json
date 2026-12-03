@@ -1,0 +1,29 @@
+{
+ "fields": [
+  {
+   "name": "new_customers",
+   "type": "int",
+   "truth": 392
+  },
+  {
+   "name": "returning_customers",
+   "type": "int",
+   "truth": 327
+  },
+  {
+   "name": "new_customer_orders",
+   "type": "int",
+   "truth": 417
+  },
+  {
+   "name": "new_customer_product_sales",
+   "type": "money",
+   "truth": 38648.98
+  },
+  {
+   "name": "returning_customer_product_sales",
+   "type": "money",
+   "truth": 26774.48
+  }
+ ]
+}

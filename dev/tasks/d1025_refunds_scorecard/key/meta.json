@@ -1,0 +1,32 @@
+{
+ "id": "d1025_refunds_scorecard",
+ "world": 1025,
+ "split": "dev",
+ "family": "refunds_scorecard",
+ "title": "Refund scorecard for the third quarter of 2026",
+ "tests": "Money really collected and really paid back; hand-typed payments and failed refunds.",
+ "track": "finance",
+ "store": "Synthetic store: Toys and games brand in the US, on Arizona time, selling in USD; runs returns through a portal that keeps a $7.50 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "toys",
+ "export_at": "2026-12-01T03:54:00+00:00",
+ "orders": 24074,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "paid_orders": 8912,
+  "collected": 612994.27,
+  "refunded_to_payment": 7775.25,
+  "store_credit_issued": 0.0,
+  "refund_rate_pct": 1.27,
+  "store_credit_share_pct": 0.0
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "cancel_refund",
+  "no_feed",
+  "paid_status"
+ ]
+}

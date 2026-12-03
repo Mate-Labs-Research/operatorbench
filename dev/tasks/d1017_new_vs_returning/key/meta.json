@@ -1,0 +1,35 @@
+{
+ "id": "d1017_new_vs_returning",
+ "world": 1017,
+ "split": "dev",
+ "family": "new_vs_returning",
+ "title": "New versus returning customers in August 2026",
+ "tests": "First paid order across the store's whole history; paid orders only.",
+ "track": "customers",
+ "store": "Synthetic store: Fine jewelry brand in the US, on Pacific time, selling in USD; moved to this platform on May 6, 2026 and imported its order history; runs returns through a portal that keeps a $5.00 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "jewelry",
+ "export_at": "2026-12-01T02:01:00+00:00",
+ "orders": 26542,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "new_customers": 1749,
+  "returning_customers": 1224,
+  "new_customer_orders": 1848,
+  "new_customer_product_sales": 1217920.18,
+  "returning_customer_product_sales": 721635.48
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "failed_refund",
+  "store_time",
+  "cancel_refund",
+  "kept_refund",
+  "return_status",
+  "no_feed",
+  "paid_status",
+  "order_count"
+ ]
+}

@@ -1,0 +1,13 @@
+# local runs and caches
+runs/
+regenerated/
+dist/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+# never commit credentials
+.env
+*.env

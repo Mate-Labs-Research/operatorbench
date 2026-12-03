@@ -1,0 +1,35 @@
+{
+ "id": "d1024_sales_tax",
+ "world": 1024,
+ "split": "dev",
+ "family": "sales_tax",
+ "title": "Sales tax by state for the third quarter of 2026",
+ "tests": "Tax customers really paid, by shipping state, less tax really given back.",
+ "track": "finance",
+ "store": "Synthetic store: Loose-leaf tea brand in the US, on Arizona time, selling in USD; runs returns through a portal that keeps a $7.50 fee on refunds to card; authorizes cards at checkout and captures them when orders ship.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "tea",
+ "export_at": "2026-12-02T07:11:00+00:00",
+ "orders": 7141,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "sales_tax_ca": 1697.24,
+  "sales_tax_wa": 632.4,
+  "sales_tax_oh": 585.22,
+  "sales_tax_tn": 391.72,
+  "sales_tax_in": 380.26,
+  "sales_tax_va": 340.84,
+  "sales_tax_md": 321.54,
+  "sales_tax_mi": 301.84,
+  "sales_tax_other_states": 129.32,
+  "sales_tax_total": 4780.38
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "swap",
+  "addon",
+  "store_time"
+ ]
+}

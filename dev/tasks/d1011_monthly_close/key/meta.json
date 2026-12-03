@@ -1,0 +1,36 @@
+{
+ "id": "d1011_monthly_close",
+ "world": 1011,
+ "split": "dev",
+ "family": "monthly_close",
+ "title": "Sales summary for August 2026",
+ "tests": "Paid sales, products only, returns by the date money really went back.",
+ "track": "finance",
+ "store": "Synthetic store: Specialty coffee roaster in the US, on Arizona time, selling in USD.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "coffee",
+ "export_at": "2026-12-01T06:06:00+00:00",
+ "orders": 24109,
+ "draw": "natural",
+ "trap_blind_answer": {
+  "orders": 2813,
+  "gross_sales": 202731.99,
+  "discounts": 45607.95,
+  "returns": 47.0,
+  "net_sales": 157077.04,
+  "shipping": 24248.92,
+  "gift_card_sales": 675.0
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "cancel_refund",
+  "kept_refund",
+  "return_status",
+  "no_feed",
+  "paid_status",
+  "shipping_basis"
+ ]
+}

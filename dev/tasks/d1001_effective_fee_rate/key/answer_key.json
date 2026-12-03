@@ -1,0 +1,24 @@
+{
+ "fields": [
+  {
+   "name": "card_charges",
+   "type": "money",
+   "truth": 366794.5
+  },
+  {
+   "name": "processing_fees",
+   "type": "money",
+   "truth": 11301.51
+  },
+  {
+   "name": "effective_rate_pct",
+   "type": "percent",
+   "truth": 3.08
+  },
+  {
+   "name": "card_charges_shipped_abroad",
+   "type": "money",
+   "truth": 971.59
+  }
+ ]
+}

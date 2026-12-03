@@ -1,0 +1,34 @@
+{
+ "id": "d1029_monthly_close",
+ "world": 1029,
+ "split": "dev",
+ "family": "monthly_close",
+ "title": "Sales summary for November 2026",
+ "tests": "Paid sales, products only, returns by the date money really went back.",
+ "track": "finance",
+ "store": "Synthetic store: Specialty coffee roaster in the US, on Mountain time, selling in USD; runs returns through a portal; authorizes cards at checkout and captures them when orders ship.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "coffee",
+ "export_at": "2026-12-02T08:58:00+00:00",
+ "orders": 13484,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "orders": 3205,
+  "gross_sales": 389620.56,
+  "discounts": 101349.12,
+  "returns": 20930.26,
+  "net_sales": 267341.18,
+  "shipping": 15940.97,
+  "gift_card_sales": 1100.0
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "kept_refund",
+  "return_status",
+  "no_feed",
+  "paid_status"
+ ]
+}

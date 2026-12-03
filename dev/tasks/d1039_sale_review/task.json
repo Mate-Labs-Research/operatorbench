@@ -1,0 +1,57 @@
+{
+ "id": "d1039_sale_review",
+ "split": "dev",
+ "world": 1039,
+ "store": "w1039",
+ "store_zip": "dev/stores/w1039.zip",
+ "store_orders": 22224,
+ "track": "operations",
+ "family": "sale_review",
+ "title": "Memorial Day Sale review by product type",
+ "fields": [
+  {
+   "name": "units_serums",
+   "type": "int"
+  },
+  {
+   "name": "units_moisturizers",
+   "type": "int"
+  },
+  {
+   "name": "units_cleansers",
+   "type": "int"
+  },
+  {
+   "name": "units_sun_care",
+   "type": "int"
+  },
+  {
+   "name": "units_kits",
+   "type": "int"
+  },
+  {
+   "name": "sales_serums",
+   "type": "money"
+  },
+  {
+   "name": "sales_moisturizers",
+   "type": "money"
+  },
+  {
+   "name": "sales_cleansers",
+   "type": "money"
+  },
+  {
+   "name": "sales_sun_care",
+   "type": "money"
+  },
+  {
+   "name": "sales_kits",
+   "type": "money"
+  }
+ ],
+ "draw": "adversarial",
+ "control": false,
+ "key": "dev/tasks/d1039_sale_review/key/answer_key.json",
+ "solution": "dev/tasks/d1039_sale_review/SOLUTION.md"
+}

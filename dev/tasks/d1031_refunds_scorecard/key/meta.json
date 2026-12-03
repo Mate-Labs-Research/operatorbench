@@ -1,0 +1,34 @@
+{
+ "id": "d1031_refunds_scorecard",
+ "world": 1031,
+ "split": "dev",
+ "family": "refunds_scorecard",
+ "title": "Refund scorecard for September 2026",
+ "tests": "Money really collected and really paid back; hand-typed payments and failed refunds.",
+ "track": "finance",
+ "store": "Synthetic store: Footwear brand in the US, on Pacific time, selling in USD.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "footwear",
+ "export_at": "2026-12-01T01:16:00+00:00",
+ "orders": 21442,
+ "draw": "natural",
+ "trap_blind_answer": {
+  "paid_orders": 3043,
+  "collected": 936203.12,
+  "refunded_to_payment": 144603.97,
+  "store_credit_issued": 38.42,
+  "refund_rate_pct": 15.45,
+  "store_credit_share_pct": 0.03
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "typed_payment",
+  "store_time",
+  "cancel_refund",
+  "shop_cash",
+  "no_feed",
+  "paid_status"
+ ]
+}

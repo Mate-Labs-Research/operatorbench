@@ -1,0 +1,30 @@
+{
+ "v20": {
+  "tickets": 192,
+  "distinct_after_normalising": 9,
+  "top5_share": 0.8229166666666666,
+  "examples_top": [
+   "\"i've been charged twice for order num! please refund the duplicate.\"",
+   "\"i sent back items from order num and was told i'd get a refund. has it gone through?\"",
+   "\"my order num says everything was delivered, but the item (item) wasn't in the box.\"",
+   "\"hi, my order num never arrived. can you check what happened?\"",
+   "\"can i still return one item (item) from order num? how much would i get back?\"",
+   "customer cust writes: \"i've sent a few things back recently. what have you actually refunded me, and is anything still on its way?\"",
+   "customer cust writes: \"do i qualify for vip yet? i feel like i've spent a lot with you this year.\""
+  ]
+ },
+ "v1": {
+  "tickets": 492,
+  "distinct_after_normalising": 340,
+  "top5_share": 0.3048780487804878,
+  "examples_top": [
+   "\"can i still return one item (item) from order num? how much would i get back?\"",
+   "customer cust writes: \"i've sent a few things back recently. what have you actually refunded me, and is anything still on its way?\"",
+   "customer cust writes: \"do i qualify for vip yet? i feel like i've spent a lot with you this year.\"",
+   "\"can i still return one item from order num? how much would i get back?\"",
+   "\"can i still return one item (a5) from order num? how much would i get back?\"",
+   "\"can i still return one item (s) from order num? how much would i get back?\"",
+   "\"where is my refund for order num?!\""
+  ]
+ }
+}

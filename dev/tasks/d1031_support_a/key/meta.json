@@ -1,0 +1,20 @@
+{
+ "id": "d1031_support_a",
+ "world": 1031,
+ "split": "dev",
+ "family": "support_a",
+ "title": "Support queue A",
+ "tests": "Tickets answered from what really happened: parcels never taken, failed refunds, lines marked sent, add-on charges, delivery dates per parcel.",
+ "track": "support",
+ "store": "Synthetic store: Footwear brand in the US, on Pacific time, selling in USD.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "footwear",
+ "export_at": "2026-12-01T01:16:00+00:00",
+ "orders": 21442,
+ "draw": "natural",
+ "trap_blind_answer": {},
+ "trap_blind_passes": null,
+ "control": false,
+ "mechanisms_moving_answer": []
+}

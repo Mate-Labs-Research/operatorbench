@@ -1,0 +1,33 @@
+{
+ "id": "d1027_effective_fee_rate",
+ "split": "dev",
+ "world": 1027,
+ "store": "w1027",
+ "store_zip": "dev/stores/w1027_payments.zip",
+ "store_orders": 8322,
+ "track": "finance",
+ "family": "effective_fee_rate",
+ "title": "What card payments cost us in November 2026",
+ "fields": [
+  {
+   "name": "card_charges",
+   "type": "money"
+  },
+  {
+   "name": "processing_fees",
+   "type": "money"
+  },
+  {
+   "name": "effective_rate_pct",
+   "type": "percent"
+  },
+  {
+   "name": "card_charges_shipped_abroad",
+   "type": "money"
+  }
+ ],
+ "draw": "adversarial",
+ "control": false,
+ "key": "dev/tasks/d1027_effective_fee_rate/key/answer_key.json",
+ "solution": "dev/tasks/d1027_effective_fee_rate/SOLUTION.md"
+}

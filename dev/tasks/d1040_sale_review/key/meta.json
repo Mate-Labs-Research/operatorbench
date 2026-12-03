@@ -1,0 +1,33 @@
+{
+ "id": "d1040_sale_review",
+ "world": 1040,
+ "split": "dev",
+ "family": "sale_review",
+ "title": "Memorial Day Sale review by product type",
+ "tests": "Sets recorded as component pieces; unpaid add-ons; replacements typed in by hand.",
+ "track": "operations",
+ "store": "Synthetic store: Stationery and planner brand in the US, on Pacific time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "stationery",
+ "export_at": "2026-12-01T08:46:00+00:00",
+ "orders": 2830,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "units_no_product_type": 258,
+  "units_pens": 110,
+  "units_planners": 80,
+  "units_accessories": 47,
+  "units_notebooks": 37,
+  "sales_no_product_type": 4448.75,
+  "sales_pens": 1640.88,
+  "sales_planners": 1364.18,
+  "sales_accessories": 924.39,
+  "sales_notebooks": 450.91
+ },
+ "trap_blind_passes": true,
+ "control": true,
+ "mechanisms_moving_answer": [
+  "store_time"
+ ]
+}

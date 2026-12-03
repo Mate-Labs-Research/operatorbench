@@ -1,0 +1,64 @@
+{
+ "fields": [
+  {
+   "name": "units_no_product_type",
+   "type": "int",
+   "truth": 225
+  },
+  {
+   "name": "units_nursery",
+   "type": "int",
+   "truth": 76
+  },
+  {
+   "name": "units_swaddles",
+   "type": "int",
+   "truth": 212
+  },
+  {
+   "name": "units_sleepwear",
+   "type": "int",
+   "truth": 77
+  },
+  {
+   "name": "units_feeding",
+   "type": "int",
+   "truth": 98
+  },
+  {
+   "name": "units_gift_sets",
+   "type": "int",
+   "truth": 3
+  },
+  {
+   "name": "sales_no_product_type",
+   "type": "money",
+   "truth": 16779.92
+  },
+  {
+   "name": "sales_nursery",
+   "type": "money",
+   "truth": 7814.19
+  },
+  {
+   "name": "sales_swaddles",
+   "type": "money",
+   "truth": 6979.2
+  },
+  {
+   "name": "sales_sleepwear",
+   "type": "money",
+   "truth": 3172.36
+  },
+  {
+   "name": "sales_feeding",
+   "type": "money",
+   "truth": 2672.64
+  },
+  {
+   "name": "sales_gift_sets",
+   "type": "money",
+   "truth": 234.6
+  }
+ ]
+}

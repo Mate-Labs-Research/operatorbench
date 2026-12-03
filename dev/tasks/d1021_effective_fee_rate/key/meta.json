@@ -1,0 +1,29 @@
+{
+ "id": "d1021_effective_fee_rate",
+ "world": 1021,
+ "split": "dev",
+ "family": "effective_fee_rate",
+ "title": "What card payments cost us in June 2026",
+ "tests": "Card charges by the day the card was charged; card processor only; cross-border and in-person rates; fees are not returned on refunds.",
+ "track": "finance",
+ "store": "Synthetic store: Skincare brand in the US, on Central time, selling in USD; runs returns through a portal that keeps a $5.00 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "skincare",
+ "export_at": "2026-12-02T14:52:00+00:00",
+ "orders": 22634,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "card_charges": 157577.27,
+  "processing_fees": 4508.83,
+  "effective_rate_pct": 2.86,
+  "card_charges_shipped_abroad": 727.89
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "payout_sent",
+  "order_date"
+ ]
+}

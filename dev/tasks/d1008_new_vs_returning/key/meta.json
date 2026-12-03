@@ -1,0 +1,35 @@
+{
+ "id": "d1008_new_vs_returning",
+ "world": 1008,
+ "split": "dev",
+ "family": "new_vs_returning",
+ "title": "New versus returning customers in June 2026",
+ "tests": "First paid order across the store's whole history; paid orders only.",
+ "track": "customers",
+ "store": "Synthetic store: Women's apparel brand in the US, on Eastern time, selling in USD.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "apparel",
+ "export_at": "2026-12-01T20:59:00+00:00",
+ "orders": 20601,
+ "draw": "natural",
+ "trap_blind_answer": {
+  "new_customers": 1524,
+  "returning_customers": 487,
+  "new_customer_orders": 1659,
+  "new_customer_product_sales": 287286.1,
+  "returning_customer_product_sales": 87252.18
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "imported",
+  "store_time",
+  "cancel_refund",
+  "kept_refund",
+  "return_status",
+  "no_feed",
+  "paid_status",
+  "order_count"
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "name": "units_planters",
+   "type": "int",
+   "truth": 1032
+  },
+  {
+   "name": "units_outdoor_decor",
+   "type": "int",
+   "truth": 456
+  },
+  {
+   "name": "units_tools",
+   "type": "int",
+   "truth": 771
+  },
+  {
+   "name": "units_tool_sets",
+   "type": "int",
+   "truth": 49
+  },
+  {
+   "name": "sales_planters",
+   "type": "money",
+   "truth": 50602.2
+  },
+  {
+   "name": "sales_outdoor_decor",
+   "type": "money",
+   "truth": 26645.94
+  },
+  {
+   "name": "sales_tools",
+   "type": "money",
+   "truth": 21056.07
+  },
+  {
+   "name": "sales_tool_sets",
+   "type": "money",
+   "truth": 5622.68
+  }
+ ]
+}

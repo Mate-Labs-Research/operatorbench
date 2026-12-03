@@ -1,0 +1,20 @@
+{
+ "id": "d1026_support_b",
+ "world": 1026,
+ "split": "dev",
+ "family": "support_b",
+ "title": "Support queue B",
+ "tests": "Tickets answered from what really happened: parcels never taken, failed refunds, lines marked sent, add-on charges, delivery dates per parcel.",
+ "track": "support",
+ "store": "Synthetic store: Women's apparel brand in the US, on Arizona time, selling in USD; moved to this platform on May 5, 2026 and imported its order history; runs returns through a portal that keeps a $10.00 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "apparel",
+ "export_at": "2026-12-02T00:47:00+00:00",
+ "orders": 18555,
+ "draw": "natural",
+ "trap_blind_answer": {},
+ "trap_blind_passes": null,
+ "control": false,
+ "mechanisms_moving_answer": []
+}

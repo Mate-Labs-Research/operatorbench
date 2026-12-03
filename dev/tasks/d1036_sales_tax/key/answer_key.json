@@ -1,0 +1,73 @@
+{
+ "fields": [
+  {
+   "name": "sales_tax_ca",
+   "type": "money",
+   "truth": 9544.19
+  },
+  {
+   "name": "sales_tax_tx",
+   "type": "money",
+   "truth": 5573.43
+  },
+  {
+   "name": "sales_tax_fl",
+   "type": "money",
+   "truth": 5029.29
+  },
+  {
+   "name": "sales_tax_il",
+   "type": "money",
+   "truth": 4105.13
+  },
+  {
+   "name": "sales_tax_wa",
+   "type": "money",
+   "truth": 3021.92
+  },
+  {
+   "name": "sales_tax_oh",
+   "type": "money",
+   "truth": 2526.86
+  },
+  {
+   "name": "sales_tax_ny",
+   "type": "money",
+   "truth": 2517.13
+  },
+  {
+   "name": "sales_tax_pa",
+   "type": "money",
+   "truth": 2458.84
+  },
+  {
+   "name": "sales_tax_mi",
+   "type": "money",
+   "truth": 2405.63
+  },
+  {
+   "name": "sales_tax_mo",
+   "type": "money",
+   "truth": 1918.75
+  },
+  {
+   "name": "sales_tax_other_states",
+   "type": "money",
+   "truth": 14984.08
+  },
+  {
+   "name": "sales_tax_total",
+   "type": "money",
+   "truth": 54085.25
+  }
+ ],
+ "readings": [
+  {
+   "name": "lenient",
+   "fields": {
+    "sales_tax_ca": 9555.03,
+    "sales_tax_total": 54096.09
+   }
+  }
+ ]
+}

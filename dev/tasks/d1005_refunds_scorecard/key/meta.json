@@ -1,0 +1,32 @@
+{
+ "id": "d1005_refunds_scorecard",
+ "world": 1005,
+ "split": "dev",
+ "family": "refunds_scorecard",
+ "title": "Refund scorecard for September 2026",
+ "tests": "Money really collected and really paid back; hand-typed payments and failed refunds.",
+ "track": "finance",
+ "store": "Synthetic store: Wellness supplements brand in the US, on Mountain time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "supplements",
+ "export_at": "2026-12-01T15:46:00+00:00",
+ "orders": 22798,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "paid_orders": 2999,
+  "collected": 401922.28,
+  "refunded_to_payment": 14144.22,
+  "store_credit_issued": 5715.65,
+  "refund_rate_pct": 4.94,
+  "store_credit_share_pct": 28.78
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "cancel_refund",
+  "no_feed",
+  "paid_status"
+ ]
+}

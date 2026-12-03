@@ -1,0 +1,18 @@
+{
+ "task": "m3_04",
+ "how": "adjudicators agree",
+ "final": {
+  "task": "m3_04",
+  "fields": [
+   {
+    "field": "shoppers_clicked",
+    "verdict": "key_right",
+    "key_value": "[redacted]",
+    "checker_value": "[redacted]",
+    "cause": "Gemini 4 Carbon counted only Mate's main SparkPost click log. The question counts every click not flagged as machine-made, and clicks exist in a second file the main log leaves out: sparkpost_preference_clicks, Mate's raw store of clicks on the email-preferences link, the same split-table artifact recorded for m3_09. The solver reproduces the key from the pack; the key stands."
+   }
+  ]
+ },
+ "recorded_at": "2026-12-04",
+ "note": "Recorded late, after the freeze: this check failed on the same SparkPost split-table artifact as m3_09 and was missed at adjudication time. Key upheld; no scored run or checker-agreement column changes."
+}

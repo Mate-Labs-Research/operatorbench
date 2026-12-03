@@ -1,0 +1,37 @@
+{
+ "id": "d1022_monthly_close",
+ "world": 1022,
+ "split": "dev",
+ "family": "monthly_close",
+ "title": "Sales summary for September 2026",
+ "tests": "Paid sales, products only, returns by the date money really went back.",
+ "track": "finance",
+ "store": "Synthetic store: Stationery and planner brand in the US, on Central time, selling in USD; authorizes cards at checkout and captures them when orders ship.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "stationery",
+ "export_at": "2026-12-01T17:02:00+00:00",
+ "orders": 23283,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "orders": 3080,
+  "gross_sales": 122219.25,
+  "discounts": 18978.7,
+  "returns": 0.0,
+  "net_sales": 103240.55,
+  "shipping": 26744.67,
+  "gift_card_sales": 2475.0
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "typed_payment",
+  "store_time",
+  "test_flag",
+  "kept_refund",
+  "return_status",
+  "no_feed",
+  "paid_status",
+  "shipping_basis"
+ ]
+}

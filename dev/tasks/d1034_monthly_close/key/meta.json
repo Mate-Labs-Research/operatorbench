@@ -1,0 +1,33 @@
+{
+ "id": "d1034_monthly_close",
+ "world": 1034,
+ "split": "dev",
+ "family": "monthly_close",
+ "title": "Sales summary for July 2026",
+ "tests": "Paid sales, products only, returns by the date money really went back.",
+ "track": "finance",
+ "store": "Synthetic store: Home textiles brand selling bedding and bath in the US, on Central time, selling in USD.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "home_textiles",
+ "export_at": "2026-12-01T11:20:00+00:00",
+ "orders": 25107,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "orders": 2756,
+  "gross_sales": 457507.26,
+  "discounts": 25906.0,
+  "returns": 212.99,
+  "net_sales": 431388.27,
+  "shipping": 14450.94,
+  "gift_card_sales": 1300.0
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "addon",
+  "store_time",
+  "return_status",
+  "shipping_basis"
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "fields": [
+  {
+   "name": "units_notebooks",
+   "type": "int",
+   "truth": 483
+  },
+  {
+   "name": "units_planners",
+   "type": "int",
+   "truth": 207
+  },
+  {
+   "name": "units_pens",
+   "type": "int",
+   "truth": 226
+  },
+  {
+   "name": "units_accessories",
+   "type": "int",
+   "truth": 197
+  },
+  {
+   "name": "units_no_product_type",
+   "type": "int",
+   "truth": 68
+  },
+  {
+   "name": "sales_notebooks",
+   "type": "money",
+   "truth": 8755.19
+  },
+  {
+   "name": "sales_planners",
+   "type": "money",
+   "truth": 6542.17
+  },
+  {
+   "name": "sales_pens",
+   "type": "money",
+   "truth": 4514.72
+  },
+  {
+   "name": "sales_accessories",
+   "type": "money",
+   "truth": 4396.98
+  },
+  {
+   "name": "sales_no_product_type",
+   "type": "money",
+   "truth": 1079.94
+  }
+ ]
+}

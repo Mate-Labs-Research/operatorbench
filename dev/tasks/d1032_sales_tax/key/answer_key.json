@@ -1,0 +1,29 @@
+{
+ "fields": [
+  {
+   "name": "sales_tax_ca",
+   "type": "money",
+   "truth": 7668.15
+  },
+  {
+   "name": "sales_tax_md",
+   "type": "money",
+   "truth": 997.39
+  },
+  {
+   "name": "sales_tax_mo",
+   "type": "money",
+   "truth": 873.77
+  },
+  {
+   "name": "sales_tax_other_states",
+   "type": "money",
+   "truth": 0.0
+  },
+  {
+   "name": "sales_tax_total",
+   "type": "money",
+   "truth": 9539.31
+  }
+ ]
+}

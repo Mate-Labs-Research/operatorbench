@@ -1,0 +1,35 @@
+{
+ "id": "d1007_sales_tax",
+ "world": 1007,
+ "split": "dev",
+ "family": "sales_tax",
+ "title": "Sales tax by state for September 2026",
+ "tests": "Tax customers really paid, by shipping state, less tax really given back.",
+ "track": "finance",
+ "store": "Synthetic store: Toys and games brand in the US, on Central time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "toys",
+ "export_at": "2026-12-02T13:29:00+00:00",
+ "orders": 23705,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "sales_tax_ca": 2901.85,
+  "sales_tax_tx": 1821.53,
+  "sales_tax_il": 857.92,
+  "sales_tax_fl": 787.34,
+  "sales_tax_oh": 648.59,
+  "sales_tax_mi": 531.65,
+  "sales_tax_va": 423.82,
+  "sales_tax_az": 416.57,
+  "sales_tax_other_states": 307.76,
+  "sales_tax_total": 8697.03
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "failed_refund",
+  "swap",
+  "store_time"
+ ]
+}

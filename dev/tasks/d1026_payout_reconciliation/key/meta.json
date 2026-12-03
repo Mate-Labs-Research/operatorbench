@@ -1,0 +1,32 @@
+{
+ "id": "d1026_payout_reconciliation",
+ "world": 1026,
+ "split": "dev",
+ "family": "payout_reconciliation",
+ "title": "Card payouts that landed in September 2026",
+ "tests": "Payouts by the day they landed; a rejected payout's sales reach the bank inside a later payout; payouts carry the previous month's sales; dispute fees sit apart from disputed amounts.",
+ "track": "finance",
+ "store": "Synthetic store: Women's apparel brand in the US, on Arizona time, selling in USD; moved to this platform on May 5, 2026 and imported its order history; runs returns through a portal that keeps a $10.00 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "apparel",
+ "export_at": "2026-12-02T00:47:00+00:00",
+ "orders": 18555,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "deposited": 378034.78,
+  "card_sales_from_month_orders": 394467.46,
+  "card_sales_from_earlier_orders": 0.0,
+  "processing_fees": 12083.26,
+  "refunds": 2665.29,
+  "chargebacks": 1564.13
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "payout_sent",
+  "payout_month",
+  "dispute_fee"
+ ]
+}

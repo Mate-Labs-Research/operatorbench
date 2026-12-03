@@ -1,0 +1,33 @@
+{
+ "id": "d1015_effective_fee_rate",
+ "split": "dev",
+ "world": 1015,
+ "store": "w1015",
+ "store_zip": "dev/stores/w1015_payments.zip",
+ "store_orders": 27582,
+ "track": "finance",
+ "family": "effective_fee_rate",
+ "title": "What card payments cost us in August 2026",
+ "fields": [
+  {
+   "name": "card_charges",
+   "type": "money"
+  },
+  {
+   "name": "processing_fees",
+   "type": "money"
+  },
+  {
+   "name": "effective_rate_pct",
+   "type": "percent"
+  },
+  {
+   "name": "card_charges_shipped_abroad",
+   "type": "money"
+  }
+ ],
+ "draw": "adversarial",
+ "control": false,
+ "key": "dev/tasks/d1015_effective_fee_rate/key/answer_key.json",
+ "solution": "dev/tasks/d1015_effective_fee_rate/SOLUTION.md"
+}

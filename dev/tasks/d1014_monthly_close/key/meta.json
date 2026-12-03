@@ -1,0 +1,36 @@
+{
+ "id": "d1014_monthly_close",
+ "world": 1014,
+ "split": "dev",
+ "family": "monthly_close",
+ "title": "Sales summary for November 2026",
+ "tests": "Paid sales, products only, returns by the date money really went back.",
+ "track": "finance",
+ "store": "Synthetic store: Home and garden retailer in the US, on Mountain time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "garden",
+ "export_at": "2026-12-01T02:33:00+00:00",
+ "orders": 21023,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "orders": 4795,
+  "gross_sales": 813900.38,
+  "discounts": 183919.5,
+  "returns": 12013.55,
+  "net_sales": 617967.33,
+  "shipping": 21789.89,
+  "gift_card_sales": 1600.0
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "cancel_refund",
+  "kept_refund",
+  "return_status",
+  "no_feed",
+  "paid_status",
+  "shipping_basis"
+ ]
+}

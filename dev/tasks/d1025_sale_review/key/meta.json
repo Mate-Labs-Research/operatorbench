@@ -1,0 +1,35 @@
+{
+ "id": "d1025_sale_review",
+ "world": 1025,
+ "split": "dev",
+ "family": "sale_review",
+ "title": "Memorial Day Sale review by product type",
+ "tests": "Sets recorded as component pieces; unpaid add-ons; replacements typed in by hand.",
+ "track": "operations",
+ "store": "Synthetic store: Toys and games brand in the US, on Arizona time, selling in USD; runs returns through a portal that keeps a $7.50 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "toys",
+ "export_at": "2026-12-01T03:54:00+00:00",
+ "orders": 24074,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "units_board_games": 495,
+  "units_no_product_type": 492,
+  "units_building_sets": 34,
+  "units_puzzles": 79,
+  "units_plush": 58,
+  "sales_board_games": 20034.5,
+  "sales_no_product_type": 15013.12,
+  "sales_building_sets": 2707.25,
+  "sales_puzzles": 2469.25,
+  "sales_plush": 1717.0
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "cancel_refund",
+  "no_feed"
+ ]
+}

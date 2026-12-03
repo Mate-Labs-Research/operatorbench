@@ -1,0 +1,32 @@
+{
+ "id": "d1016_refunds_scorecard",
+ "world": 1016,
+ "split": "dev",
+ "family": "refunds_scorecard",
+ "title": "Refund scorecard for the third quarter of 2026",
+ "tests": "Money really collected and really paid back; hand-typed payments and failed refunds.",
+ "track": "finance",
+ "store": "Synthetic store: Home textiles brand selling bedding and bath in the US, on Pacific time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "home_textiles",
+ "export_at": "2026-11-30T16:13:00+00:00",
+ "orders": 20199,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "paid_orders": 7905,
+  "collected": 2148935.86,
+  "refunded_to_payment": 33391.97,
+  "store_credit_issued": 0.0,
+  "refund_rate_pct": 1.55,
+  "store_credit_share_pct": 0.0
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "cancel_refund",
+  "no_feed",
+  "paid_status"
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "id": "s007_card_approvals",
+ "split": "preview",
+ "world": 7,
+ "store": "w007",
+ "store_zip": "preview/stores/w007.zip",
+ "store_orders": 7659,
+ "track": "finance",
+ "family": "card_approvals",
+ "title": "Card approvals we can still collect",
+ "fields": [
+  {
+   "name": "orders_awaiting_capture",
+   "type": "int"
+  },
+  {
+   "name": "amount_capturable",
+   "type": "money"
+  },
+  {
+   "name": "orders_lost",
+   "type": "int"
+  },
+  {
+   "name": "amount_lost",
+   "type": "money"
+  }
+ ],
+ "matched": false,
+ "key": "preview/tasks/s007_card_approvals/key/answer_key.json"
+}

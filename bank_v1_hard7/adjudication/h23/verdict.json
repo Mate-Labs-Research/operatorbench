@@ -1,0 +1,40 @@
+{
+ "task": "h23",
+ "how": "adjudicators agree",
+ "final": {
+  "task": "h23",
+  "fields": [
+   {
+    "field": "orders_uk",
+    "verdict": "key_right",
+    "key_value": "[redacted]",
+    "checker_value": "[redacted]",
+    "true_value": "[redacted]",
+    "cause": "GPT-6.2 Astra counts TikTok order [redacted order id] (GBP [redacted]) as paid: it carries a SUCCESS SALE transaction under Apple Pay and a full refund. The marketplace's own cancellation code on the refund record (ecom_order_unpaid_canceled_reason_other_uk) says the order was cancelled while still unpaid; it was cancelled [redacted] hours after placement, never fulfilled, and lacks the payment-method tag the channel adds to paid TikTok orders. No money moved: the key stands."
+   },
+   {
+    "field": "merchandise_sales_uk_usd",
+    "verdict": "key_right",
+    "key_value": "[redacted]",
+    "checker_value": "[redacted]",
+    "true_value": "[redacted]",
+    "cause": "The same unpaid-cancelled TikTok order (GBP [redacted] at the 6 July rate, $[redacted])."
+   }
+  ]
+ },
+ "rebuttal": {
+  "model": "gpt-6.2-astra",
+  "asked": true,
+  "answer": {
+   "fields": {
+    "orders_uk": {
+     "agree_with_reference": true
+    },
+    "merchandise_sales_uk_usd": {
+     "agree_with_reference": true
+    }
+   }
+  }
+ },
+ "note": "Exact answer values and the order identifier are redacted; the decision and reasoning are unchanged."
+}

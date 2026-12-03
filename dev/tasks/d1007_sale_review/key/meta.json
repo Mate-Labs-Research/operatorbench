@@ -1,0 +1,33 @@
+{
+ "id": "d1007_sale_review",
+ "world": 1007,
+ "split": "dev",
+ "family": "sale_review",
+ "title": "Memorial Day Sale review by product type",
+ "tests": "Sets recorded as component pieces; unpaid add-ons; replacements typed in by hand.",
+ "track": "operations",
+ "store": "Synthetic store: Toys and games brand in the US, on Central time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "toys",
+ "export_at": "2026-12-02T13:29:00+00:00",
+ "orders": 23705,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "units_plush": 727,
+  "units_building_sets": 200,
+  "units_puzzles": 406,
+  "units_board_games": 197,
+  "sales_plush": 13643.61,
+  "sales_building_sets": 12509.43,
+  "sales_puzzles": 10196.44,
+  "sales_board_games": 8389.95
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "addon",
+  "store_time",
+  "paid_status"
+ ]
+}

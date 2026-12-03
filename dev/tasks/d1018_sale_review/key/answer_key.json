@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "name": "units_cookware",
+   "type": "int",
+   "truth": 346
+  },
+  {
+   "name": "units_knives",
+   "type": "int",
+   "truth": 110
+  },
+  {
+   "name": "units_tools",
+   "type": "int",
+   "truth": 312
+  },
+  {
+   "name": "units_sets",
+   "type": "int",
+   "truth": 20
+  },
+  {
+   "name": "sales_cookware",
+   "type": "money",
+   "truth": 50990.34
+  },
+  {
+   "name": "sales_knives",
+   "type": "money",
+   "truth": 9814.36
+  },
+  {
+   "name": "sales_tools",
+   "type": "money",
+   "truth": 8441.49
+  },
+  {
+   "name": "sales_sets",
+   "type": "money",
+   "truth": 7680.0
+  }
+ ]
+}

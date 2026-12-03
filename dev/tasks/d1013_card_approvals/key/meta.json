@@ -1,0 +1,27 @@
+{
+ "id": "d1013_card_approvals",
+ "world": 1013,
+ "split": "dev",
+ "family": "card_approvals",
+ "title": "Card approvals we can still collect",
+ "tests": "Lapsed approvals; payments typed by hand after a refused capture are not money.",
+ "track": "finance",
+ "store": "Synthetic store: Footwear brand in the US, on Mountain time, selling in USD; runs returns through a portal; authorizes cards at checkout and captures them when orders ship.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "footwear",
+ "export_at": "2026-12-01T09:44:00+00:00",
+ "orders": 5839,
+ "draw": "natural",
+ "trap_blind_answer": {
+  "orders_awaiting_capture": 74,
+  "amount_capturable": 13615.38,
+  "orders_lost": 1,
+  "amount_lost": 107.61
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "approval_status"
+ ]
+}

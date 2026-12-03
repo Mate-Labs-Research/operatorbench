@@ -1,0 +1,39 @@
+{
+ "id": "d1016_sale_review",
+ "world": 1016,
+ "split": "dev",
+ "family": "sale_review",
+ "title": "Labor Day Sale review by product type",
+ "tests": "Sets recorded as component pieces; unpaid add-ons; replacements typed in by hand.",
+ "track": "operations",
+ "store": "Synthetic store: Home textiles brand selling bedding and bath in the US, on Pacific time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "home_textiles",
+ "export_at": "2026-11-30T16:13:00+00:00",
+ "orders": 20199,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "units_no_product_type": 920,
+  "units_blankets": 357,
+  "units_pillows": 621,
+  "units_sheets": 266,
+  "units_bath_sets": 234,
+  "units_towels": 270,
+  "sales_no_product_type": 94477.13,
+  "sales_blankets": 37251.68,
+  "sales_pillows": 32906.79,
+  "sales_sheets": 31465.53,
+  "sales_bath_sets": 12480.0,
+  "sales_towels": 10603.41
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "set_pieces",
+  "imported",
+  "store_time",
+  "no_feed",
+  "paid_status"
+ ]
+}

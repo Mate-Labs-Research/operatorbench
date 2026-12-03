@@ -1,0 +1,33 @@
+{
+ "id": "d1006_refunds_scorecard",
+ "world": 1006,
+ "split": "dev",
+ "family": "refunds_scorecard",
+ "title": "Refund scorecard for the third quarter of 2026",
+ "tests": "Money really collected and really paid back; hand-typed payments and failed refunds.",
+ "track": "finance",
+ "store": "Synthetic store: Loose-leaf tea brand in the US, on Pacific time, selling in USD; runs returns through a portal that keeps a $10.00 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "tea",
+ "export_at": "2026-12-01T05:03:00+00:00",
+ "orders": 22567,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "paid_orders": 8828,
+  "collected": 804535.13,
+  "refunded_to_payment": 20631.44,
+  "store_credit_issued": 31.5,
+  "refund_rate_pct": 2.57,
+  "store_credit_share_pct": 0.15
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "cancel_refund",
+  "shop_cash",
+  "no_feed",
+  "paid_status"
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "d1028_new_vs_returning",
+ "world": 1028,
+ "split": "dev",
+ "family": "new_vs_returning",
+ "title": "New versus returning customers in October 2026",
+ "tests": "First paid order across the store's whole history; paid orders only.",
+ "track": "customers",
+ "store": "Synthetic store: Candles and home fragrance brand in the US, on Central time, selling in USD.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "candles",
+ "export_at": "2026-12-01T10:09:00+00:00",
+ "orders": 19686,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "new_customers": 712,
+  "returning_customers": 2266,
+  "new_customer_orders": 748,
+  "new_customer_product_sales": 118494.19,
+  "returning_customer_product_sales": 317461.12
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "cancel_refund",
+  "kept_refund",
+  "return_status",
+  "no_feed",
+  "paid_status",
+  "order_count"
+ ]
+}

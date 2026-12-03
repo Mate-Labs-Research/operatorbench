@@ -1,0 +1,31 @@
+{
+ "id": "d1021_new_vs_returning",
+ "world": 1021,
+ "split": "dev",
+ "family": "new_vs_returning",
+ "title": "New versus returning customers in June 2026",
+ "tests": "First paid order across the store's whole history; paid orders only.",
+ "track": "customers",
+ "store": "Synthetic store: Skincare brand in the US, on Central time, selling in USD; runs returns through a portal that keeps a $5.00 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "skincare",
+ "export_at": "2026-12-02T14:52:00+00:00",
+ "orders": 22634,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "new_customers": 513,
+  "returning_customers": 387,
+  "new_customer_orders": 561,
+  "new_customer_product_sales": 34577.12,
+  "returning_customer_product_sales": 30882.35
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "return_status",
+  "paid_status",
+  "order_count"
+ ]
+}

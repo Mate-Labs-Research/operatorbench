@@ -1,0 +1,35 @@
+{
+ "id": "d1030_monthly_close",
+ "world": 1030,
+ "split": "dev",
+ "family": "monthly_close",
+ "title": "Sales summary for June 2026",
+ "tests": "Paid sales, products only, returns by the date money really went back.",
+ "track": "finance",
+ "store": "Synthetic store: Home fitness brand in Canada, on Atlantic time, selling in CAD; runs returns through a portal.",
+ "country": "CA",
+ "currency": "CAD",
+ "vertical": "fitness",
+ "export_at": "2026-12-01T20:05:00+00:00",
+ "orders": 22678,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "orders": 2233,
+  "gross_sales": 996086.39,
+  "discounts": 68242.97,
+  "returns": 5634.8,
+  "net_sales": 922208.62,
+  "shipping": 4709.05,
+  "gift_card_sales": 300.0
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "imported",
+  "store_time",
+  "cancel_refund",
+  "no_feed",
+  "paid_status",
+  "shipping_basis"
+ ]
+}

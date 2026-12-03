@@ -1,0 +1,34 @@
+{
+ "id": "d1022_new_vs_returning",
+ "world": 1022,
+ "split": "dev",
+ "family": "new_vs_returning",
+ "title": "New versus returning customers in August 2026",
+ "tests": "First paid order across the store's whole history; paid orders only.",
+ "track": "customers",
+ "store": "Synthetic store: Stationery and planner brand in the US, on Central time, selling in USD; authorizes cards at checkout and captures them when orders ship.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "stationery",
+ "export_at": "2026-12-01T17:02:00+00:00",
+ "orders": 23283,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "new_customers": 2117,
+  "returning_customers": 589,
+  "new_customer_orders": 2216,
+  "new_customer_product_sales": 72845.03,
+  "returning_customer_product_sales": 21255.61
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "typed_payment",
+  "store_time",
+  "test_flag",
+  "return_status",
+  "no_feed",
+  "paid_status",
+  "order_count"
+ ]
+}

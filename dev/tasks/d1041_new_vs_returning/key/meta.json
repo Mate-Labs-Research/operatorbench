@@ -1,0 +1,34 @@
+{
+ "id": "d1041_new_vs_returning",
+ "world": 1041,
+ "split": "dev",
+ "family": "new_vs_returning",
+ "title": "New versus returning customers in November 2026",
+ "tests": "First paid order across the store's whole history; paid orders only.",
+ "track": "customers",
+ "store": "Synthetic store: Wellness supplements brand in the US, on Eastern time, selling in USD; runs returns through a portal; authorizes cards at checkout and captures them when orders ship.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "supplements",
+ "export_at": "2026-12-02T15:06:00+00:00",
+ "orders": 28583,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "new_customers": 2959,
+  "returning_customers": 2536,
+  "new_customer_orders": 3092,
+  "new_customer_product_sales": 166881.52,
+  "returning_customer_product_sales": 171670.57
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "addon",
+  "store_time",
+  "kept_refund",
+  "return_status",
+  "no_feed",
+  "paid_status",
+  "order_count"
+ ]
+}

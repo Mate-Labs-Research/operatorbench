@@ -1,0 +1,32 @@
+{
+ "id": "d1021_monthly_close",
+ "world": 1021,
+ "split": "dev",
+ "family": "monthly_close",
+ "title": "Sales summary for November 2026",
+ "tests": "Paid sales, products only, returns by the date money really went back.",
+ "track": "finance",
+ "store": "Synthetic store: Skincare brand in the US, on Central time, selling in USD; runs returns through a portal that keeps a $5.00 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "skincare",
+ "export_at": "2026-12-02T14:52:00+00:00",
+ "orders": 22634,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "orders": 3725,
+  "gross_sales": 393892.09,
+  "discounts": 84785.72,
+  "returns": 405.58,
+  "net_sales": 308700.79,
+  "shipping": 10077.36,
+  "gift_card_sales": 550.0
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "return_status",
+  "paid_status"
+ ]
+}

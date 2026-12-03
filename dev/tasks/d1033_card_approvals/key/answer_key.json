@@ -1,0 +1,24 @@
+{
+ "fields": [
+  {
+   "name": "orders_awaiting_capture",
+   "type": "int",
+   "truth": 259
+  },
+  {
+   "name": "amount_capturable",
+   "type": "money",
+   "truth": 28757.79
+  },
+  {
+   "name": "orders_lost",
+   "type": "int",
+   "truth": 3
+  },
+  {
+   "name": "amount_lost",
+   "type": "money",
+   "truth": 376.36
+  }
+ ]
+}

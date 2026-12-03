@@ -1,0 +1,29 @@
+{
+ "id": "d1028_ship_speed",
+ "world": 1028,
+ "split": "dev",
+ "family": "ship_speed",
+ "title": "How fast August 2026's orders went out",
+ "tests": "Parcels taken as the records show it (TAKEN_DEF): a label with no tracking event counts from the label unless its goods were sent again because it never left; lines an app marked sent in a parcel that had already left were never sent.",
+ "track": "operations",
+ "store": "Synthetic store: Candles and home fragrance brand in the US, on Central time, selling in USD.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "candles",
+ "export_at": "2026-12-01T10:09:00+00:00",
+ "orders": 19686,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "orders": 2703,
+  "first_parcel_within_3_business_days_pct": 91.27,
+  "not_fully_sent_by_cutoff": 148
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "false_fulfillment",
+  "store_time",
+  "no_feed",
+  "paid_status"
+ ]
+}

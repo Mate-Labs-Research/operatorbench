@@ -1,0 +1,31 @@
+{
+ "id": "d1007_disputes_quarter",
+ "world": 1007,
+ "split": "dev",
+ "family": "disputes_quarter",
+ "title": "Disputes opened in this quarter so far (October 1, 2026 through now)",
+ "tests": "Dispute fees are kept even on won disputes; open disputes in two statuses; refunds that failed or were swaps do not make an order refunded; the store can lose twice.",
+ "track": "finance",
+ "store": "Synthetic store: Toys and games brand in the US, on Central time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "toys",
+ "export_at": "2026-12-02T13:29:00+00:00",
+ "orders": 23705,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "disputes_opened": 30,
+  "disputes_lost": 7,
+  "lost_cost": 371.13,
+  "disputes_still_open": 23,
+  "still_open_amount": 2062.8,
+  "refunded_before_dispute": 7,
+  "refunded_before_dispute_cost": 738.74
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "swap",
+  "dispute_fee"
+ ]
+}

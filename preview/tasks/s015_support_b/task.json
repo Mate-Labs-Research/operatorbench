@@ -1,0 +1,83 @@
+{
+ "id": "s015_support_b",
+ "split": "preview",
+ "world": 15,
+ "store": "w015",
+ "store_zip": "preview/stores/w015.zip",
+ "store_orders": 5822,
+ "track": "support",
+ "family": "support_b",
+ "title": "Support queue B",
+ "fields": [
+  {
+   "name": "t1_carrier_took_parcel",
+   "type": "string"
+  },
+  {
+   "name": "t1_resent_on",
+   "type": "string"
+  },
+  {
+   "name": "t2_can_return",
+   "type": "string"
+  },
+  {
+   "name": "t2_refund_to_payment",
+   "type": "money"
+  },
+  {
+   "name": "t2_store_credit_option",
+   "type": "money"
+  },
+  {
+   "name": "t3_paid_back_last_60_days",
+   "type": "money"
+  },
+  {
+   "name": "t3_store_credit_last_60_days",
+   "type": "money"
+  },
+  {
+   "name": "t3_still_owed",
+   "type": "money"
+  },
+  {
+   "name": "t4_paid_back_to_payment",
+   "type": "money"
+  },
+  {
+   "name": "t4_store_credit_issued",
+   "type": "money"
+  },
+  {
+   "name": "t4_still_owed",
+   "type": "money"
+  },
+  {
+   "name": "t5_successful_charges",
+   "type": "int"
+  },
+  {
+   "name": "t5_total_charged",
+   "type": "money"
+  },
+  {
+   "name": "t5_second_charge_paid_for",
+   "type": "string"
+  },
+  {
+   "name": "t6_item_left_warehouse",
+   "type": "string"
+  },
+  {
+   "name": "t6_already_refunded",
+   "type": "money"
+  },
+  {
+   "name": "t6_refund_due_now",
+   "type": "money"
+  }
+ ],
+ "matched": false,
+ "key": "preview/tasks/s015_support_b/key/answer_key.json"
+}

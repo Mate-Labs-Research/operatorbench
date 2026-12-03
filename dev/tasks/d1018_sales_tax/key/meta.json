@@ -1,0 +1,33 @@
+{
+ "id": "d1018_sales_tax",
+ "world": 1018,
+ "split": "dev",
+ "family": "sales_tax",
+ "title": "Sales tax by state for September 2026",
+ "tests": "Tax customers really paid, by shipping state, less tax really given back.",
+ "track": "finance",
+ "store": "Synthetic store: Cookware brand in the US, on Eastern time, selling in USD; runs returns through a portal that keeps a $7.50 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "kitchen",
+ "export_at": "2026-12-01T19:31:00+00:00",
+ "orders": 8283,
+ "draw": "natural",
+ "trap_blind_answer": {
+  "sales_tax_ca": 5130.18,
+  "sales_tax_tx": 1907.46,
+  "sales_tax_il": 1437.53,
+  "sales_tax_pa": 1337.04,
+  "sales_tax_ny": 1322.86,
+  "sales_tax_fl": 1315.83,
+  "sales_tax_az": 1118.52,
+  "sales_tax_oh": 967.87,
+  "sales_tax_other_states": 9059.45,
+  "sales_tax_total": 23596.74
+ },
+ "trap_blind_passes": true,
+ "control": true,
+ "mechanisms_moving_answer": [
+  "store_time"
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "fields": [
+  {
+   "name": "units_no_product_type",
+   "type": "int",
+   "truth": 392
+  },
+  {
+   "name": "units_cookware",
+   "type": "int",
+   "truth": 214
+  },
+  {
+   "name": "units_knives",
+   "type": "int",
+   "truth": 253
+  },
+  {
+   "name": "units_sets",
+   "type": "int",
+   "truth": 34
+  },
+  {
+   "name": "units_tools",
+   "type": "int",
+   "truth": 333
+  },
+  {
+   "name": "sales_no_product_type",
+   "type": "money",
+   "truth": 28639.41
+  },
+  {
+   "name": "sales_cookware",
+   "type": "money",
+   "truth": 26710.31
+  },
+  {
+   "name": "sales_knives",
+   "type": "money",
+   "truth": 18778.1
+  },
+  {
+   "name": "sales_sets",
+   "type": "money",
+   "truth": 9040.9
+  },
+  {
+   "name": "sales_tools",
+   "type": "money",
+   "truth": 8582.24
+  }
+ ]
+}

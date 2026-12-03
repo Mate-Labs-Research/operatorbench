@@ -1,0 +1,1 @@
+{"task": "h23", "model": "gpt-6.2-astra (pre-freeze check rebuttal)", "answer": {"fields": {"orders_uk": {"agree_with_reference": true}, "merchandise_sales_uk_usd": {"agree_with_reference": true}}}}

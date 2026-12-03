@@ -1,0 +1,34 @@
+{
+ "id": "d1013_monthly_close",
+ "world": 1013,
+ "split": "dev",
+ "family": "monthly_close",
+ "title": "Sales summary for September 2026",
+ "tests": "Paid sales, products only, returns by the date money really went back.",
+ "track": "finance",
+ "store": "Synthetic store: Footwear brand in the US, on Mountain time, selling in USD; runs returns through a portal; authorizes cards at checkout and captures them when orders ship.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "footwear",
+ "export_at": "2026-12-01T09:44:00+00:00",
+ "orders": 5839,
+ "draw": "natural",
+ "trap_blind_answer": {
+  "orders": 793,
+  "gross_sales": 149770.18,
+  "discounts": 15667.49,
+  "returns": 7201.49,
+  "net_sales": 126901.2,
+  "shipping": 3591.15,
+  "gift_card_sales": 200.0
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "kept_refund",
+  "return_status",
+  "no_feed",
+  "paid_status"
+ ]
+}

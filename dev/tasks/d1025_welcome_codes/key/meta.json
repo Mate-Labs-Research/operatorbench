@@ -1,0 +1,35 @@
+{
+ "id": "d1025_welcome_codes",
+ "world": 1025,
+ "split": "dev",
+ "family": "welcome_codes",
+ "title": "Which welcome code brings in better customers",
+ "tests": "Checkout basket without add-ons accepted after payment; first paid order across all history.",
+ "track": "customers",
+ "store": "Synthetic store: Toys and games brand in the US, on Arizona time, selling in USD; runs returns through a portal that keeps a $7.50 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "toys",
+ "export_at": "2026-12-01T03:54:00+00:00",
+ "orders": 24074,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "start10_new_customers": 2588,
+  "start10_avg_basket": 59.03,
+  "start10_discount_total": 37231.96,
+  "start10_repeat_60d_pct": 18.89,
+  "welcome15_new_customers": 1073,
+  "welcome15_avg_basket": 98.61,
+  "welcome15_discount_total": 28317.35,
+  "welcome15_repeat_60d_pct": 18.36
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "addon",
+  "store_time",
+  "cancel_refund",
+  "no_feed",
+  "paid_status"
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "id": "s003_sale_review",
+ "split": "preview",
+ "world": 3,
+ "store": "w003",
+ "store_zip": "preview/stores/w003.zip",
+ "store_orders": 13966,
+ "track": "operations",
+ "family": "sale_review",
+ "title": "Labor Day Sale review by product type",
+ "fields": [
+  {
+   "name": "units_equipment",
+   "type": "int"
+  },
+  {
+   "name": "units_coffee",
+   "type": "int"
+  },
+  {
+   "name": "units_merch",
+   "type": "int"
+  },
+  {
+   "name": "units_tasting_sets",
+   "type": "int"
+  },
+  {
+   "name": "sales_equipment",
+   "type": "money"
+  },
+  {
+   "name": "sales_coffee",
+   "type": "money"
+  },
+  {
+   "name": "sales_merch",
+   "type": "money"
+  },
+  {
+   "name": "sales_tasting_sets",
+   "type": "money"
+  }
+ ],
+ "matched": false,
+ "key": "preview/tasks/s003_sale_review/key/answer_key.json"
+}

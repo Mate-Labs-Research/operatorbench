@@ -1,0 +1,195 @@
+gateway,formatted_gateway,stores,paid_txns,paid_orders,paid_amount,auth_ok,refund_ok,refund_fail,other_status,paid_web,paid_draft,paid_pos,paid_app_other
+shopify_payments,Shopify Payments,501,6635993,6535250,797157242,4048133,324668,245,1459,3882644,62739,107735,2582875
+shop_cash,Shop Cash,402,71569,71567,1849954,75531,2487,0,62,350,0,0,71219
+gift_card,Gift Card,313,121445,81475,7663950,6419,10728,0,38,63537,234,3612,54062
+manual,Manual,300,44570,44521,9168757,2605,3375,0,15584,7455,4983,92,32040
+paypal,Paypal,181,262693,259397,23606683,155470,9011,91,1,98724,797,4,163168
+tiktok_shop,Tiktok Shop,164,380116,380116,17398647,0,16413,0,0,0,0,0,380116
+,,109,322356,321038,20871599,11829,33471,0,26,0,0,0,322356
+Klarna,Klarna Payments For Enterprise,73,28616,28614,4217111,23854,2371,1,334,21482,54,0,7080
+shopify_store_credit,Shopify Store Credit,71,9416,9323,418514,7596,3621,0,1,4860,2645,31,1880
+Afterpay US (New),Afterpay Us (New),65,36503,36500,5225769,26572,1679,2,45,26903,12,0,9588
+Affirm,Affirm,56,5309,5308,3534439,2591,396,4,241,1793,20,0,3496
+Stripe Card Payments,Stripe Card Payments,49,175198,175198,11561012,23291,1547,8,22,891,0,0,174307
+cash,Cash,48,5474,5442,896245,0,572,0,0,2,0,4931,541
+Afterpay,Afterpay (New),38,2929,2925,439627,1375,196,0,5,2134,12,0,783
+authorize.net,Authorize.Net,35,207626,202777,18257813,16731,3898,188,143,89439,5180,6,113001
+amazon,Amazon,33,43684,43684,3543008,0,111,0,0,0,0,0,43684
+Global-e Onsite Payments,Global E Onsite Payments,30,50481,50481,6064103,43921,2383,0,197,43800,80,0,6601
+Global-e Payments,Global E Payments,29,16846,16846,2152621,0,719,0,56,14848,12,0,1986
+PayPal,Pay Pal,27,18404,18404,1446218,0,634,0,0,0,0,0,18404
+Credit/debit card,Credit/Debit Card,25,29623,29623,1560596,0,1123,0,0,0,0,0,29623
+ApplePay,Apple Pay,24,45259,45258,2473469,0,1917,0,0,29,0,0,45230
+TikTok PayLater,Tik Tok Pay Later,24,8378,8378,536595,0,441,0,0,0,0,0,8378
+Sezzle Payments,Sezzle Payments,23,5517,5517,715948,3414,182,9,0,4316,17,0,1184
+Google Pay,Google Pay,23,2492,2492,118755,0,81,0,0,0,0,0,2492
+Rokt,Rokt,23,633,633,123348,0,173,0,0,0,0,0,633
+Pay With Flex,Pay With Flex,22,3934,3928,886459,0,177,0,10,3195,13,0,726
+Afterpay (New),Afterpay (New),21,6066,6066,728574,643,213,0,3,5541,17,1,507
+Venmo,Venmo,21,3327,3327,156156,0,94,0,0,0,0,0,3327
+TrueMed,Truemed,21,1563,1563,602299,25,52,0,3,1439,15,0,109
+ApplePay + TikTok Shop Balance,Apple Pay + Tik Tok Shop Balance,20,882,882,53121,0,86,0,0,0,0,0,882
+TikTok Shop Balance,Tik Tok Shop Balance,19,539,539,20965,0,41,0,0,0,0,0,539
+Truemed,Truemed,17,14588,14588,3733250,916,740,6,3,14271,5,0,312
+PayPal PayLater,Pay Pal Pay Later,17,758,758,54849,0,75,0,0,0,0,0,758
+Credit/debit card + TikTok Shop Balance,Credit/Debit Card + Tik Tok Shop Balance,17,522,522,29292,0,50,0,0,0,0,0,522
+Klarna Pay over time,Klarna Pay Over Time,17,339,339,26662,0,18,0,0,0,0,0,339
+MARKETPLACE,Marketplace,17,219,219,30449,0,0,0,0,0,0,0,219
+TikTok Shop Balance + PayPal,Tik Tok Shop Balance + Pay Pal,17,210,210,12054,0,15,0,0,0,0,0,210
+Venmo + TikTok Shop Balance,Venmo + Tik Tok Shop Balance,13,94,94,4464,0,7,0,0,0,0,0,94
+Convictional,Convictional,12,479,479,30153,0,8,0,0,0,0,0,479
+paypal,Pay Pal Express Checkout,12,0,0,0,0,0,0,0,0,0,0,0
+PayPal Braintree,Pay Pal Braintree,10,101028,101028,3928096,91982,377,14,0,0,0,0,101028
+TikTok PayLater + TikTok Shop Balance,Tik Tok Pay Later + Tik Tok Shop Balance,10,63,63,5614,0,13,0,0,0,0,0,63
+Google Pay + TikTok Shop Balance,Google Pay + Tik Tok Shop Balance,10,43,43,2908,0,1,0,0,0,0,0,43
+targetplus,Targetplus,8,1792,1792,154777,0,55,0,0,0,0,0,1792
+Cash App Pay,Cash App Pay,8,1000,1000,103717,1000,45,0,3,859,0,0,141
+Pay with FSA/HSA,Pay With Fsa/Hsa,8,700,700,270925,0,19,1,16,685,12,0,3
+ebay,Ebay,7,61,61,4026,0,2,0,0,0,0,0,61
+PayPal + TikTok Shop Balance,Pay Pal + Tik Tok Shop Balance,7,18,18,1452,0,3,0,0,0,0,0,18
+walmart,Walmart,6,947,947,34364,0,2,0,0,0,0,0,947
+Payoneer Checkout Klarna,Payoneer Checkout Klarna,5,428,428,68437,0,18,0,34,399,2,0,27
+Payoneer Checkout Affirm,Payoneer Checkout Affirm,5,378,378,62465,0,9,0,26,352,1,0,25
+Airwallex Klarna,Airwallex Klarna,5,357,357,43814,184,4,0,0,172,0,0,185
+ShopifyPayments,Shopify Payments,5,0,0,0,0,28,0,0,0,0,0,0
+tiktok,Tiktok,4,17099,17099,1676934,0,2638,0,0,0,0,0,17099
+Zip Payments (US),Zip (Us),4,1130,1130,152560,1115,35,0,4,863,0,0,267
+PayPal PayLater + TikTok Shop Balance,Pay Pal Pay Later + Tik Tok Shop Balance,4,11,11,957,0,3,0,0,0,0,0,11
+cash,Shopify Payments,4,0,0,0,0,797,0,0,0,0,0,0
+shopify_payments,Shop Pay,3,20213,19756,2005015,13429,2922,0,5,14162,350,0,5701
+stripe,Stripe,3,3525,3525,54354,0,42,0,0,0,0,0,3525
+zest,Zest,3,645,645,123534,0,1,0,0,0,0,0,645
+Payoneer Checkout Native Cards,Payoneer Checkout Native Cards,3,395,395,136276,0,15,0,0,286,98,0,11
+Payoneer Checkout Afterpay,Payoneer Checkout Afterpay,3,245,245,39275,0,13,0,4,233,0,0,12
+CCARD,Ccard,3,233,233,56827,0,26,0,0,0,0,0,233
+Walmart,Walmart,3,105,105,35874,0,26,0,0,0,0,0,105
+GIFT CARD,Gift Card,3,7,7,386,0,0,0,0,0,0,0,7
+braintree,Braintree,3,2,2,92,0,0,0,1,0,0,0,2
+manual,Shopify Payments,3,0,0,0,0,21357,4,0,0,0,0,0
+frate-exchange-left-to-refund,Shopify Payments,3,0,0,0,0,15,0,0,0,0,0,0
+custom,Custom,2,53835,53835,4664576,0,2318,0,0,0,0,0,53835
+Authorize.net,Authorize.Net,2,30542,30542,3976290,0,1296,0,0,0,0,0,30542
+Adyen Payments - Credit Cards,Adyen Payments   Credit Cards,2,15148,15148,1588325,14689,2907,4,2,12662,0,0,2486
+NARVAR_RETURNS_CREDIT,Narvar Returns Credit,2,5386,5386,592297,0,581,0,0,0,0,0,5386
+Apple Pay,Apple Pay,2,2393,2393,46092,0,17,0,0,0,0,0,2393
+manual (PayPal Braintree),Manual (Pay Pal Braintree),2,1902,1902,203091,0,61,0,0,0,0,0,1902
+manual (paypal),Manual (Paypal),2,620,620,63881,0,16,0,0,0,0,0,620
+Klarna,Klarna,2,281,281,7121,0,0,0,0,0,0,0,281
+ClearPay,Clear Pay,2,216,216,5628,0,1,0,0,0,0,0,216
+Square,Square,2,176,176,20072,0,4,0,0,0,0,176,0
+Synchrony Financing – Pay Over Time,Synchrony Financing – Pay Over Time,2,112,112,532843,112,15,0,4,3,1,0,108
+Bread Pay,Bread Pay,2,60,60,594626,0,3,0,0,36,24,0,0
+Klarna - Oceanpayment,Pay With Klarna,2,57,57,20532,0,4,0,0,57,0,0,0
+Airwallex - Cards and Local Payment Methods,Airwallex   Cards And Local Payment Methods,2,41,41,6084,10,0,0,0,31,0,0,10
+Croissant Pay,Croissant Pay,2,38,38,98189,0,8,0,0,31,1,0,6
+Amazon.com,Amazon.Com,2,30,30,8657,0,0,0,0,0,0,0,30
+airgoods,Airgoods,2,30,30,4033,0,0,0,0,0,0,0,30
+bogus,(For Testing) Bogus Gateway,2,19,19,12161,14,9,0,0,19,0,0,0
+TikTok PayLater Powered by Klarna,Tik Tok Pay Later Powered By Klarna,2,17,17,1680,0,0,0,0,0,0,0,17
+recharge_credits,Recharge Credits,2,12,10,978,0,0,0,0,0,0,0,12
+Tiktok,Tiktok,2,9,9,899,0,0,0,0,0,0,0,9
+authorize,Authorize,2,8,8,739,0,0,0,0,0,0,0,8
+PIPO Allowance,Pipo Allowance,2,7,7,309,0,0,0,0,0,0,0,7
+SHEIN,Shein,2,5,5,5728,0,2,0,0,0,0,0,5
+bogus,Bogus,2,4,4,3760,0,0,0,0,0,0,0,4
+SHOPIFY_PAYMENTS,Shopify Payments,2,0,0,0,0,46,0,0,0,0,0,0
+bogus,Shopify Payments,2,0,0,0,0,436,0,0,0,0,0,0
+shop_cash,Shopify Payments,2,0,0,0,0,5,0,0,0,0,0,0
+StripeV2,Stripe V2,1,2974,2974,341544,0,149,0,0,0,0,0,2974
+PayPal Express Checkout,Pay Pal Express Checkout,1,2874,2874,132793,0,0,0,0,0,0,0,2874
+EXTERNAL,External,1,2586,2586,1253114,0,39,0,0,0,0,0,2586
+Klarna - UseePay,Klarna   Usee Pay,1,1525,1525,270803,0,114,1,34,1512,5,0,8
+[store] Store Credit,[store] Store Credit,1,1415,1121,186934,515,11,0,2,0,0,0,1415
+partner_shops,Partner Shops,1,1263,1263,729983,0,592,0,0,0,0,0,1263
+afterpay - UseePay,Afterpay,1,1091,1091,180818,0,67,0,0,1079,2,0,10
+Affirm Payments App,Affirm,1,1088,1088,627205,1092,192,0,12,1088,0,0,0
+send_to_many,Send To Many,1,825,825,139762,0,4,0,0,0,0,0,825
+NARVAR_PAY,Narvar Pay,1,690,690,23775,0,116,0,0,0,0,0,690
+TTS Pay,Tts Pay,1,667,667,14440,0,40,0,0,0,0,0,667
+store-credit,Store Credit,1,570,570,179338,0,100,0,0,0,0,0,570
+External Credit,External Credit,1,428,425,57129,0,6,0,0,0,0,428,0
+External Terminal - Visa,External Terminal   Visa,1,275,264,94569,0,2,0,0,0,0,275,0
+Cybersource,Cybersource,1,273,270,16819,358,4,0,1,2,0,0,271
+Wholster - Net 5,Wholster   Net 5,1,260,260,18614,269,0,0,0,0,0,0,260
+Package Protection Reorders,Package Protection Reorders,1,198,198,5516,0,1,0,0,0,0,0,198
+NARVAR_ADJUSTMENT,Narvar Adjustment,1,187,187,699,0,4,0,0,0,0,0,187
+MarketTime,Market Time,1,151,151,82918,0,0,0,0,0,0,0,151
+Zip (US),Zip (Us),1,146,146,33391,157,11,0,0,0,3,0,143
+External Terminal - Mastercard,External Terminal   Mastercard,1,145,145,49594,0,0,0,0,0,0,145,0
+Wholster - Standard Payment,Wholster   Standard Payment,1,131,131,11282,0,0,0,0,0,0,0,131
+legacy_oms_charge,Legacy Oms Charge,1,72,72,4558,0,1,0,0,0,0,0,72
+"Flex Pay | Buy Now, Pay Later","Flex Pay | Buy Now, Pay Later",1,66,66,270012,66,4,0,5,48,18,0,0
+Employee Payroll Deduction,Employee Payroll Deduction,1,65,65,19044,0,6,0,68,65,0,0,0
+Payoneer Checkout,Payoneer Checkout,1,54,54,9154,0,3,0,1,54,0,0,0
+Resolve Pay,Resolve Pay,1,47,47,843446,47,17,0,0,0,10,0,37
+Klickly,Klickly,1,45,45,1735,45,0,0,0,0,0,0,45
+Purple Dot,Purple Dot,1,41,41,4834,0,2,0,0,0,0,0,41
+ZELLE,Zelle,1,31,30,18595,0,0,0,0,0,0,31,0
+GooglePay,Google Pay,1,30,30,3785,0,3,0,0,29,0,0,1
+SensePass - Klarna,Sense Pass   Klarna,1,27,27,4594,0,1,0,0,0,0,27,0
+Bank Deposit,Bank Deposit,1,24,22,39746,0,0,0,0,20,4,0,0
+Credit card installment,Credit Card Installment,1,21,21,2238,0,3,0,0,0,0,0,21
+manual (Nordstrom),Manual (Nordstrom),1,21,21,4648,0,0,0,0,0,0,0,21
+External Terminal - American Express,External Terminal   American Express,1,20,20,5962,0,0,0,0,0,0,20,0
+Redo Exchange Credit,Redo Exchange Credit,1,15,15,1033,0,1,0,0,0,0,0,15
+Oceanpayment,Credit/Debit Card,1,12,12,2646,0,0,0,0,12,0,0,0
+Stripe Direct Charge,Stripe Direct Charge,1,10,6,662,0,0,0,0,0,0,0,10
+Bizum,Bizum,1,9,9,224,0,1,0,0,0,0,0,9
+PayPal Braintree + PayPal Express Checkout,Pay Pal Braintree + Pay Pal Express Checkout,1,8,8,302,0,0,0,0,0,0,0,8
+SensePass - Afterpay,Sense Pass   Afterpay,1,8,8,1780,0,0,0,0,0,0,8,0
+No Charge,No Charge,1,7,7,525,0,0,0,0,0,0,7,0
+EBAY,Ebay,1,6,6,279,0,1,0,0,0,0,0,6
+Pay by Wire,Pay By Wire,1,6,6,56976,0,1,0,0,0,6,0,0
+Credit Terms,Credit Terms,1,6,5,16152,0,1,0,0,0,6,0,0
+Fragrance Free Nation,Fragrance Free Nation,1,5,5,136,0,4,0,0,0,0,0,5
+FPS,Fps,1,4,4,753,0,1,0,9,0,1,0,3
+Oceanpayment,Oceanpayment,1,4,4,730,0,0,0,0,4,0,0,0
+Stripe,Stripe,1,4,4,780,0,2,0,0,0,0,0,4
+AlphaPay,Alpha Pay,1,3,3,523,0,0,0,0,0,0,0,3
+$ Afterpay,$ Afterpay,1,3,3,2096,0,1,0,0,1,0,0,2
+Faire,Faire,1,3,3,726,0,0,0,0,0,0,0,3
+Bank Transfer/Split Payment,Bank Transfer/Split Payment,1,3,3,46466,0,0,0,10,0,1,0,2
+Local Payment Methods,Local Payment Methods,1,2,2,228,0,0,0,0,2,0,0,0
+Stripe - Full,Stripe   Full,1,2,2,11880,0,0,0,0,0,2,0,0
+Antom (Ant Intl) - Alipay+,Antom (Ant Intl)   Alipay+,1,2,2,634,0,0,0,0,2,0,0,0
+TikTok payments,Tik Tok Payments,1,2,2,629,0,0,0,0,0,0,0,2
+Walmart Canada,Walmart Canada,1,2,2,29,0,0,0,0,0,0,0,2
+External Terminal - Debit,External Terminal   Debit,1,2,2,403,0,0,0,0,0,0,2,0
+External Payment,External Payment,1,2,2,66,0,2,0,0,0,0,2,0
+PayPal Express Checkout + PayPal Braintree,Pay Pal Express Checkout + Pay Pal Braintree,1,2,2,118,0,0,0,0,0,0,0,2
+CLIENT01-XXXXXXX,Client01 Xxxxxxx,1,1,1,30,0,0,0,0,0,0,0,1
+Alipay,Antom (Ant Intl)   Alipay+,1,1,1,71,0,0,0,0,1,0,0,0
+Snap Checkout,Snap Checkout,1,1,1,2271,0,0,0,0,1,0,0,0
+TikTok PayLater Powered by Klarna + TikTok Shop Balance,Tik Tok Pay Later Powered By Klarna + Tik Tok Shop Balance,1,1,1,323,0,0,0,0,0,0,0,1
+CLIENT02-XXXXXXX,Client02 Xxxxxxx,1,1,1,29,0,0,0,0,0,0,0,1
+CLIENT03-XXXXXXX,Client03 Xxxxxxx,1,1,1,43,0,0,0,0,0,0,0,1
+BitPay,Bit Pay,1,1,1,77,0,0,0,0,1,0,0,0
+CLIENT04-XXXXXXX,Client04 Xxxxxxx,1,1,1,30,0,0,0,0,0,0,0,1
+,No gateway - no payment received,1,1,1,0,0,0,0,0,1,0,0,0
+CLIENT05-XXXXXXX,Client05 Xxxxxxx,1,1,1,35,0,0,0,0,0,0,0,1
+PREPAID,Prepaid,1,1,1,39,0,1,0,2,0,1,0,0
+ACH Payment,Ach Payment,1,1,1,253,0,0,0,0,0,0,1,0
+Cash in Store,Cash In Store,1,1,1,3519,0,0,0,0,0,1,0,0
+Solana Pay,Solana Pay,1,1,1,199,0,0,0,0,1,0,0,0
+CLIENT06-XXXXXXX,Client06 Xxxxxxx,1,1,1,43,0,0,0,0,0,0,0,1
+CLIENT07-XXXXXXX,Client07 Xxxxxxx,1,1,1,30,0,0,0,0,0,0,0,1
+CLIENT08-XXXXXXX,Client08 Xxxxxxx,1,1,1,43,0,0,0,0,0,0,0,1
+CLIENT09-XXXXXXX,Client09 Xxxxxxx,1,1,1,30,0,0,0,0,0,0,0,1
+Klarna Pay over time + TikTok Shop Balance,Klarna Pay Over Time + Tik Tok Shop Balance,1,1,1,39,0,0,0,0,0,0,0,1
+PayPal Commerce,Pay Pal Commerce,1,1,1,49,0,0,0,0,0,0,0,1
+Store Credit ,Store Credit ,1,1,1,155,0,1,0,0,0,0,1,0
+CLIENT10-XXXXXXX,Client10 Xxxxxxx,1,1,1,43,0,0,0,0,0,0,0,1
+Revolut Pay,Revolut Pay,1,1,1,184,0,0,0,0,1,0,0,0
+CLIENT11-XXXXXXX,Client11 Xxxxxxx,1,1,1,134,0,0,0,0,0,0,0,1
+manual,Klarna Payments For Enterprise,1,0,0,0,0,7,0,0,0,0,0,0
+Airwallex Global Payments (Auto-capture),Airwallex Global Payments (Auto Capture),1,0,0,0,0,0,0,0,0,0,0,0
+flow_commerce,Managed Markets,1,0,0,0,0,0,0,0,0,0,0,0
+cash,Afterpay (New),1,0,0,0,0,8,0,0,0,0,0,0
+manual (Assumed),Shopify Payments,1,0,0,0,0,1,0,0,0,0,0,0
+cash,Paypal,1,0,0,0,0,4,0,0,0,0,0,0
+manual,Afterpay Us (New),1,0,0,0,0,3,0,0,0,0,0,0
+Progressive Leasing,Progressive Leasing,1,0,0,0,0,0,0,0,0,0,0,0
+Klarna Test for [store],Klarna Test (Custom App),1,0,0,0,0,0,0,0,0,0,0,0
+Wholster - Net 30,Wholster   Net 30,1,0,0,0,2,0,0,0,0,0,0,0
+Global-e Onsite Payments,Global E Payments,1,0,0,0,0,15,0,0,0,0,0,0
+cash,Affirm,1,0,0,0,0,27,0,0,0,0,0,0

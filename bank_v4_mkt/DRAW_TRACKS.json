@@ -1,0 +1,3094 @@
+{
+ "prereg_sha256": "c964d175ba13ad1a2e975733aac52601a2293266fe9c04bfb441b232abef7a3d",
+ "master_seed": 14511954202857811226,
+ "eligible_files_sha256": {
+  "EG1.csv": "a9946c74b9ebc2d1eaabfb622381519db8bb9ee4af4e722dd837df121ae43f8d",
+  "F1.csv": "4193ac10faffd94eb79470644afa527feb05c67ee2f0d155812bbaf91883189a",
+  "F2.csv": "c17ca7d73ebf2e15b959d2062d0842ab1dffad29b6a68c4365a8d5f426cff2fd",
+  "F3.csv": "73a7d391a783c82cf669568a6b47dde8faad237fff96bfa324e4fee50a7696aa",
+  "F5.csv": "a971b73863591f0a8c951f869b80a37ed9be49d9d1134d2ea17248363affdd89",
+  "F6.csv": "6a272a11c3e2a50f2eac6fc924841a5f4b09e5cf8a7ca0e59d0b96405ffa2638",
+  "IF4.csv": "28d4df03ac2ac7517251c21b333fec79696e908fbb06ac1ed1e612016378aeab",
+  "IF5.csv": "eab3035f475d6f6951ce14e548093ca8c7774731a6439608dd36b0bd8cdbfd59",
+  "IF6.csv": "058bd0713b1f0714cea4c28f14762926121b5c77eabcfd1547f2d6b074a95129",
+  "J1.csv": "ddebad7c67f1d62079fb5c075c474071250e54babd1aeb34dddc7a47bffbd10a",
+  "J2.csv": "79427775b64625436ff85758e5f9865c1a627b968e2382b337e728dd2db7a203",
+  "J3.csv": "0dcdd6d41c76691dd3a9c0ec4b34990567956879e4169f7cc8fd71ee60d06930",
+  "J4.csv": "1dc0181a873f6f4dfbc966dc30545e18a2d7c83b989c70f0de8f95605ad2be53",
+  "J6.csv": "4d677bedfbb6a2b2b349aba2c1cf2d4721c7b5d2c3d7964a56ba6886873e3638",
+  "K1.csv": "b46acb46abe8bd396b9e74f57cc56ee4df8f9dea150843b6c0deb51c7f405ef9",
+  "K2.csv": "c7bf70b3dc1cb1a7173c21b5c17f530bbdc82fbaf55e93631537aecdd0065c1b",
+  "K3.csv": "756042737c22ff78b2916f48b38c51b6f2cd34afea262cdf4efcdf925a68a28a",
+  "M1.csv": "a5b83fb9613843b5962928507804afe9dfecb09aece2237277d0eb5519b34842",
+  "M2.csv": "230a2d58fb9d9f5bf952d0bc62c5920414e7b63f8bbf32b429d2a2e8daff4885",
+  "M3.csv": "f868000984c51d582c6c0f07af8df7a1c283bdc5a49d67a509f334751edeec05",
+  "SUMMARY.csv": "e0e1b8ca4315b7d1b34c4bcfb0d10efd6300b8a90759a59f5f9215315537c2f9",
+  "ledger_prior.csv": "e8892201465cc7ef0b5085da764a1143ef3801d90ab4227ed4b2891eca7d77b2"
+ },
+ "routine_split_stores_added_to_ledger_at_draw": [],
+ "filled": {
+  "EG1": 8,
+  "K3": 10,
+  "IF6": 10,
+  "J1": 10,
+  "J2": 10,
+  "IF5": 10,
+  "IF4": 10,
+  "K1": 10,
+  "K2": 10,
+  "F5": 10,
+  "J4": 10,
+  "J3": 10,
+  "M3": 10,
+  "M2": 9,
+  "M1": 10,
+  "J6": 10,
+  "F6": 7,
+  "F3": 10,
+  "F2": 10,
+  "F1": 10
+ },
+ "walk_positions": {
+  "EG1": 7,
+  "K3": 9,
+  "IF6": 9,
+  "J1": 9,
+  "J2": 12,
+  "IF5": 11,
+  "IF4": 11,
+  "K1": 13,
+  "K2": 10,
+  "F5": 16,
+  "J4": 17,
+  "J3": 14,
+  "M3": 19,
+  "M2": 8,
+  "M1": 12,
+  "J6": 9,
+  "F6": 6,
+  "F3": 14,
+  "F2": 12,
+  "F1": 16
+ },
+ "draws": [
+  {
+   "task": "eg1_01",
+   "family": "EG1",
+   "unit_id": "EG1:brand-01_holdout_2026_10:2026-10-30",
+   "walk_position": 0,
+   "ledger_keys": [
+    "store:ulid-redacted-002"
+   ],
+   "params": {
+    "end_date": "2026-11-20",
+    "start_date": "2026-10-30",
+    "store_time_zone": "America/Los_Angeles",
+    "test": "brand-01_holdout_2026_10",
+    "unit_kind": "whole"
+   }
+  },
+  {
+   "task": "eg1_02",
+   "family": "EG1",
+   "unit_id": "EG1:brand-02_holdout_2026_10:2026-10-07",
+   "walk_position": 1,
+   "ledger_keys": [
+    "store:ulid-redacted-115"
+   ],
+   "params": {
+    "end_date": "2026-10-26",
+    "start_date": "2026-10-07",
+    "store_time_zone": "America/New_York",
+    "test": "brand-02_holdout_2026_10",
+    "unit_kind": "shortened"
+   }
+  },
+  {
+   "task": "eg1_03",
+   "family": "EG1",
+   "unit_id": "EG1:brand-03_holdout_2026_11:2026-11-03",
+   "walk_position": 2,
+   "ledger_keys": [
+    "store:ulid-redacted-045"
+   ],
+   "params": {
+    "end_date": "2026-11-21",
+    "start_date": "2026-11-03",
+    "store_time_zone": "America/New_York",
+    "test": "brand-03_holdout_2026_11",
+    "unit_kind": "whole"
+   }
+  },
+  {
+   "task": "eg1_04",
+   "family": "EG1",
+   "unit_id": "EG1:brand-04_holdout_2026_10:2026-10-30",
+   "walk_position": 3,
+   "ledger_keys": [
+    "store:ulid-redacted-008"
+   ],
+   "params": {
+    "end_date": "2026-11-20",
+    "start_date": "2026-10-30",
+    "store_time_zone": "America/Los_Angeles",
+    "test": "brand-04_holdout_2026_10",
+    "unit_kind": "whole"
+   }
+  },
+  {
+   "task": "eg1_05",
+   "family": "EG1",
+   "unit_id": "EG1:brand-05_holdout_2026_04:2026-04-17",
+   "walk_position": 4,
+   "ledger_keys": [
+    "store:ulid-redacted-027"
+   ],
+   "params": {
+    "end_date": "2026-05-07",
+    "start_date": "2026-04-17",
+    "store_time_zone": "America/Denver",
+    "test": "brand-05_holdout_2026_04",
+    "unit_kind": "whole"
+   }
+  },
+  {
+   "task": "eg1_06",
+   "family": "EG1",
+   "unit_id": "EG1:brand-06_holdout_2026_05:2026-05-28",
+   "walk_position": 5,
+   "ledger_keys": [
+    "store:ulid-redacted-050"
+   ],
+   "params": {
+    "end_date": "2026-06-10",
+    "start_date": "2026-05-28",
+    "store_time_zone": "America/Los_Angeles",
+    "test": "brand-06_holdout_2026_05",
+    "unit_kind": "whole"
+   }
+  },
+  {
+   "task": "eg1_07",
+   "family": "EG1",
+   "unit_id": "EG1:brand-07_holdout_2026_10:2026-10-17",
+   "walk_position": 6,
+   "ledger_keys": [
+    "store:ulid-redacted-062"
+   ],
+   "params": {
+    "end_date": "2026-10-26",
+    "start_date": "2026-10-17",
+    "store_time_zone": "America/New_York",
+    "test": "brand-07_holdout_2026_10",
+    "unit_kind": "shortened"
+   }
+  },
+  {
+   "task": "eg1_08",
+   "family": "EG1",
+   "unit_id": "EG1:brand-08_holdout_2026_05:2026-08-01",
+   "walk_position": 7,
+   "ledger_keys": [
+    "store:ulid-redacted-084"
+   ],
+   "params": {
+    "end_date": "2026-08-31",
+    "start_date": "2026-08-01",
+    "store_time_zone": "America/Los_Angeles",
+    "test": "brand-08_holdout_2026_05",
+    "unit_kind": "month"
+   }
+  },
+  {
+   "task": "k3_01",
+   "family": "K3",
+   "unit_id": "K3:ulid-redacted-151",
+   "walk_position": 0,
+   "ledger_keys": [
+    "store:ulid-redacted-151"
+   ],
+   "params": {
+    "currency": "USD"
+   }
+  },
+  {
+   "task": "k3_02",
+   "family": "K3",
+   "unit_id": "K3:ulid-redacted-143",
+   "walk_position": 1,
+   "ledger_keys": [
+    "store:ulid-redacted-143"
+   ],
+   "params": {
+    "currency": "USD"
+   }
+  },
+  {
+   "task": "k3_03",
+   "family": "K3",
+   "unit_id": "K3:ulid-redacted-028",
+   "walk_position": 2,
+   "ledger_keys": [
+    "store:ulid-redacted-028"
+   ],
+   "params": {
+    "currency": "USD"
+   }
+  },
+  {
+   "task": "k3_04",
+   "family": "K3",
+   "unit_id": "K3:ulid-redacted-112",
+   "walk_position": 3,
+   "ledger_keys": [
+    "store:ulid-redacted-112"
+   ],
+   "params": {
+    "currency": "USD"
+   }
+  },
+  {
+   "task": "k3_05",
+   "family": "K3",
+   "unit_id": "K3:ulid-redacted-079",
+   "walk_position": 4,
+   "ledger_keys": [
+    "store:ulid-redacted-079"
+   ],
+   "params": {
+    "currency": "USD"
+   }
+  },
+  {
+   "task": "k3_06",
+   "family": "K3",
+   "unit_id": "K3:ulid-redacted-101",
+   "walk_position": 5,
+   "ledger_keys": [
+    "store:ulid-redacted-101"
+   ],
+   "params": {
+    "currency": "USD"
+   }
+  },
+  {
+   "task": "k3_07",
+   "family": "K3",
+   "unit_id": "K3:ulid-redacted-029",
+   "walk_position": 6,
+   "ledger_keys": [
+    "store:ulid-redacted-029"
+   ],
+   "params": {
+    "currency": "USD"
+   }
+  },
+  {
+   "task": "k3_08",
+   "family": "K3",
+   "unit_id": "K3:ulid-redacted-036",
+   "walk_position": 7,
+   "ledger_keys": [
+    "store:ulid-redacted-036"
+   ],
+   "params": {
+    "currency": "USD"
+   }
+  },
+  {
+   "task": "k3_09",
+   "family": "K3",
+   "unit_id": "K3:ulid-redacted-135",
+   "walk_position": 8,
+   "ledger_keys": [
+    "store:ulid-redacted-135"
+   ],
+   "params": {
+    "currency": "USD"
+   }
+  },
+  {
+   "task": "k3_10",
+   "family": "K3",
+   "unit_id": "K3:ulid-redacted-009",
+   "walk_position": 9,
+   "ledger_keys": [
+    "store:ulid-redacted-009"
+   ],
+   "params": {
+    "currency": "USD"
+   }
+  },
+  {
+   "task": "if6_01",
+   "family": "IF6",
+   "unit_id": "IF6:ulid-redacted-140",
+   "walk_position": 0,
+   "ledger_keys": [
+    "store:ulid-redacted-140"
+   ],
+   "params": {
+    "store_time_zone": "America/New_York"
+   }
+  },
+  {
+   "task": "if6_02",
+   "family": "IF6",
+   "unit_id": "IF6:ulid-redacted-128",
+   "walk_position": 1,
+   "ledger_keys": [
+    "store:ulid-redacted-128"
+   ],
+   "params": {
+    "store_time_zone": "America/Los_Angeles"
+   }
+  },
+  {
+   "task": "if6_03",
+   "family": "IF6",
+   "unit_id": "IF6:ulid-redacted-041",
+   "walk_position": 2,
+   "ledger_keys": [
+    "store:ulid-redacted-041"
+   ],
+   "params": {
+    "store_time_zone": "America/New_York"
+   }
+  },
+  {
+   "task": "if6_04",
+   "family": "IF6",
+   "unit_id": "IF6:ulid-redacted-146",
+   "walk_position": 3,
+   "ledger_keys": [
+    "store:ulid-redacted-146"
+   ],
+   "params": {
+    "store_time_zone": "America/Los_Angeles"
+   }
+  },
+  {
+   "task": "if6_05",
+   "family": "IF6",
+   "unit_id": "IF6:ulid-redacted-152",
+   "walk_position": 4,
+   "ledger_keys": [
+    "store:ulid-redacted-152"
+   ],
+   "params": {
+    "store_time_zone": "America/Chicago"
+   }
+  },
+  {
+   "task": "if6_06",
+   "family": "IF6",
+   "unit_id": "IF6:ulid-redacted-117",
+   "walk_position": 5,
+   "ledger_keys": [
+    "store:ulid-redacted-117"
+   ],
+   "params": {
+    "store_time_zone": "America/Denver"
+   }
+  },
+  {
+   "task": "if6_07",
+   "family": "IF6",
+   "unit_id": "IF6:ulid-redacted-107",
+   "walk_position": 6,
+   "ledger_keys": [
+    "store:ulid-redacted-107"
+   ],
+   "params": {
+    "store_time_zone": "America/New_York"
+   }
+  },
+  {
+   "task": "if6_08",
+   "family": "IF6",
+   "unit_id": "IF6:ulid-redacted-082",
+   "walk_position": 7,
+   "ledger_keys": [
+    "store:ulid-redacted-082"
+   ],
+   "params": {
+    "store_time_zone": "America/New_York"
+   }
+  },
+  {
+   "task": "if6_09",
+   "family": "IF6",
+   "unit_id": "IF6:ulid-redacted-075",
+   "walk_position": 8,
+   "ledger_keys": [
+    "store:ulid-redacted-075"
+   ],
+   "params": {
+    "store_time_zone": "America/New_York"
+   }
+  },
+  {
+   "task": "if6_10",
+   "family": "IF6",
+   "unit_id": "IF6:ulid-redacted-106",
+   "walk_position": 9,
+   "ledger_keys": [
+    "store:ulid-redacted-106"
+   ],
+   "params": {
+    "store_time_zone": "America/New_York"
+   }
+  },
+  {
+   "task": "j1_01",
+   "family": "J1",
+   "unit_id": "J1:ulid-redacted-063",
+   "walk_position": 0,
+   "ledger_keys": [
+    "store:ulid-redacted-063"
+   ],
+   "params": {
+    "currency": "USD",
+    "store_time_zone": "America/Los_Angeles"
+   }
+  },
+  {
+   "task": "j1_02",
+   "family": "J1",
+   "unit_id": "J1:ulid-redacted-125",
+   "walk_position": 1,
+   "ledger_keys": [
+    "store:ulid-redacted-125"
+   ],
+   "params": {
+    "currency": "USD",
+    "store_time_zone": "America/Los_Angeles"
+   }
+  },
+  {
+   "task": "j1_03",
+   "family": "J1",
+   "unit_id": "J1:ulid-redacted-124",
+   "walk_position": 2,
+   "ledger_keys": [
+    "store:ulid-redacted-124"
+   ],
+   "params": {
+    "currency": "USD",
+    "store_time_zone": "America/New_York"
+   }
+  },
+  {
+   "task": "j1_04",
+   "family": "J1",
+   "unit_id": "J1:ulid-redacted-077",
+   "walk_position": 3,
+   "ledger_keys": [
+    "store:ulid-redacted-077"
+   ],
+   "params": {
+    "currency": "USD",
+    "store_time_zone": "America/New_York"
+   }
+  },
+  {
+   "task": "j1_05",
+   "family": "J1",
+   "unit_id": "J1:ulid-redacted-068",
+   "walk_position": 4,
+   "ledger_keys": [
+    "store:ulid-redacted-068"
+   ],
+   "params": {
+    "currency": "USD",
+    "store_time_zone": "America/New_York"
+   }
+  },
+  {
+   "task": "j1_06",
+   "family": "J1",
+   "unit_id": "J1:ulid-redacted-074",
+   "walk_position": 5,
+   "ledger_keys": [
+    "store:ulid-redacted-074"
+   ],
+   "params": {
+    "currency": "USD",
+    "store_time_zone": "America/New_York"
+   }
+  },
+  {
+   "task": "j1_07",
+   "family": "J1",
+   "unit_id": "J1:ulid-redacted-103",
+   "walk_position": 6,
+   "ledger_keys": [
+    "store:ulid-redacted-103"
+   ],
+   "params": {
+    "currency": "USD",
+    "store_time_zone": "America/Los_Angeles"
+   }
+  },
+  {
+   "task": "j1_08",
+   "family": "J1",
+   "unit_id": "J1:ulid-redacted-013",
+   "walk_position": 7,
+   "ledger_keys": [
+    "store:ulid-redacted-013"
+   ],
+   "params": {
+    "currency": "USD",
+    "store_time_zone": "America/New_York"
+   }
+  },
+  {
+   "task": "j1_09",
+   "family": "J1",
+   "unit_id": "J1:ulid-redacted-110",
+   "walk_position": 8,
+   "ledger_keys": [
+    "store:ulid-redacted-110"
+   ],
+   "params": {
+    "currency": "USD",
+    "store_time_zone": "America/Chicago"
+   }
+  },
+  {
+   "task": "j1_10",
+   "family": "J1",
+   "unit_id": "J1:ulid-redacted-118",
+   "walk_position": 9,
+   "ledger_keys": [
+    "store:ulid-redacted-118"
+   ],
+   "params": {
+    "currency": "USD",
+    "store_time_zone": "America/New_York"
+   }
+  },
+  {
+   "task": "j2_01",
+   "family": "J2",
+   "unit_id": "J2:ulid-redacted-051",
+   "walk_position": 0,
+   "ledger_keys": [
+    "store:ulid-redacted-051"
+   ],
+   "params": {
+    "currency": "USD",
+    "store_time_zone": "America/New_York"
+   }
+  },
+  {
+   "task": "j2_02",
+   "family": "J2",
+   "unit_id": "J2:ulid-redacted-105",
+   "walk_position": 1,
+   "ledger_keys": [
+    "store:ulid-redacted-105"
+   ],
+   "params": {
+    "currency": "USD",
+    "store_time_zone": "America/Los_Angeles"
+   }
+  },
+  {
+   "task": "j2_03",
+   "family": "J2",
+   "unit_id": "J2:ulid-redacted-003",
+   "walk_position": 2,
+   "ledger_keys": [
+    "store:ulid-redacted-003"
+   ],
+   "params": {
+    "currency": "USD",
+    "store_time_zone": "America/Los_Angeles"
+   }
+  },
+  {
+   "task": "j2_04",
+   "family": "J2",
+   "unit_id": "J2:ulid-redacted-090",
+   "walk_position": 4,
+   "ledger_keys": [
+    "store:ulid-redacted-090"
+   ],
+   "params": {
+    "currency": "USD",
+    "store_time_zone": "America/Los_Angeles"
+   }
+  },
+  {
+   "task": "j2_05",
+   "family": "J2",
+   "unit_id": "J2:ulid-redacted-120",
+   "walk_position": 6,
+   "ledger_keys": [
+    "store:ulid-redacted-120"
+   ],
+   "params": {
+    "currency": "USD",
+    "store_time_zone": "America/New_York"
+   }
+  },
+  {
+   "task": "j2_06",
+   "family": "J2",
+   "unit_id": "J2:ulid-redacted-056",
+   "walk_position": 7,
+   "ledger_keys": [
+    "store:ulid-redacted-056"
+   ],
+   "params": {
+    "currency": "USD",
+    "store_time_zone": "America/New_York"
+   }
+  },
+  {
+   "task": "j2_07",
+   "family": "J2",
+   "unit_id": "J2:ulid-redacted-138",
+   "walk_position": 9,
+   "ledger_keys": [
+    "store:ulid-redacted-138"
+   ],
+   "params": {
+    "currency": "USD",
+    "store_time_zone": "America/New_York"
+   }
+  },
+  {
+   "task": "j2_08",
+   "family": "J2",
+   "unit_id": "J2:ulid-redacted-126",
+   "walk_position": 10,
+   "ledger_keys": [
+    "store:ulid-redacted-126"
+   ],
+   "params": {
+    "currency": "USD",
+    "store_time_zone": "America/Los_Angeles"
+   }
+  },
+  {
+   "task": "j2_09",
+   "family": "J2",
+   "unit_id": "J2:ulid-redacted-070",
+   "walk_position": 11,
+   "ledger_keys": [
+    "store:ulid-redacted-070"
+   ],
+   "params": {
+    "currency": "USD",
+    "store_time_zone": "America/New_York"
+   }
+  },
+  {
+   "task": "j2_10",
+   "family": "J2",
+   "unit_id": "J2:ulid-redacted-108",
+   "walk_position": 12,
+   "ledger_keys": [
+    "store:ulid-redacted-108"
+   ],
+   "params": {
+    "currency": "USD",
+    "store_time_zone": "America/New_York"
+   }
+  },
+  {
+   "task": "if5_01",
+   "family": "IF5",
+   "unit_id": "IF5:ulid-redacted-016",
+   "walk_position": 0,
+   "ledger_keys": [
+    "store:ulid-redacted-016"
+   ],
+   "params": {
+    "store_time_zone": "America/New_York"
+   }
+  },
+  {
+   "task": "if5_02",
+   "family": "IF5",
+   "unit_id": "IF5:ulid-redacted-071",
+   "walk_position": 1,
+   "ledger_keys": [
+    "store:ulid-redacted-071"
+   ],
+   "params": {
+    "store_time_zone": "America/Los_Angeles"
+   }
+  },
+  {
+   "task": "if5_03",
+   "family": "IF5",
+   "unit_id": "IF5:ulid-redacted-014",
+   "walk_position": 3,
+   "ledger_keys": [
+    "store:ulid-redacted-014"
+   ],
+   "params": {
+    "store_time_zone": "America/New_York"
+   }
+  },
+  {
+   "task": "if5_04",
+   "family": "IF5",
+   "unit_id": "IF5:ulid-redacted-089",
+   "walk_position": 4,
+   "ledger_keys": [
+    "store:ulid-redacted-089"
+   ],
+   "params": {
+    "store_time_zone": "America/New_York"
+   }
+  },
+  {
+   "task": "if5_05",
+   "family": "IF5",
+   "unit_id": "IF5:ulid-redacted-030",
+   "walk_position": 5,
+   "ledger_keys": [
+    "store:ulid-redacted-030"
+   ],
+   "params": {
+    "store_time_zone": "America/New_York"
+   }
+  },
+  {
+   "task": "if5_06",
+   "family": "IF5",
+   "unit_id": "IF5:ulid-redacted-060",
+   "walk_position": 6,
+   "ledger_keys": [
+    "store:ulid-redacted-060"
+   ],
+   "params": {
+    "store_time_zone": "America/New_York"
+   }
+  },
+  {
+   "task": "if5_07",
+   "family": "IF5",
+   "unit_id": "IF5:ulid-redacted-142",
+   "walk_position": 7,
+   "ledger_keys": [
+    "store:ulid-redacted-142"
+   ],
+   "params": {
+    "store_time_zone": "America/New_York"
+   }
+  },
+  {
+   "task": "if5_08",
+   "family": "IF5",
+   "unit_id": "IF5:ulid-redacted-116",
+   "walk_position": 9,
+   "ledger_keys": [
+    "store:ulid-redacted-116"
+   ],
+   "params": {
+    "store_time_zone": "America/Chicago"
+   }
+  },
+  {
+   "task": "if5_09",
+   "family": "IF5",
+   "unit_id": "IF5:ulid-redacted-061",
+   "walk_position": 10,
+   "ledger_keys": [
+    "store:ulid-redacted-061"
+   ],
+   "params": {
+    "store_time_zone": "America/New_York"
+   }
+  },
+  {
+   "task": "if5_10",
+   "family": "IF5",
+   "unit_id": "IF5:ulid-redacted-065",
+   "walk_position": 11,
+   "ledger_keys": [
+    "store:ulid-redacted-065"
+   ],
+   "params": {
+    "store_time_zone": "America/New_York"
+   }
+  },
+  {
+   "task": "if4_01",
+   "family": "IF4",
+   "unit_id": "IF4:ulid-redacted-078",
+   "walk_position": 1,
+   "ledger_keys": [
+    "store:ulid-redacted-078"
+   ],
+   "params": {
+    "candidate_prefix": "WELCOME",
+    "store_time_zone": "America/New_York"
+   }
+  },
+  {
+   "task": "if4_02",
+   "family": "IF4",
+   "unit_id": "IF4:ulid-redacted-076",
+   "walk_position": 2,
+   "ledger_keys": [
+    "store:ulid-redacted-076"
+   ],
+   "params": {
+    "candidate_prefix": "WELCOME",
+    "store_time_zone": "America/Los_Angeles"
+   }
+  },
+  {
+   "task": "if4_03",
+   "family": "IF4",
+   "unit_id": "IF4:ulid-redacted-131",
+   "walk_position": 3,
+   "ledger_keys": [
+    "store:ulid-redacted-131"
+   ],
+   "params": {
+    "candidate_prefix": "WELCOME",
+    "store_time_zone": "America/Los_Angeles"
+   }
+  },
+  {
+   "task": "if4_04",
+   "family": "IF4",
+   "unit_id": "IF4:ulid-redacted-053",
+   "walk_position": 4,
+   "ledger_keys": [
+    "store:ulid-redacted-053"
+   ],
+   "params": {
+    "candidate_prefix": "WELCOME",
+    "store_time_zone": "America/Los_Angeles"
+   }
+  },
+  {
+   "task": "if4_05",
+   "family": "IF4",
+   "unit_id": "IF4:ulid-redacted-019",
+   "walk_position": 5,
+   "ledger_keys": [
+    "store:ulid-redacted-019"
+   ],
+   "params": {
+    "candidate_prefix": "WELCOME",
+    "store_time_zone": "America/Los_Angeles"
+   }
+  },
+  {
+   "task": "if4_06",
+   "family": "IF4",
+   "unit_id": "IF4:ulid-redacted-080",
+   "walk_position": 6,
+   "ledger_keys": [
+    "store:ulid-redacted-080"
+   ],
+   "params": {
+    "candidate_prefix": "WELCOME",
+    "store_time_zone": "America/Los_Angeles"
+   }
+  },
+  {
+   "task": "if4_07",
+   "family": "IF4",
+   "unit_id": "IF4:ulid-redacted-059",
+   "walk_position": 7,
+   "ledger_keys": [
+    "store:ulid-redacted-059"
+   ],
+   "params": {
+    "candidate_prefix": "WELCOME",
+    "store_time_zone": "America/New_York"
+   }
+  },
+  {
+   "task": "if4_08",
+   "family": "IF4",
+   "unit_id": "IF4:ulid-redacted-147",
+   "walk_position": 9,
+   "ledger_keys": [
+    "store:ulid-redacted-147"
+   ],
+   "params": {
+    "candidate_prefix": "HELLOPETES",
+    "store_time_zone": "America/Los_Angeles"
+   }
+  },
+  {
+   "task": "if4_09",
+   "family": "IF4",
+   "unit_id": "IF4:ulid-redacted-134",
+   "walk_position": 10,
+   "ledger_keys": [
+    "store:ulid-redacted-134"
+   ],
+   "params": {
+    "candidate_prefix": "WELCOME",
+    "store_time_zone": "America/New_York"
+   }
+  },
+  {
+   "task": "if4_10",
+   "family": "IF4",
+   "unit_id": "IF4:ulid-redacted-033",
+   "walk_position": 11,
+   "ledger_keys": [
+    "store:ulid-redacted-033"
+   ],
+   "params": {
+    "candidate_prefix": "WELCOME",
+    "store_time_zone": "America/New_York"
+   }
+  },
+  {
+   "task": "k1_01",
+   "family": "K1",
+   "unit_id": "K1:ulid-redacted-018",
+   "walk_position": 0,
+   "ledger_keys": [
+    "store:ulid-redacted-018"
+   ],
+   "params": {
+    "currency": "USD"
+   }
+  },
+  {
+   "task": "k1_02",
+   "family": "K1",
+   "unit_id": "K1:ulid-redacted-150",
+   "walk_position": 1,
+   "ledger_keys": [
+    "store:ulid-redacted-150"
+   ],
+   "params": {
+    "currency": "USD"
+   }
+  },
+  {
+   "task": "k1_03",
+   "family": "K1",
+   "unit_id": "K1:ulid-redacted-049",
+   "walk_position": 2,
+   "ledger_keys": [
+    "store:ulid-redacted-049"
+   ],
+   "params": {
+    "currency": "USD"
+   }
+  },
+  {
+   "task": "k1_04",
+   "family": "K1",
+   "unit_id": "K1:ulid-redacted-096",
+   "walk_position": 3,
+   "ledger_keys": [
+    "store:ulid-redacted-096"
+   ],
+   "params": {
+    "currency": "USD"
+   }
+  },
+  {
+   "task": "k1_05",
+   "family": "K1",
+   "unit_id": "K1:ulid-redacted-006",
+   "walk_position": 4,
+   "ledger_keys": [
+    "store:ulid-redacted-006"
+   ],
+   "params": {
+    "currency": "USD"
+   }
+  },
+  {
+   "task": "k1_06",
+   "family": "K1",
+   "unit_id": "K1:ulid-redacted-157",
+   "walk_position": 5,
+   "ledger_keys": [
+    "store:ulid-redacted-157"
+   ],
+   "params": {
+    "currency": "USD"
+   }
+  },
+  {
+   "task": "k1_07",
+   "family": "K1",
+   "unit_id": "K1:ulid-redacted-156",
+   "walk_position": 6,
+   "ledger_keys": [
+    "store:ulid-redacted-156"
+   ],
+   "params": {
+    "currency": "USD"
+   }
+  },
+  {
+   "task": "k1_08",
+   "family": "K1",
+   "unit_id": "K1:ulid-redacted-010",
+   "walk_position": 8,
+   "ledger_keys": [
+    "store:ulid-redacted-010"
+   ],
+   "params": {
+    "currency": "USD"
+   }
+  },
+  {
+   "task": "k1_09",
+   "family": "K1",
+   "unit_id": "K1:ulid-redacted-133",
+   "walk_position": 12,
+   "ledger_keys": [
+    "store:ulid-redacted-133"
+   ],
+   "params": {
+    "currency": "USD"
+   }
+  },
+  {
+   "task": "k1_10",
+   "family": "K1",
+   "unit_id": "K1:ulid-redacted-072",
+   "walk_position": 13,
+   "ledger_keys": [
+    "store:ulid-redacted-072"
+   ],
+   "params": {
+    "currency": "USD"
+   }
+  },
+  {
+   "task": "k2_01",
+   "family": "K2",
+   "unit_id": "K2:ulid-redacted-148",
+   "walk_position": 0,
+   "ledger_keys": [
+    "store:ulid-redacted-148"
+   ],
+   "params": {
+    "currency": "USD"
+   }
+  },
+  {
+   "task": "k2_02",
+   "family": "K2",
+   "unit_id": "K2:ulid-redacted-017",
+   "walk_position": 1,
+   "ledger_keys": [
+    "store:ulid-redacted-017"
+   ],
+   "params": {
+    "currency": "USD"
+   }
+  },
+  {
+   "task": "k2_03",
+   "family": "K2",
+   "unit_id": "K2:ulid-redacted-130",
+   "walk_position": 2,
+   "ledger_keys": [
+    "store:ulid-redacted-130"
+   ],
+   "params": {
+    "currency": "USD"
+   }
+  },
+  {
+   "task": "k2_04",
+   "family": "K2",
+   "unit_id": "K2:ulid-redacted-102",
+   "walk_position": 4,
+   "ledger_keys": [
+    "store:ulid-redacted-102"
+   ],
+   "params": {
+    "currency": "USD"
+   }
+  },
+  {
+   "task": "k2_05",
+   "family": "K2",
+   "unit_id": "K2:ulid-redacted-123",
+   "walk_position": 5,
+   "ledger_keys": [
+    "store:ulid-redacted-123"
+   ],
+   "params": {
+    "currency": "USD"
+   }
+  },
+  {
+   "task": "k2_06",
+   "family": "K2",
+   "unit_id": "K2:ulid-redacted-122",
+   "walk_position": 6,
+   "ledger_keys": [
+    "store:ulid-redacted-122"
+   ],
+   "params": {
+    "currency": "USD"
+   }
+  },
+  {
+   "task": "k2_07",
+   "family": "K2",
+   "unit_id": "K2:ulid-redacted-141",
+   "walk_position": 7,
+   "ledger_keys": [
+    "store:ulid-redacted-141"
+   ],
+   "params": {
+    "currency": "USD"
+   }
+  },
+  {
+   "task": "k2_08",
+   "family": "K2",
+   "unit_id": "K2:ulid-redacted-127",
+   "walk_position": 8,
+   "ledger_keys": [
+    "store:ulid-redacted-127"
+   ],
+   "params": {
+    "currency": "USD"
+   }
+  },
+  {
+   "task": "k2_09",
+   "family": "K2",
+   "unit_id": "K2:ulid-redacted-057",
+   "walk_position": 9,
+   "ledger_keys": [
+    "store:ulid-redacted-057"
+   ],
+   "params": {
+    "currency": "USD"
+   }
+  },
+  {
+   "task": "k2_10",
+   "family": "K2",
+   "unit_id": "K2:ulid-redacted-005",
+   "walk_position": 10,
+   "ledger_keys": [
+    "store:ulid-redacted-005"
+   ],
+   "params": {
+    "currency": "USD"
+   }
+  },
+  {
+   "task": "f5_01",
+   "family": "F5",
+   "unit_id": "F5:ulid-redacted-066",
+   "walk_position": 1,
+   "ledger_keys": [
+    "store:ulid-redacted-066"
+   ],
+   "params": {
+    "currency": "USD"
+   }
+  },
+  {
+   "task": "f5_02",
+   "family": "F5",
+   "unit_id": "F5:ulid-redacted-054",
+   "walk_position": 3,
+   "ledger_keys": [
+    "store:ulid-redacted-054"
+   ],
+   "params": {
+    "currency": "USD"
+   }
+  },
+  {
+   "task": "f5_03",
+   "family": "F5",
+   "unit_id": "F5:ulid-redacted-137",
+   "walk_position": 5,
+   "ledger_keys": [
+    "store:ulid-redacted-137"
+   ],
+   "params": {
+    "currency": "USD"
+   }
+  },
+  {
+   "task": "f5_04",
+   "family": "F5",
+   "unit_id": "F5:ulid-redacted-111",
+   "walk_position": 6,
+   "ledger_keys": [
+    "store:ulid-redacted-111"
+   ],
+   "params": {
+    "currency": "USD"
+   }
+  },
+  {
+   "task": "f5_05",
+   "family": "F5",
+   "unit_id": "F5:ulid-redacted-081",
+   "walk_position": 8,
+   "ledger_keys": [
+    "store:ulid-redacted-081"
+   ],
+   "params": {
+    "currency": "USD"
+   }
+  },
+  {
+   "task": "f5_06",
+   "family": "F5",
+   "unit_id": "F5:ulid-redacted-104",
+   "walk_position": 11,
+   "ledger_keys": [
+    "store:ulid-redacted-104"
+   ],
+   "params": {
+    "currency": "USD"
+   }
+  },
+  {
+   "task": "f5_07",
+   "family": "F5",
+   "unit_id": "F5:ulid-redacted-031",
+   "walk_position": 12,
+   "ledger_keys": [
+    "store:ulid-redacted-031"
+   ],
+   "params": {
+    "currency": "USD"
+   }
+  },
+  {
+   "task": "f5_08",
+   "family": "F5",
+   "unit_id": "F5:ulid-redacted-100",
+   "walk_position": 13,
+   "ledger_keys": [
+    "store:ulid-redacted-100"
+   ],
+   "params": {
+    "currency": "USD"
+   }
+  },
+  {
+   "task": "f5_09",
+   "family": "F5",
+   "unit_id": "F5:ulid-redacted-093",
+   "walk_position": 15,
+   "ledger_keys": [
+    "store:ulid-redacted-093"
+   ],
+   "params": {
+    "currency": "USD"
+   }
+  },
+  {
+   "task": "f5_10",
+   "family": "F5",
+   "unit_id": "F5:ulid-redacted-095",
+   "walk_position": 16,
+   "ledger_keys": [
+    "store:ulid-redacted-095"
+   ],
+   "params": {
+    "currency": "USD"
+   }
+  },
+  {
+   "task": "j4_01",
+   "family": "J4",
+   "unit_id": "J4:ulid-redacted-153",
+   "walk_position": 1,
+   "ledger_keys": [
+    "store:ulid-redacted-153"
+   ],
+   "params": {
+    "currency": "USD",
+    "store_time_zone": "America/New_York"
+   }
+  },
+  {
+   "task": "j4_02",
+   "family": "J4",
+   "unit_id": "J4:ulid-redacted-026",
+   "walk_position": 3,
+   "ledger_keys": [
+    "store:ulid-redacted-026"
+   ],
+   "params": {
+    "currency": "USD",
+    "store_time_zone": "America/Los_Angeles"
+   }
+  },
+  {
+   "task": "j4_03",
+   "family": "J4",
+   "unit_id": "J4:ulid-redacted-098",
+   "walk_position": 5,
+   "ledger_keys": [
+    "store:ulid-redacted-098"
+   ],
+   "params": {
+    "currency": "USD",
+    "store_time_zone": "America/New_York"
+   }
+  },
+  {
+   "task": "j4_04",
+   "family": "J4",
+   "unit_id": "J4:ulid-redacted-012",
+   "walk_position": 6,
+   "ledger_keys": [
+    "store:ulid-redacted-012"
+   ],
+   "params": {
+    "currency": "USD",
+    "store_time_zone": "America/Guatemala"
+   }
+  },
+  {
+   "task": "j4_05",
+   "family": "J4",
+   "unit_id": "J4:ulid-redacted-114",
+   "walk_position": 7,
+   "ledger_keys": [
+    "store:ulid-redacted-114"
+   ],
+   "params": {
+    "currency": "USD",
+    "store_time_zone": "America/Los_Angeles"
+   }
+  },
+  {
+   "task": "j4_06",
+   "family": "J4",
+   "unit_id": "J4:ulid-redacted-113",
+   "walk_position": 10,
+   "ledger_keys": [
+    "store:ulid-redacted-113"
+   ],
+   "params": {
+    "currency": "USD",
+    "store_time_zone": "America/Los_Angeles"
+   }
+  },
+  {
+   "task": "j4_07",
+   "family": "J4",
+   "unit_id": "J4:ulid-redacted-064",
+   "walk_position": 12,
+   "ledger_keys": [
+    "store:ulid-redacted-064"
+   ],
+   "params": {
+    "currency": "USD",
+    "store_time_zone": "America/Chicago"
+   }
+  },
+  {
+   "task": "j4_08",
+   "family": "J4",
+   "unit_id": "J4:ulid-redacted-121",
+   "walk_position": 13,
+   "ledger_keys": [
+    "store:ulid-redacted-121"
+   ],
+   "params": {
+    "currency": "USD",
+    "store_time_zone": "America/Chicago"
+   }
+  },
+  {
+   "task": "j4_09",
+   "family": "J4",
+   "unit_id": "J4:ulid-redacted-052",
+   "walk_position": 15,
+   "ledger_keys": [
+    "store:ulid-redacted-052"
+   ],
+   "params": {
+    "currency": "USD",
+    "store_time_zone": "America/New_York"
+   }
+  },
+  {
+   "task": "j4_10",
+   "family": "J4",
+   "unit_id": "J4:ulid-redacted-025",
+   "walk_position": 17,
+   "ledger_keys": [
+    "store:ulid-redacted-025"
+   ],
+   "params": {
+    "currency": "USD",
+    "store_time_zone": "America/New_York"
+   }
+  },
+  {
+   "task": "j3_01",
+   "family": "J3",
+   "unit_id": "J3:ulid-redacted-086",
+   "walk_position": 0,
+   "ledger_keys": [
+    "store:ulid-redacted-086"
+   ],
+   "params": {
+    "currency": "USD",
+    "store_time_zone": "America/Chicago"
+   }
+  },
+  {
+   "task": "j3_02",
+   "family": "J3",
+   "unit_id": "J3:ulid-redacted-136",
+   "walk_position": 2,
+   "ledger_keys": [
+    "store:ulid-redacted-136"
+   ],
+   "params": {
+    "currency": "USD",
+    "store_time_zone": "America/Los_Angeles"
+   }
+  },
+  {
+   "task": "j3_03",
+   "family": "J3",
+   "unit_id": "J3:ulid-redacted-154",
+   "walk_position": 3,
+   "ledger_keys": [
+    "store:ulid-redacted-154"
+   ],
+   "params": {
+    "currency": "USD",
+    "store_time_zone": "America/Los_Angeles"
+   }
+  },
+  {
+   "task": "j3_04",
+   "family": "J3",
+   "unit_id": "J3:ulid-redacted-087",
+   "walk_position": 4,
+   "ledger_keys": [
+    "store:ulid-redacted-087"
+   ],
+   "params": {
+    "currency": "USD",
+    "store_time_zone": "America/New_York"
+   }
+  },
+  {
+   "task": "j3_05",
+   "family": "J3",
+   "unit_id": "J3:ulid-redacted-132",
+   "walk_position": 5,
+   "ledger_keys": [
+    "store:ulid-redacted-132"
+   ],
+   "params": {
+    "currency": "USD",
+    "store_time_zone": "America/Los_Angeles"
+   }
+  },
+  {
+   "task": "j3_06",
+   "family": "J3",
+   "unit_id": "J3:ulid-redacted-119",
+   "walk_position": 6,
+   "ledger_keys": [
+    "store:ulid-redacted-119"
+   ],
+   "params": {
+    "currency": "USD",
+    "store_time_zone": "America/New_York"
+   }
+  },
+  {
+   "task": "j3_07",
+   "family": "J3",
+   "unit_id": "J3:ulid-redacted-073",
+   "walk_position": 8,
+   "ledger_keys": [
+    "store:ulid-redacted-073"
+   ],
+   "params": {
+    "currency": "USD",
+    "store_time_zone": "America/Los_Angeles"
+   }
+  },
+  {
+   "task": "j3_08",
+   "family": "J3",
+   "unit_id": "J3:ulid-redacted-149",
+   "walk_position": 10,
+   "ledger_keys": [
+    "store:ulid-redacted-149"
+   ],
+   "params": {
+    "currency": "USD",
+    "store_time_zone": "America/New_York"
+   }
+  },
+  {
+   "task": "j3_09",
+   "family": "J3",
+   "unit_id": "J3:ulid-redacted-155",
+   "walk_position": 11,
+   "ledger_keys": [
+    "store:ulid-redacted-155"
+   ],
+   "params": {
+    "currency": "USD",
+    "store_time_zone": "America/Denver"
+   }
+  },
+  {
+   "task": "j3_10",
+   "family": "J3",
+   "unit_id": "J3:ulid-redacted-083",
+   "walk_position": 14,
+   "ledger_keys": [
+    "store:ulid-redacted-083"
+   ],
+   "params": {
+    "currency": "USD",
+    "store_time_zone": "America/Los_Angeles"
+   }
+  },
+  {
+   "task": "m3_01",
+   "family": "M3",
+   "unit_id": "M3:ulid-redacted-129",
+   "walk_position": 0,
+   "ledger_keys": [
+    "store:ulid-redacted-129"
+   ],
+   "params": {}
+  },
+  {
+   "task": "m3_02",
+   "family": "M3",
+   "unit_id": "M3:ulid-redacted-032",
+   "walk_position": 1,
+   "ledger_keys": [
+    "store:ulid-redacted-032"
+   ],
+   "params": {}
+  },
+  {
+   "task": "m3_03",
+   "family": "M3",
+   "unit_id": "M3:ulid-redacted-069",
+   "walk_position": 2,
+   "ledger_keys": [
+    "store:ulid-redacted-069"
+   ],
+   "params": {}
+  },
+  {
+   "task": "m3_04",
+   "family": "M3",
+   "unit_id": "M3:ulid-redacted-015",
+   "walk_position": 3,
+   "ledger_keys": [
+    "store:ulid-redacted-015"
+   ],
+   "params": {}
+  },
+  {
+   "task": "m3_05",
+   "family": "M3",
+   "unit_id": "M3:ulid-redacted-011",
+   "walk_position": 7,
+   "ledger_keys": [
+    "store:ulid-redacted-011"
+   ],
+   "params": {}
+  },
+  {
+   "task": "m3_06",
+   "family": "M3",
+   "unit_id": "M3:ulid-redacted-094",
+   "walk_position": 9,
+   "ledger_keys": [
+    "store:ulid-redacted-094"
+   ],
+   "params": {}
+  },
+  {
+   "task": "m3_07",
+   "family": "M3",
+   "unit_id": "M3:ulid-redacted-088",
+   "walk_position": 10,
+   "ledger_keys": [
+    "store:ulid-redacted-088"
+   ],
+   "params": {}
+  },
+  {
+   "task": "m3_08",
+   "family": "M3",
+   "unit_id": "M3:ulid-redacted-035",
+   "walk_position": 13,
+   "ledger_keys": [
+    "store:ulid-redacted-035"
+   ],
+   "params": {}
+  },
+  {
+   "task": "m3_09",
+   "family": "M3",
+   "unit_id": "M3:ulid-redacted-055",
+   "walk_position": 15,
+   "ledger_keys": [
+    "store:ulid-redacted-055"
+   ],
+   "params": {}
+  },
+  {
+   "task": "m3_10",
+   "family": "M3",
+   "unit_id": "M3:ulid-redacted-099",
+   "walk_position": 19,
+   "ledger_keys": [
+    "store:ulid-redacted-099"
+   ],
+   "params": {}
+  },
+  {
+   "task": "m2_01",
+   "family": "M2",
+   "unit_id": "M2:142:1426",
+   "walk_position": 0,
+   "ledger_keys": [
+    "campaign:142"
+   ],
+   "params": {
+    "campaign_id": "[redacted]",
+    "end_date_et": "2026-11-11",
+    "parent_action_id": 1426,
+    "start_date_et": "2026-11-10",
+    "version_action_ids": [
+     1427,
+     1428
+    ]
+   }
+  },
+  {
+   "task": "m2_02",
+   "family": "M2",
+   "unit_id": "M2:66:623",
+   "walk_position": 1,
+   "ledger_keys": [
+    "campaign:66"
+   ],
+   "params": {
+    "campaign_id": "[redacted]",
+    "end_date_et": "2026-08-06",
+    "parent_action_id": 623,
+    "start_date_et": "2026-06-29",
+    "version_action_ids": [
+     624,
+     625
+    ]
+   }
+  },
+  {
+   "task": "m2_03",
+   "family": "M2",
+   "unit_id": "M2:131:1249",
+   "walk_position": 2,
+   "ledger_keys": [
+    "campaign:131"
+   ],
+   "params": {
+    "campaign_id": "[redacted]",
+    "end_date_et": "2026-10-31",
+    "parent_action_id": 1249,
+    "start_date_et": "2026-10-30",
+    "version_action_ids": [
+     1270,
+     1271
+    ]
+   }
+  },
+  {
+   "task": "m2_04",
+   "family": "M2",
+   "unit_id": "M2:61:618",
+   "walk_position": 3,
+   "ledger_keys": [
+    "campaign:61"
+   ],
+   "params": {
+    "campaign_id": "[redacted]",
+    "end_date_et": "2026-07-14",
+    "parent_action_id": 618,
+    "start_date_et": "2026-06-26",
+    "version_action_ids": [
+     621,
+     622
+    ]
+   }
+  },
+  {
+   "task": "m2_05",
+   "family": "M2",
+   "unit_id": "M2:76:641",
+   "walk_position": 4,
+   "ledger_keys": [
+    "campaign:76"
+   ],
+   "params": {
+    "campaign_id": "[redacted]",
+    "end_date_et": "2026-11-19",
+    "parent_action_id": 641,
+    "start_date_et": "2026-07-21",
+    "version_action_ids": [
+     667,
+     668
+    ]
+   }
+  },
+  {
+   "task": "m2_06",
+   "family": "M2",
+   "unit_id": "M2:45:817",
+   "walk_position": 5,
+   "ledger_keys": [
+    "campaign:45"
+   ],
+   "params": {
+    "campaign_id": "[redacted]",
+    "end_date_et": "2026-11-13",
+    "parent_action_id": 817,
+    "start_date_et": "2026-11-11",
+    "version_action_ids": [
+     1455,
+     1456
+    ]
+   }
+  },
+  {
+   "task": "m2_07",
+   "family": "M2",
+   "unit_id": "M2:70:632",
+   "walk_position": 6,
+   "ledger_keys": [
+    "campaign:70"
+   ],
+   "params": {
+    "campaign_id": "[redacted]",
+    "end_date_et": "2026-09-24",
+    "parent_action_id": 632,
+    "start_date_et": "2026-07-03",
+    "version_action_ids": [
+     635,
+     636
+    ]
+   }
+  },
+  {
+   "task": "m2_08",
+   "family": "M2",
+   "unit_id": "M2:44:440",
+   "walk_position": 7,
+   "ledger_keys": [
+    "campaign:44"
+   ],
+   "params": {
+    "campaign_id": "[redacted]",
+    "end_date_et": "2026-07-17",
+    "parent_action_id": 440,
+    "start_date_et": "2026-05-31",
+    "version_action_ids": [
+     515,
+     516
+    ]
+   }
+  },
+  {
+   "task": "m2_09",
+   "family": "M2",
+   "unit_id": "M2:60:550",
+   "walk_position": 8,
+   "ledger_keys": [
+    "campaign:60"
+   ],
+   "params": {
+    "campaign_id": "[redacted]",
+    "end_date_et": "2026-10-13",
+    "parent_action_id": 550,
+    "start_date_et": "2026-09-23",
+    "version_action_ids": [
+     852,
+     853
+    ]
+   }
+  },
+  {
+   "task": "m1_01",
+   "family": "M1",
+   "unit_id": "M1:116:2026-10",
+   "walk_position": 0,
+   "ledger_keys": [
+    "campaign:116"
+   ],
+   "params": {
+    "campaign_id": "[redacted]",
+    "month_et": "2026-10"
+   }
+  },
+  {
+   "task": "m1_02",
+   "family": "M1",
+   "unit_id": "M1:47:2026-08",
+   "walk_position": 1,
+   "ledger_keys": [
+    "campaign:47"
+   ],
+   "params": {
+    "campaign_id": "[redacted]",
+    "month_et": "2026-08"
+   }
+  },
+  {
+   "task": "m1_03",
+   "family": "M1",
+   "unit_id": "M1:68:2026-09",
+   "walk_position": 2,
+   "ledger_keys": [
+    "campaign:68"
+   ],
+   "params": {
+    "campaign_id": "[redacted]",
+    "month_et": "2026-09"
+   }
+  },
+  {
+   "task": "m1_04",
+   "family": "M1",
+   "unit_id": "M1:109:2026-10",
+   "walk_position": 4,
+   "ledger_keys": [
+    "campaign:109"
+   ],
+   "params": {
+    "campaign_id": "[redacted]",
+    "month_et": "2026-10"
+   }
+  },
+  {
+   "task": "m1_05",
+   "family": "M1",
+   "unit_id": "M1:69:2026-09",
+   "walk_position": 5,
+   "ledger_keys": [
+    "campaign:69"
+   ],
+   "params": {
+    "campaign_id": "[redacted]",
+    "month_et": "2026-09"
+   }
+  },
+  {
+   "task": "m1_06",
+   "family": "M1",
+   "unit_id": "M1:56:2026-08",
+   "walk_position": 6,
+   "ledger_keys": [
+    "campaign:56"
+   ],
+   "params": {
+    "campaign_id": "[redacted]",
+    "month_et": "2026-08"
+   }
+  },
+  {
+   "task": "m1_07",
+   "family": "M1",
+   "unit_id": "M1:119:2026-10",
+   "walk_position": 8,
+   "ledger_keys": [
+    "campaign:119"
+   ],
+   "params": {
+    "campaign_id": "[redacted]",
+    "month_et": "2026-10"
+   }
+  },
+  {
+   "task": "m1_08",
+   "family": "M1",
+   "unit_id": "M1:74:2026-08",
+   "walk_position": 10,
+   "ledger_keys": [
+    "campaign:74"
+   ],
+   "params": {
+    "campaign_id": "[redacted]",
+    "month_et": "2026-08"
+   }
+  },
+  {
+   "task": "m1_09",
+   "family": "M1",
+   "unit_id": "M1:110:2026-10",
+   "walk_position": 11,
+   "ledger_keys": [
+    "campaign:110"
+   ],
+   "params": {
+    "campaign_id": "[redacted]",
+    "month_et": "2026-10"
+   }
+  },
+  {
+   "task": "m1_10",
+   "family": "M1",
+   "unit_id": "M1:125:2026-10",
+   "walk_position": 12,
+   "ledger_keys": [
+    "campaign:125"
+   ],
+   "params": {
+    "campaign_id": "[redacted]",
+    "month_et": "2026-10"
+   }
+  },
+  {
+   "task": "j6_01",
+   "family": "J6",
+   "unit_id": "J6:https://joincheckmate.com/merchants/[redacted].com",
+   "walk_position": 0,
+   "ledger_keys": [
+    "page:https://joincheckmate.com/merchants/[redacted].com"
+   ],
+   "params": {
+    "url": "https://joincheckmate.com/merchants/[redacted].com"
+   }
+  },
+  {
+   "task": "j6_02",
+   "family": "J6",
+   "unit_id": "J6:https://joincheckmate.com/merchants/[redacted].com",
+   "walk_position": 1,
+   "ledger_keys": [
+    "page:https://joincheckmate.com/merchants/[redacted].com"
+   ],
+   "params": {
+    "url": "https://joincheckmate.com/merchants/[redacted].com"
+   }
+  },
+  {
+   "task": "j6_03",
+   "family": "J6",
+   "unit_id": "J6:https://joincheckmate.com/merchants/[redacted]-nevaeh.com",
+   "walk_position": 2,
+   "ledger_keys": [
+    "page:https://joincheckmate.com/merchants/[redacted]-nevaeh.com"
+   ],
+   "params": {
+    "url": "https://joincheckmate.com/merchants/[redacted]-nevaeh.com"
+   }
+  },
+  {
+   "task": "j6_04",
+   "family": "J6",
+   "unit_id": "J6:https://joincheckmate.com/merchants/[redacted].com",
+   "walk_position": 3,
+   "ledger_keys": [
+    "page:https://joincheckmate.com/merchants/[redacted].com"
+   ],
+   "params": {
+    "url": "https://joincheckmate.com/merchants/[redacted].com"
+   }
+  },
+  {
+   "task": "j6_05",
+   "family": "J6",
+   "unit_id": "J6:https://joincheckmate.com/merchants/[redacted].com",
+   "walk_position": 4,
+   "ledger_keys": [
+    "page:https://joincheckmate.com/merchants/[redacted].com"
+   ],
+   "params": {
+    "url": "https://joincheckmate.com/merchants/[redacted].com"
+   }
+  },
+  {
+   "task": "j6_06",
+   "family": "J6",
+   "unit_id": "J6:https://joincheckmate.com/merchants/[redacted].gg",
+   "walk_position": 5,
+   "ledger_keys": [
+    "page:https://joincheckmate.com/merchants/[redacted].gg"
+   ],
+   "params": {
+    "url": "https://joincheckmate.com/merchants/[redacted].gg"
+   }
+  },
+  {
+   "task": "j6_07",
+   "family": "J6",
+   "unit_id": "J6:https://joincheckmate.com/merchants/[redacted].co.in",
+   "walk_position": 6,
+   "ledger_keys": [
+    "page:https://joincheckmate.com/merchants/[redacted].co.in"
+   ],
+   "params": {
+    "url": "https://joincheckmate.com/merchants/[redacted].co.in"
+   }
+  },
+  {
+   "task": "j6_08",
+   "family": "J6",
+   "unit_id": "J6:https://joincheckmate.com/merchants/[redacted].com",
+   "walk_position": 7,
+   "ledger_keys": [
+    "page:https://joincheckmate.com/merchants/[redacted].com"
+   ],
+   "params": {
+    "url": "https://joincheckmate.com/merchants/[redacted].com"
+   }
+  },
+  {
+   "task": "j6_09",
+   "family": "J6",
+   "unit_id": "J6:https://joincheckmate.com/merchants/[redacted].com",
+   "walk_position": 8,
+   "ledger_keys": [
+    "page:https://joincheckmate.com/merchants/[redacted].com"
+   ],
+   "params": {
+    "url": "https://joincheckmate.com/merchants/[redacted].com"
+   }
+  },
+  {
+   "task": "j6_10",
+   "family": "J6",
+   "unit_id": "J6:https://joincheckmate.com/merchants/[redacted].com",
+   "walk_position": 9,
+   "ledger_keys": [
+    "page:https://joincheckmate.com/merchants/[redacted].com"
+   ],
+   "params": {
+    "url": "https://joincheckmate.com/merchants/[redacted].com"
+   }
+  },
+  {
+   "task": "f6_01",
+   "family": "F6",
+   "unit_id": "F6:rakuten:redacted-07",
+   "walk_position": 0,
+   "ledger_keys": [
+    "f6network:rakuten"
+   ],
+   "params": {
+    "month": "2026-07",
+    "network": "rakuten"
+   }
+  },
+  {
+   "task": "f6_02",
+   "family": "F6",
+   "unit_id": "F6:awin:redacted-07",
+   "walk_position": 1,
+   "ledger_keys": [
+    "f6network:awin"
+   ],
+   "params": {
+    "month": "2026-07",
+    "network": "awin"
+   }
+  },
+  {
+   "task": "f6_03",
+   "family": "F6",
+   "unit_id": "F6:cj:redacted-08",
+   "walk_position": 2,
+   "ledger_keys": [
+    "f6network:cj"
+   ],
+   "params": {
+    "month": "2026-08",
+    "network": "cj"
+   }
+  },
+  {
+   "task": "f6_04",
+   "family": "F6",
+   "unit_id": "F6:flex:redacted-10",
+   "walk_position": 3,
+   "ledger_keys": [
+    "f6network:flex"
+   ],
+   "params": {
+    "month": "2026-10",
+    "network": "flex"
+   }
+  },
+  {
+   "task": "f6_05",
+   "family": "F6",
+   "unit_id": "F6:digidip:redacted-10",
+   "walk_position": 4,
+   "ledger_keys": [
+    "f6network:digidip"
+   ],
+   "params": {
+    "month": "2026-10",
+    "network": "digidip"
+   }
+  },
+  {
+   "task": "f6_06",
+   "family": "F6",
+   "unit_id": "F6:pepperjam:redacted-10",
+   "walk_position": 5,
+   "ledger_keys": [
+    "f6network:pepperjam"
+   ],
+   "params": {
+    "month": "2026-10",
+    "network": "pepperjam"
+   }
+  },
+  {
+   "task": "f6_07",
+   "family": "F6",
+   "unit_id": "F6:impact:redacted-08",
+   "walk_position": 6,
+   "ledger_keys": [
+    "f6network:impact"
+   ],
+   "params": {
+    "month": "2026-08",
+    "network": "impact"
+   }
+  },
+  {
+   "task": "f3_01",
+   "family": "F3",
+   "unit_id": "F3:rakuten:redacted",
+   "walk_position": 0,
+   "ledger_keys": [
+    "program:rakuten:redacted",
+    "store:ulid-redacted-037"
+   ],
+   "params": {
+    "close_utc": "2026-11-01 00:00",
+    "mate_merchant_ids": [
+     "ulid-redacted-037"
+    ],
+    "network": "rakuten",
+    "order_time_zone": "UTC",
+    "program_id": "46745"
+   }
+  },
+  {
+   "task": "f3_02",
+   "family": "F3",
+   "unit_id": "F3:rakuten:redacted",
+   "walk_position": 4,
+   "ledger_keys": [
+    "program:rakuten:redacted",
+    "store:ulid-redacted-007"
+   ],
+   "params": {
+    "close_utc": "2026-11-01 00:00",
+    "mate_merchant_ids": [
+     "ulid-redacted-007"
+    ],
+    "network": "rakuten",
+    "order_time_zone": "UTC",
+    "program_id": "41420"
+   }
+  },
+  {
+   "task": "f3_03",
+   "family": "F3",
+   "unit_id": "F3:pepperjam:redacted",
+   "walk_position": 5,
+   "ledger_keys": [
+    "program:pepperjam:redacted",
+    "store:ulid-redacted-047"
+   ],
+   "params": {
+    "close_utc": "2026-11-01 04:00",
+    "mate_merchant_ids": [
+     "ulid-redacted-047"
+    ],
+    "network": "pepperjam",
+    "order_time_zone": "UTC",
+    "program_id": "6819"
+   }
+  },
+  {
+   "task": "f3_04",
+   "family": "F3",
+   "unit_id": "F3:impact:redacted",
+   "walk_position": 7,
+   "ledger_keys": [
+    "program:impact:redacted",
+    "store:ulid-redacted-144"
+   ],
+   "params": {
+    "close_utc": "2026-11-01 07:00",
+    "mate_merchant_ids": [
+     "ulid-redacted-144"
+    ],
+    "network": "impact",
+    "order_time_zone": "US Pacific (the offset written in each date)",
+    "program_id": "42832"
+   }
+  },
+  {
+   "task": "f3_05",
+   "family": "F3",
+   "unit_id": "F3:impact:redacted",
+   "walk_position": 8,
+   "ledger_keys": [
+    "program:impact:redacted",
+    "store:ulid-redacted-021"
+   ],
+   "params": {
+    "close_utc": "2026-11-01 07:00",
+    "mate_merchant_ids": [
+     "ulid-redacted-021"
+    ],
+    "network": "impact",
+    "order_time_zone": "US Pacific (the offset written in each date)",
+    "program_id": "34853"
+   }
+  },
+  {
+   "task": "f3_06",
+   "family": "F3",
+   "unit_id": "F3:awin:redacted",
+   "walk_position": 10,
+   "ledger_keys": [
+    "program:awin:redacted",
+    "store:ulid-redacted-085"
+   ],
+   "params": {
+    "close_utc": "2026-11-01 00:00",
+    "mate_merchant_ids": [
+     "ulid-redacted-085"
+    ],
+    "network": "awin",
+    "order_time_zone": "UTC",
+    "program_id": "74424"
+   }
+  },
+  {
+   "task": "f3_07",
+   "family": "F3",
+   "unit_id": "F3:rakuten:redacted",
+   "walk_position": 11,
+   "ledger_keys": [
+    "program:rakuten:redacted",
+    "store:ulid-redacted-067"
+   ],
+   "params": {
+    "close_utc": "2026-11-01 00:00",
+    "mate_merchant_ids": [
+     "ulid-redacted-067"
+    ],
+    "network": "rakuten",
+    "order_time_zone": "UTC",
+    "program_id": "49471"
+   }
+  },
+  {
+   "task": "f3_08",
+   "family": "F3",
+   "unit_id": "F3:flex:redacted",
+   "walk_position": 12,
+   "ledger_keys": [
+    "program:flex:redacted",
+    "store:ulid-redacted-048"
+   ],
+   "params": {
+    "close_utc": "2026-11-01 04:00",
+    "mate_merchant_ids": [
+     "ulid-redacted-048"
+    ],
+    "network": "flex",
+    "order_time_zone": "UTC-5",
+    "program_id": "189444"
+   }
+  },
+  {
+   "task": "f3_09",
+   "family": "F3",
+   "unit_id": "F3:pepperjam:redacted",
+   "walk_position": 13,
+   "ledger_keys": [
+    "program:pepperjam:redacted",
+    "store:ulid-redacted-092"
+   ],
+   "params": {
+    "close_utc": "2026-11-01 04:00",
+    "mate_merchant_ids": [
+     "ulid-redacted-092"
+    ],
+    "network": "pepperjam",
+    "order_time_zone": "US Eastern (UTC-4 throughout October)",
+    "program_id": "9223"
+   }
+  },
+  {
+   "task": "f3_10",
+   "family": "F3",
+   "unit_id": "F3:rakuten:redacted",
+   "walk_position": 14,
+   "ledger_keys": [
+    "program:rakuten:redacted",
+    "store:ulid-redacted-001"
+   ],
+   "params": {
+    "close_utc": "2026-11-01 00:00",
+    "mate_merchant_ids": [
+     "ulid-redacted-001"
+    ],
+    "network": "rakuten",
+    "order_time_zone": "UTC",
+    "program_id": "43728"
+   }
+  },
+  {
+   "task": "f2_01",
+   "family": "F2",
+   "unit_id": "F2:awin:redacted",
+   "walk_position": 0,
+   "ledger_keys": [
+    "program:awin:redacted"
+   ],
+   "params": {
+    "close_utc": "2026-11-01 00:00",
+    "mate_merchant_ids": [],
+    "network": "awin",
+    "program_id": "129045"
+   }
+  },
+  {
+   "task": "f2_02",
+   "family": "F2",
+   "unit_id": "F2:impact:redacted",
+   "walk_position": 1,
+   "ledger_keys": [
+    "program:impact:redacted",
+    "store:ulid-redacted-034"
+   ],
+   "params": {
+    "close_utc": "2026-11-01 07:00",
+    "mate_merchant_ids": [
+     "ulid-redacted-034"
+    ],
+    "network": "impact",
+    "program_id": "5553"
+   }
+  },
+  {
+   "task": "f2_03",
+   "family": "F2",
+   "unit_id": "F2:impact:redacted",
+   "walk_position": 2,
+   "ledger_keys": [
+    "program:impact:redacted",
+    "store:ulid-redacted-139"
+   ],
+   "params": {
+    "close_utc": "2026-11-01 07:00",
+    "mate_merchant_ids": [
+     "ulid-redacted-139"
+    ],
+    "network": "impact",
+    "program_id": "26252"
+   }
+  },
+  {
+   "task": "f2_04",
+   "family": "F2",
+   "unit_id": "F2:rakuten:redacted",
+   "walk_position": 4,
+   "ledger_keys": [
+    "program:rakuten:redacted",
+    "store:ulid-redacted-145"
+   ],
+   "params": {
+    "close_utc": "2026-11-01 00:00",
+    "mate_merchant_ids": [
+     "ulid-redacted-145"
+    ],
+    "network": "rakuten",
+    "program_id": "48082"
+   }
+  },
+  {
+   "task": "f2_05",
+   "family": "F2",
+   "unit_id": "F2:impact:redacted",
+   "walk_position": 6,
+   "ledger_keys": [
+    "program:impact:redacted",
+    "store:ulid-redacted-023"
+   ],
+   "params": {
+    "close_utc": "2026-11-01 07:00",
+    "mate_merchant_ids": [
+     "ulid-redacted-023"
+    ],
+    "network": "impact",
+    "program_id": "15462"
+   }
+  },
+  {
+   "task": "f2_06",
+   "family": "F2",
+   "unit_id": "F2:impact:redacted",
+   "walk_position": 7,
+   "ledger_keys": [
+    "program:impact:redacted",
+    "store:ulid-redacted-038"
+   ],
+   "params": {
+    "close_utc": "2026-11-01 07:00",
+    "mate_merchant_ids": [
+     "ulid-redacted-038"
+    ],
+    "network": "impact",
+    "program_id": "13771"
+   }
+  },
+  {
+   "task": "f2_07",
+   "family": "F2",
+   "unit_id": "F2:cj:redacted",
+   "walk_position": 8,
+   "ledger_keys": [
+    "program:cj:redacted",
+    "store:ulid-redacted-091"
+   ],
+   "params": {
+    "close_utc": "2026-11-01 00:00",
+    "mate_merchant_ids": [
+     "ulid-redacted-091"
+    ],
+    "network": "cj",
+    "program_id": "5044933"
+   }
+  },
+  {
+   "task": "f2_08",
+   "family": "F2",
+   "unit_id": "F2:flex:redacted",
+   "walk_position": 10,
+   "ledger_keys": [
+    "program:flex:redacted",
+    "store:ulid-redacted-022"
+   ],
+   "params": {
+    "close_utc": "2026-11-01 04:00",
+    "mate_merchant_ids": [
+     "ulid-redacted-022"
+    ],
+    "network": "flex",
+    "program_id": "225825"
+   }
+  },
+  {
+   "task": "f2_09",
+   "family": "F2",
+   "unit_id": "F2:awin:redacted",
+   "walk_position": 11,
+   "ledger_keys": [
+    "program:awin:redacted",
+    "store:ulid-redacted-039"
+   ],
+   "params": {
+    "close_utc": "2026-11-01 00:00",
+    "mate_merchant_ids": [
+     "ulid-redacted-039"
+    ],
+    "network": "awin",
+    "program_id": "94193"
+   }
+  },
+  {
+   "task": "f2_10",
+   "family": "F2",
+   "unit_id": "F2:awin:redacted",
+   "walk_position": 12,
+   "ledger_keys": [
+    "program:awin:redacted",
+    "store:ulid-redacted-058"
+   ],
+   "params": {
+    "close_utc": "2026-11-01 00:00",
+    "mate_merchant_ids": [
+     "ulid-redacted-058"
+    ],
+    "network": "awin",
+    "program_id": "96693"
+   }
+  },
+  {
+   "task": "f1_01",
+   "family": "F1",
+   "unit_id": "F1:impact:redacted",
+   "walk_position": 1,
+   "ledger_keys": [
+    "program:impact:redacted",
+    "store:ulid-redacted-046"
+   ],
+   "params": {
+    "close_utc": "2026-11-01 07:00",
+    "mate_merchant_ids": [
+     "ulid-redacted-046"
+    ],
+    "network": "impact",
+    "program_id": "32975"
+   }
+  },
+  {
+   "task": "f1_02",
+   "family": "F1",
+   "unit_id": "F1:digidip:redacted",
+   "walk_position": 2,
+   "ledger_keys": [
+    "program:digidip:redacted",
+    "store:ulid-redacted-042"
+   ],
+   "params": {
+    "close_utc": "2026-11-01 00:00",
+    "mate_merchant_ids": [
+     "ulid-redacted-042"
+    ],
+    "network": "digidip",
+    "program_id": "252135"
+   }
+  },
+  {
+   "task": "f1_03",
+   "family": "F1",
+   "unit_id": "F1:digidip:redacted",
+   "walk_position": 6,
+   "ledger_keys": [
+    "program:digidip:redacted",
+    "store:ulid-redacted-109"
+   ],
+   "params": {
+    "close_utc": "2026-11-01 00:00",
+    "mate_merchant_ids": [
+     "ulid-redacted-109"
+    ],
+    "network": "digidip",
+    "program_id": "30652"
+   }
+  },
+  {
+   "task": "f1_04",
+   "family": "F1",
+   "unit_id": "F1:rakuten:redacted",
+   "walk_position": 7,
+   "ledger_keys": [
+    "program:rakuten:redacted",
+    "store:ulid-redacted-024"
+   ],
+   "params": {
+    "close_utc": "2026-11-01 00:00",
+    "mate_merchant_ids": [
+     "ulid-redacted-024"
+    ],
+    "network": "rakuten",
+    "program_id": "49434"
+   }
+  },
+  {
+   "task": "f1_05",
+   "family": "F1",
+   "unit_id": "F1:digidip:redacted",
+   "walk_position": 9,
+   "ledger_keys": [
+    "program:digidip:redacted",
+    "store:ulid-redacted-004"
+   ],
+   "params": {
+    "close_utc": "2026-11-01 00:00",
+    "mate_merchant_ids": [
+     "ulid-redacted-004"
+    ],
+    "network": "digidip",
+    "program_id": "23808"
+   }
+  },
+  {
+   "task": "f1_06",
+   "family": "F1",
+   "unit_id": "F1:pepperjam:redacted",
+   "walk_position": 10,
+   "ledger_keys": [
+    "program:pepperjam:redacted",
+    "store:ulid-redacted-040"
+   ],
+   "params": {
+    "close_utc": "2026-11-01 04:00",
+    "mate_merchant_ids": [
+     "ulid-redacted-040"
+    ],
+    "network": "pepperjam",
+    "program_id": "9819"
+   }
+  },
+  {
+   "task": "f1_07",
+   "family": "F1",
+   "unit_id": "F1:impact:redacted",
+   "walk_position": 11,
+   "ledger_keys": [
+    "program:impact:redacted",
+    "store:ulid-redacted-097"
+   ],
+   "params": {
+    "close_utc": "2026-11-01 07:00",
+    "mate_merchant_ids": [
+     "ulid-redacted-097"
+    ],
+    "network": "impact",
+    "program_id": "11513"
+   }
+  },
+  {
+   "task": "f1_08",
+   "family": "F1",
+   "unit_id": "F1:digidip:redacted",
+   "walk_position": 13,
+   "ledger_keys": [
+    "program:digidip:redacted",
+    "store:ulid-redacted-044"
+   ],
+   "params": {
+    "close_utc": "2026-11-01 00:00",
+    "mate_merchant_ids": [
+     "ulid-redacted-044"
+    ],
+    "network": "digidip",
+    "program_id": "17801"
+   }
+  },
+  {
+   "task": "f1_09",
+   "family": "F1",
+   "unit_id": "F1:impact:redacted",
+   "walk_position": 14,
+   "ledger_keys": [
+    "program:impact:redacted",
+    "store:ulid-redacted-020"
+   ],
+   "params": {
+    "close_utc": "2026-11-01 07:00",
+    "mate_merchant_ids": [
+     "ulid-redacted-020"
+    ],
+    "network": "impact",
+    "program_id": "48802"
+   }
+  },
+  {
+   "task": "f1_10",
+   "family": "F1",
+   "unit_id": "F1:impact:redacted",
+   "walk_position": 16,
+   "ledger_keys": [
+    "program:impact:redacted",
+    "store:ulid-redacted-043"
+   ],
+   "params": {
+    "close_utc": "2026-11-01 07:00",
+    "mate_merchant_ids": [
+     "ulid-redacted-043"
+    ],
+    "network": "impact",
+    "program_id": "12885"
+   }
+  }
+ ],
+ "skips": [
+  {
+   "family": "J2",
+   "unit_id": "J2:ulid-redacted-063",
+   "walk_position": 3,
+   "reason": "already in the ledger: store:ulid-redacted-063"
+  },
+  {
+   "family": "J2",
+   "unit_id": "J2:ulid-redacted-009",
+   "walk_position": 5,
+   "reason": "already in the ledger: store:ulid-redacted-009"
+  },
+  {
+   "family": "J2",
+   "unit_id": "J2:ulid-redacted-125",
+   "walk_position": 8,
+   "reason": "already in the ledger: store:ulid-redacted-125"
+  },
+  {
+   "family": "IF5",
+   "unit_id": "IF5:ulid-redacted-151",
+   "walk_position": 2,
+   "reason": "already in the ledger: store:ulid-redacted-151"
+  },
+  {
+   "family": "IF5",
+   "unit_id": "IF5:ulid-redacted-008",
+   "walk_position": 8,
+   "reason": "already in the ledger: store:ulid-redacted-008"
+  },
+  {
+   "family": "IF4",
+   "unit_id": "IF4:ulid-redacted-029",
+   "walk_position": 0,
+   "reason": "already in the ledger: store:ulid-redacted-029"
+  },
+  {
+   "family": "IF4",
+   "unit_id": "IF4:ulid-redacted-128",
+   "walk_position": 8,
+   "reason": "already in the ledger: store:ulid-redacted-128"
+  },
+  {
+   "family": "K1",
+   "unit_id": "K1:ulid-redacted-074",
+   "walk_position": 7,
+   "reason": "already in the ledger: store:ulid-redacted-074"
+  },
+  {
+   "family": "K1",
+   "unit_id": "K1:ulid-redacted-051",
+   "walk_position": 9,
+   "reason": "already in the ledger: store:ulid-redacted-051"
+  },
+  {
+   "family": "K1",
+   "unit_id": "K1:ulid-redacted-110",
+   "walk_position": 10,
+   "reason": "already in the ledger: store:ulid-redacted-110"
+  },
+  {
+   "family": "K1",
+   "unit_id": "K1:ulid-redacted-063",
+   "walk_position": 11,
+   "reason": "already in the ledger: store:ulid-redacted-063"
+  },
+  {
+   "family": "K2",
+   "unit_id": "K2:ulid-redacted-002",
+   "walk_position": 3,
+   "reason": "already in the ledger: store:ulid-redacted-002"
+  },
+  {
+   "family": "F5",
+   "unit_id": "F5:ulid-redacted-045",
+   "walk_position": 0,
+   "reason": "already in the ledger: store:ulid-redacted-045"
+  },
+  {
+   "family": "F5",
+   "unit_id": "F5:ulid-redacted-140",
+   "walk_position": 2,
+   "reason": "already in the ledger: store:ulid-redacted-140"
+  },
+  {
+   "family": "F5",
+   "unit_id": "F5:ulid-redacted-006",
+   "walk_position": 4,
+   "reason": "already in the ledger: store:ulid-redacted-006"
+  },
+  {
+   "family": "F5",
+   "unit_id": "F5:ulid-redacted-063",
+   "walk_position": 7,
+   "reason": "already in the ledger: store:ulid-redacted-063"
+  },
+  {
+   "family": "F5",
+   "unit_id": "F5:ulid-redacted-107",
+   "walk_position": 9,
+   "reason": "already in the ledger: store:ulid-redacted-107"
+  },
+  {
+   "family": "F5",
+   "unit_id": "F5:ulid-redacted-009",
+   "walk_position": 10,
+   "reason": "already in the ledger: store:ulid-redacted-009"
+  },
+  {
+   "family": "F5",
+   "unit_id": "F5:ulid-redacted-124",
+   "walk_position": 14,
+   "reason": "already in the ledger: store:ulid-redacted-124"
+  },
+  {
+   "family": "J4",
+   "unit_id": "J4:ulid-redacted-096",
+   "walk_position": 0,
+   "reason": "already in the ledger: store:ulid-redacted-096"
+  },
+  {
+   "family": "J4",
+   "unit_id": "J4:ulid-redacted-102",
+   "walk_position": 2,
+   "reason": "already in the ledger: store:ulid-redacted-102"
+  },
+  {
+   "family": "J4",
+   "unit_id": "J4:ulid-redacted-124",
+   "walk_position": 4,
+   "reason": "already in the ledger: store:ulid-redacted-124"
+  },
+  {
+   "family": "J4",
+   "unit_id": "J4:ulid-redacted-077",
+   "walk_position": 8,
+   "reason": "already in the ledger: store:ulid-redacted-077"
+  },
+  {
+   "family": "J4",
+   "unit_id": "J4:ulid-redacted-117",
+   "walk_position": 9,
+   "reason": "already in the ledger: store:ulid-redacted-117"
+  },
+  {
+   "family": "J4",
+   "unit_id": "J4:ulid-redacted-063",
+   "walk_position": 11,
+   "reason": "already in the ledger: store:ulid-redacted-063"
+  },
+  {
+   "family": "J4",
+   "unit_id": "J4:ulid-redacted-131",
+   "walk_position": 14,
+   "reason": "already in the ledger: store:ulid-redacted-131"
+  },
+  {
+   "family": "J4",
+   "unit_id": "J4:ulid-redacted-082",
+   "walk_position": 16,
+   "reason": "already in the ledger: store:ulid-redacted-082"
+  },
+  {
+   "family": "J3",
+   "unit_id": "J3:ulid-redacted-009",
+   "walk_position": 1,
+   "reason": "already in the ledger: store:ulid-redacted-009"
+  },
+  {
+   "family": "J3",
+   "unit_id": "J3:ulid-redacted-070",
+   "walk_position": 7,
+   "reason": "already in the ledger: store:ulid-redacted-070"
+  },
+  {
+   "family": "J3",
+   "unit_id": "J3:ulid-redacted-105",
+   "walk_position": 9,
+   "reason": "already in the ledger: store:ulid-redacted-105"
+  },
+  {
+   "family": "J3",
+   "unit_id": "J3:ulid-redacted-151",
+   "walk_position": 12,
+   "reason": "already in the ledger: store:ulid-redacted-151"
+  },
+  {
+   "family": "J3",
+   "unit_id": "J3:ulid-redacted-082",
+   "walk_position": 13,
+   "reason": "already in the ledger: store:ulid-redacted-082"
+  },
+  {
+   "family": "M3",
+   "unit_id": "M3:ulid-redacted-056",
+   "walk_position": 4,
+   "reason": "already in the ledger: store:ulid-redacted-056"
+  },
+  {
+   "family": "M3",
+   "unit_id": "M3:ulid-redacted-128",
+   "walk_position": 5,
+   "reason": "already in the ledger: store:ulid-redacted-128"
+  },
+  {
+   "family": "M3",
+   "unit_id": "M3:ulid-redacted-157",
+   "walk_position": 6,
+   "reason": "already in the ledger: store:ulid-redacted-157"
+  },
+  {
+   "family": "M3",
+   "unit_id": "M3:ulid-redacted-036",
+   "walk_position": 8,
+   "reason": "already in the ledger: store:ulid-redacted-036"
+  },
+  {
+   "family": "M3",
+   "unit_id": "M3:ulid-redacted-057",
+   "walk_position": 11,
+   "reason": "already in the ledger: store:ulid-redacted-057"
+  },
+  {
+   "family": "M3",
+   "unit_id": "M3:ulid-redacted-101",
+   "walk_position": 12,
+   "reason": "already in the ledger: store:ulid-redacted-101"
+  },
+  {
+   "family": "M3",
+   "unit_id": "M3:ulid-redacted-100",
+   "walk_position": 14,
+   "reason": "already in the ledger: store:ulid-redacted-100"
+  },
+  {
+   "family": "M3",
+   "unit_id": "M3:ulid-redacted-009",
+   "walk_position": 16,
+   "reason": "already in the ledger: store:ulid-redacted-009"
+  },
+  {
+   "family": "M3",
+   "unit_id": "M3:ulid-redacted-150",
+   "walk_position": 17,
+   "reason": "already in the ledger: store:ulid-redacted-150"
+  },
+  {
+   "family": "M3",
+   "unit_id": "M3:ulid-redacted-026",
+   "walk_position": 18,
+   "reason": "already in the ledger: store:ulid-redacted-026"
+  },
+  {
+   "family": "M1",
+   "unit_id": "M1:70:2026-09",
+   "walk_position": 3,
+   "reason": "already in the ledger: campaign:70"
+  },
+  {
+   "family": "M1",
+   "unit_id": "M1:66:2026-08",
+   "walk_position": 7,
+   "reason": "already in the ledger: campaign:66"
+  },
+  {
+   "family": "M1",
+   "unit_id": "M1:61:2026-08",
+   "walk_position": 9,
+   "reason": "already in the ledger: campaign:61"
+  },
+  {
+   "family": "F3",
+   "unit_id": "F3:awin:redacted",
+   "walk_position": 1,
+   "reason": "already in the ledger: store:ulid-redacted-120"
+  },
+  {
+   "family": "F3",
+   "unit_id": "F3:partnerize:redactedl6374",
+   "walk_position": 2,
+   "reason": "already in the ledger: store:ulid-redacted-030"
+  },
+  {
+   "family": "F3",
+   "unit_id": "F3:awin:redacted",
+   "walk_position": 3,
+   "reason": "already in the ledger: store:ulid-redacted-119"
+  },
+  {
+   "family": "F3",
+   "unit_id": "F3:impact:redacted",
+   "walk_position": 6,
+   "reason": "already in the ledger: store:ulid-redacted-014"
+  },
+  {
+   "family": "F3",
+   "unit_id": "F3:awin:redacted",
+   "walk_position": 9,
+   "reason": "already in the ledger: store:ulid-redacted-050"
+  },
+  {
+   "family": "F2",
+   "unit_id": "F2:impact:redacted",
+   "walk_position": 3,
+   "reason": "already in the ledger: store:ulid-redacted-014"
+  },
+  {
+   "family": "F2",
+   "unit_id": "F2:rakuten:redacted",
+   "walk_position": 5,
+   "reason": "already in the ledger: store:ulid-redacted-098"
+  },
+  {
+   "family": "F2",
+   "unit_id": "F2:impact:redacted",
+   "walk_position": 9,
+   "reason": "already in the ledger: store:ulid-redacted-015"
+  },
+  {
+   "family": "F1",
+   "unit_id": "F1:pepperjam:redacted",
+   "walk_position": 0,
+   "reason": "already in the ledger: store:ulid-redacted-095"
+  },
+  {
+   "family": "F1",
+   "unit_id": "F1:awin:redacted",
+   "walk_position": 3,
+   "reason": "already in the ledger: store:ulid-redacted-119"
+  },
+  {
+   "family": "F1",
+   "unit_id": "F1:impact:redacted",
+   "walk_position": 4,
+   "reason": "already in the ledger: store:ulid-redacted-026"
+  },
+  {
+   "family": "F1",
+   "unit_id": "F1:rakuten:redacted",
+   "walk_position": 5,
+   "reason": "already in the ledger: store:ulid-redacted-031"
+  },
+  {
+   "family": "F1",
+   "unit_id": "F1:pepperjam:redacted",
+   "walk_position": 8,
+   "reason": "already in the ledger: program:pepperjam:redacted,store:ulid-redacted-092"
+  },
+  {
+   "family": "F1",
+   "unit_id": "F1:impact:redacted",
+   "walk_position": 12,
+   "reason": "already in the ledger: store:ulid-redacted-061"
+  },
+  {
+   "family": "F1",
+   "unit_id": "F1:digidip:redacted",
+   "walk_position": 15,
+   "reason": "network cap (4) reached for digidip"
+  }
+ ]
+}

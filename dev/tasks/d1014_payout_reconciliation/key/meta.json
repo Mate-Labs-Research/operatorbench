@@ -1,0 +1,32 @@
+{
+ "id": "d1014_payout_reconciliation",
+ "world": 1014,
+ "split": "dev",
+ "family": "payout_reconciliation",
+ "title": "Card payouts that landed in September 2026",
+ "tests": "Payouts by the day they landed; a rejected payout's sales reach the bank inside a later payout; payouts carry the previous month's sales; dispute fees sit apart from disputed amounts.",
+ "track": "finance",
+ "store": "Synthetic store: Home and garden retailer in the US, on Mountain time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "garden",
+ "export_at": "2026-12-01T02:33:00+00:00",
+ "orders": 21023,
+ "draw": "natural",
+ "trap_blind_answer": {
+  "deposited": 360027.27,
+  "card_sales_from_month_orders": 389912.19,
+  "card_sales_from_earlier_orders": 0.0,
+  "processing_fees": 12033.0,
+  "refunds": 14293.33,
+  "chargebacks": 3303.59
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "payout_sent",
+  "payout_month",
+  "dispute_fee"
+ ]
+}

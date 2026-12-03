@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "name": "units_equipment",
+   "type": "int",
+   "truth": 106
+  },
+  {
+   "name": "units_coffee",
+   "type": "int",
+   "truth": 181
+  },
+  {
+   "name": "units_merch",
+   "type": "int",
+   "truth": 86
+  },
+  {
+   "name": "units_tasting_sets",
+   "type": "int",
+   "truth": 11
+  },
+  {
+   "name": "sales_equipment",
+   "type": "money",
+   "truth": 14673.59
+  },
+  {
+   "name": "sales_coffee",
+   "type": "money",
+   "truth": 3796.73
+  },
+  {
+   "name": "sales_merch",
+   "type": "money",
+   "truth": 1321.35
+  },
+  {
+   "name": "sales_tasting_sets",
+   "type": "money",
+   "truth": 532.95
+  }
+ ]
+}

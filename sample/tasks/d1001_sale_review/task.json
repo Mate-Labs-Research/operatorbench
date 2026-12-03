@@ -1,0 +1,65 @@
+{
+ "id": "d1001_sale_review",
+ "split": "dev",
+ "world": 1001,
+ "store": "w1001",
+ "store_zip": "dev/stores/w1001.zip",
+ "store_orders": 21575,
+ "track": "operations",
+ "family": "sale_review",
+ "title": "Memorial Day Sale review by product type",
+ "fields": [
+  {
+   "name": "units_bags",
+   "type": "int"
+  },
+  {
+   "name": "units_backpacks",
+   "type": "int"
+  },
+  {
+   "name": "units_no_product_type",
+   "type": "int"
+  },
+  {
+   "name": "units_apparel",
+   "type": "int"
+  },
+  {
+   "name": "units_travel_kits",
+   "type": "int"
+  },
+  {
+   "name": "units_accessories",
+   "type": "int"
+  },
+  {
+   "name": "sales_bags",
+   "type": "money"
+  },
+  {
+   "name": "sales_backpacks",
+   "type": "money"
+  },
+  {
+   "name": "sales_no_product_type",
+   "type": "money"
+  },
+  {
+   "name": "sales_apparel",
+   "type": "money"
+  },
+  {
+   "name": "sales_travel_kits",
+   "type": "money"
+  },
+  {
+   "name": "sales_accessories",
+   "type": "money"
+  }
+ ],
+ "draw": "adversarial",
+ "control": false,
+ "key": "dev/tasks/d1001_sale_review/key/answer_key.json",
+ "solution": "dev/tasks/d1001_sale_review/SOLUTION.md"
+}

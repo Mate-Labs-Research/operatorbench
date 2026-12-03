@@ -1,0 +1,32 @@
+{
+ "id": "d1004_payout_reconciliation",
+ "world": 1004,
+ "split": "dev",
+ "family": "payout_reconciliation",
+ "title": "Card payouts that landed in October 2026",
+ "tests": "Payouts by the day they landed; a rejected payout's sales reach the bank inside a later payout; payouts carry the previous month's sales; dispute fees sit apart from disputed amounts.",
+ "track": "finance",
+ "store": "Synthetic store: Stationery and planner brand in the US, on Eastern time, selling in USD; runs returns through a portal that keeps a $7.50 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "stationery",
+ "export_at": "2026-11-30T21:38:00+00:00",
+ "orders": 25664,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "deposited": 30546.63,
+  "card_sales_from_month_orders": 32679.13,
+  "card_sales_from_earlier_orders": 0.0,
+  "processing_fees": 1192.38,
+  "refunds": 516.92,
+  "chargebacks": 318.2
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "payout_sent",
+  "payout_month",
+  "dispute_fee"
+ ]
+}

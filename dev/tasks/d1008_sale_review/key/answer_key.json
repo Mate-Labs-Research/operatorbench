@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "name": "units_pants",
+   "type": "int",
+   "truth": 713
+  },
+  {
+   "name": "units_tops",
+   "type": "int",
+   "truth": 517
+  },
+  {
+   "name": "units_no_product_type",
+   "type": "int",
+   "truth": 285
+  },
+  {
+   "name": "units_dresses",
+   "type": "int",
+   "truth": 164
+  },
+  {
+   "name": "sales_pants",
+   "type": "money",
+   "truth": 55527.1
+  },
+  {
+   "name": "sales_tops",
+   "type": "money",
+   "truth": 29746.26
+  },
+  {
+   "name": "sales_no_product_type",
+   "type": "money",
+   "truth": 11604.6
+  },
+  {
+   "name": "sales_dresses",
+   "type": "money",
+   "truth": 9363.75
+  }
+ ]
+}

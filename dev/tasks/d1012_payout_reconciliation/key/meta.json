@@ -1,0 +1,33 @@
+{
+ "id": "d1012_payout_reconciliation",
+ "world": 1012,
+ "split": "dev",
+ "family": "payout_reconciliation",
+ "title": "Card payouts that landed in September 2026",
+ "tests": "Payouts by the day they landed; a rejected payout's sales reach the bank inside a later payout; payouts carry the previous month's sales; dispute fees sit apart from disputed amounts.",
+ "track": "finance",
+ "store": "Synthetic store: Home fitness brand in the US, on Pacific time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "fitness",
+ "export_at": "2026-12-01T11:58:00+00:00",
+ "orders": 25618,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "deposited": 423995.67,
+  "card_sales_from_month_orders": 446582.01,
+  "card_sales_from_earlier_orders": 0.0,
+  "processing_fees": 13811.77,
+  "refunds": 7880.59,
+  "chargebacks": 788.98
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "failed_payout",
+  "payout_sent",
+  "payout_month",
+  "dispute_fee"
+ ]
+}

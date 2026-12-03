@@ -1,0 +1,34 @@
+{
+ "id": "d1036_welcome_codes",
+ "world": 1036,
+ "split": "dev",
+ "family": "welcome_codes",
+ "title": "Which welcome code brings in better customers",
+ "tests": "Checkout basket without add-ons accepted after payment; first paid order across all history.",
+ "track": "customers",
+ "store": "Synthetic store: Cookware brand in the US, on Eastern time, selling in USD; runs returns through a portal; authorizes cards at checkout and captures them when orders ship.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "kitchen",
+ "export_at": "2026-11-30T07:38:00+00:00",
+ "orders": 24344,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "hello15_new_customers": 1816,
+  "hello15_avg_basket": 97.18,
+  "hello15_discount_total": 53461.07,
+  "hello15_repeat_60d_pct": 21.31,
+  "start20_new_customers": 1065,
+  "start20_avg_basket": 147.9,
+  "start20_discount_total": 40447.97,
+  "start20_repeat_60d_pct": 19.81
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "addon",
+  "store_time",
+  "no_feed",
+  "paid_status"
+ ]
+}

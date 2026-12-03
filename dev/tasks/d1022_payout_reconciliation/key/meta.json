@@ -1,0 +1,33 @@
+{
+ "id": "d1022_payout_reconciliation",
+ "world": 1022,
+ "split": "dev",
+ "family": "payout_reconciliation",
+ "title": "Card payouts that landed in July 2026",
+ "tests": "Payouts by the day they landed; a rejected payout's sales reach the bank inside a later payout; payouts carry the previous month's sales; dispute fees sit apart from disputed amounts.",
+ "track": "finance",
+ "store": "Synthetic store: Stationery and planner brand in the US, on Central time, selling in USD; authorizes cards at checkout and captures them when orders ship.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "stationery",
+ "export_at": "2026-12-01T17:02:00+00:00",
+ "orders": 23283,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "deposited": 78781.9,
+  "card_sales_from_month_orders": 80522.14,
+  "card_sales_from_earlier_orders": 0.0,
+  "processing_fees": 2903.29,
+  "refunds": 1284.16,
+  "chargebacks": 287.05
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "failed_payout",
+  "payout_sent",
+  "payout_month",
+  "dispute_fee"
+ ]
+}

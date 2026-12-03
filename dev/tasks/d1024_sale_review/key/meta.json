@@ -1,0 +1,36 @@
+{
+ "id": "d1024_sale_review",
+ "world": 1024,
+ "split": "dev",
+ "family": "sale_review",
+ "title": "Labor Day Sale review by product type",
+ "tests": "Sets recorded as component pieces; unpaid add-ons; replacements typed in by hand.",
+ "track": "operations",
+ "store": "Synthetic store: Loose-leaf tea brand in the US, on Arizona time, selling in USD; runs returns through a portal that keeps a $7.50 fee on refunds to card; authorizes cards at checkout and captures them when orders ship.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "tea",
+ "export_at": "2026-12-02T07:11:00+00:00",
+ "orders": 7141,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "units_no_product_type": 320,
+  "units_teaware": 141,
+  "units_tea": 206,
+  "units_samplers": 117,
+  "units_gift_sets": 76,
+  "sales_no_product_type": 12037.95,
+  "sales_teaware": 4941.8,
+  "sales_tea": 3689.89,
+  "sales_samplers": 2985.88,
+  "sales_gift_sets": 1481.25
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "set_pieces",
+  "store_time",
+  "no_feed",
+  "paid_status"
+ ]
+}

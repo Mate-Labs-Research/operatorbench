@@ -1,0 +1,36 @@
+{
+ "id": "d1008_welcome_codes",
+ "world": 1008,
+ "split": "dev",
+ "family": "welcome_codes",
+ "title": "Which welcome code brings in better customers",
+ "tests": "Checkout basket without add-ons accepted after payment; first paid order across all history.",
+ "track": "customers",
+ "store": "Synthetic store: Women's apparel brand in the US, on Eastern time, selling in USD.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "apparel",
+ "export_at": "2026-12-01T20:59:00+00:00",
+ "orders": 20601,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "first10_new_customers": 1407,
+  "first10_avg_basket": 171.05,
+  "first10_discount_total": 48021.61,
+  "first10_repeat_60d_pct": 17.63,
+  "join25_new_customers": 1369,
+  "join25_avg_basket": 164.12,
+  "join25_discount_total": 55733.2,
+  "join25_repeat_60d_pct": 19.94
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "addon",
+  "imported",
+  "store_time",
+  "cancel_refund",
+  "no_feed",
+  "paid_status"
+ ]
+}

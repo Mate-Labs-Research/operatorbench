@@ -1,0 +1,32 @@
+{
+ "id": "d1027_payout_reconciliation",
+ "world": 1027,
+ "split": "dev",
+ "family": "payout_reconciliation",
+ "title": "Card payouts that landed in June 2026",
+ "tests": "Payouts by the day they landed; a rejected payout's sales reach the bank inside a later payout; payouts carry the previous month's sales; dispute fees sit apart from disputed amounts.",
+ "track": "finance",
+ "store": "Synthetic store: Baby and nursery brand in the US, on Mountain time, selling in USD.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "baby",
+ "export_at": "2026-12-01T23:11:00+00:00",
+ "orders": 8322,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "deposited": 66416.34,
+  "card_sales_from_month_orders": 74608.91,
+  "card_sales_from_earlier_orders": 0.0,
+  "processing_fees": 2170.61,
+  "refunds": 5805.59,
+  "chargebacks": 186.37
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "payout_sent",
+  "payout_month",
+  "dispute_fee"
+ ]
+}

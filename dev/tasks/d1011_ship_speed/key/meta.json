@@ -1,0 +1,30 @@
+{
+ "id": "d1011_ship_speed",
+ "world": 1011,
+ "split": "dev",
+ "family": "ship_speed",
+ "title": "How fast October 2026's orders went out",
+ "tests": "Parcels taken as the records show it (TAKEN_DEF): a label with no tracking event counts from the label unless its goods were sent again because it never left; lines an app marked sent in a parcel that had already left were never sent.",
+ "track": "operations",
+ "store": "Synthetic store: Specialty coffee roaster in the US, on Arizona time, selling in USD.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "coffee",
+ "export_at": "2026-12-01T06:06:00+00:00",
+ "orders": 24109,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "orders": 2723,
+  "first_parcel_within_2_business_days_pct": 20.9,
+  "not_fully_sent_by_cutoff": 143
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "unscanned",
+  "imported",
+  "store_time",
+  "no_feed",
+  "paid_status"
+ ]
+}

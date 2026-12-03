@@ -1,0 +1,45 @@
+{
+ "id": "d1035_monthly_close",
+ "split": "dev",
+ "world": 1035,
+ "store": "w1035",
+ "store_zip": "dev/stores/w1035.zip",
+ "store_orders": 21559,
+ "track": "finance",
+ "family": "monthly_close",
+ "title": "Sales summary for June 2026",
+ "fields": [
+  {
+   "name": "orders",
+   "type": "int"
+  },
+  {
+   "name": "gross_sales",
+   "type": "money"
+  },
+  {
+   "name": "discounts",
+   "type": "money"
+  },
+  {
+   "name": "returns",
+   "type": "money"
+  },
+  {
+   "name": "net_sales",
+   "type": "money"
+  },
+  {
+   "name": "shipping",
+   "type": "money"
+  },
+  {
+   "name": "gift_card_sales",
+   "type": "money"
+  }
+ ],
+ "draw": "natural",
+ "control": false,
+ "key": "dev/tasks/d1035_monthly_close/key/answer_key.json",
+ "solution": "dev/tasks/d1035_monthly_close/SOLUTION.md"
+}

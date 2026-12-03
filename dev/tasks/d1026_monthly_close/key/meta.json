@@ -1,0 +1,36 @@
+{
+ "id": "d1026_monthly_close",
+ "world": 1026,
+ "split": "dev",
+ "family": "monthly_close",
+ "title": "Sales summary for November 2026",
+ "tests": "Paid sales, products only, returns by the date money really went back.",
+ "track": "finance",
+ "store": "Synthetic store: Women's apparel brand in the US, on Arizona time, selling in USD; moved to this platform on May 5, 2026 and imported its order history; runs returns through a portal that keeps a $10.00 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "apparel",
+ "export_at": "2026-12-02T00:47:00+00:00",
+ "orders": 18555,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "orders": 3219,
+  "gross_sales": 682922.53,
+  "discounts": 46653.54,
+  "returns": 1696.17,
+  "net_sales": 634572.82,
+  "shipping": 13242.09,
+  "gift_card_sales": 1400.0
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "failed_refund",
+  "addon",
+  "store_time",
+  "kept_refund",
+  "return_status",
+  "no_feed",
+  "paid_status"
+ ]
+}

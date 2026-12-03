@@ -1,0 +1,34 @@
+{
+ "id": "d1006_sales_tax",
+ "world": 1006,
+ "split": "dev",
+ "family": "sales_tax",
+ "title": "Sales tax by state for November 2026",
+ "tests": "Tax customers really paid, by shipping state, less tax really given back.",
+ "track": "finance",
+ "store": "Synthetic store: Loose-leaf tea brand in the US, on Pacific time, selling in USD; runs returns through a portal that keeps a $10.00 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "tea",
+ "export_at": "2026-12-01T05:03:00+00:00",
+ "orders": 22567,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "sales_tax_ca": 3867.21,
+  "sales_tax_tx": 1989.84,
+  "sales_tax_ny": 1512.89,
+  "sales_tax_fl": 1186.69,
+  "sales_tax_pa": 1018.54,
+  "sales_tax_oh": 929.01,
+  "sales_tax_wa": 680.36,
+  "sales_tax_in": 677.95,
+  "sales_tax_other_states": 4405.57,
+  "sales_tax_total": 16268.06
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "swap",
+  "store_time"
+ ]
+}

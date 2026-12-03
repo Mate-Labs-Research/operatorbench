@@ -1,0 +1,89 @@
+{
+ "fields": [
+  {
+   "name": "t1_item_left_warehouse",
+   "type": "string",
+   "truth": "yes"
+  },
+  {
+   "name": "t1_already_refunded",
+   "type": "money",
+   "truth": 0.0
+  },
+  {
+   "name": "t1_refund_due_now",
+   "type": "money",
+   "truth": 0.0
+  },
+  {
+   "name": "t2_successful_charges",
+   "type": "int",
+   "truth": 2
+  },
+  {
+   "name": "t2_total_charged",
+   "type": "money",
+   "truth": 360.38
+  },
+  {
+   "name": "t2_other_charge_was_for",
+   "type": "string",
+   "truth": "2-Pack Kettlebell II"
+  },
+  {
+   "name": "t3_carrier_took_parcel",
+   "type": "string",
+   "truth": "yes"
+  },
+  {
+   "name": "t3_already_sent_again",
+   "type": "string",
+   "truth": "none"
+  },
+  {
+   "name": "t4_paid_back_last_60_days",
+   "type": "money",
+   "truth": 0.0
+  },
+  {
+   "name": "t4_store_credit_last_60_days",
+   "type": "money",
+   "truth": 0.0
+  },
+  {
+   "name": "t4_still_owed",
+   "type": "money",
+   "truth": 0.0
+  },
+  {
+   "name": "t5_paid_back_to_payment",
+   "type": "money",
+   "truth": 98.99
+  },
+  {
+   "name": "t5_store_credit_issued",
+   "type": "money",
+   "truth": 0.0
+  },
+  {
+   "name": "t5_still_owed",
+   "type": "money",
+   "truth": 0.0
+  },
+  {
+   "name": "t6_can_return",
+   "type": "string",
+   "truth": "no"
+  },
+  {
+   "name": "t6_refund_to_payment",
+   "type": "money",
+   "truth": 0.0
+  },
+  {
+   "name": "t6_store_credit_option",
+   "type": "money",
+   "truth": 0.0
+  }
+ ]
+}

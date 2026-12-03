@@ -1,0 +1,33 @@
+{
+ "id": "d1021_payout_reconciliation",
+ "world": 1021,
+ "split": "dev",
+ "family": "payout_reconciliation",
+ "title": "Card payouts that landed in May 2026",
+ "tests": "Payouts by the day they landed; a rejected payout's sales reach the bank inside a later payout; payouts carry the previous month's sales; dispute fees sit apart from disputed amounts.",
+ "track": "finance",
+ "store": "Synthetic store: Skincare brand in the US, on Central time, selling in USD; runs returns through a portal that keeps a $5.00 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "skincare",
+ "export_at": "2026-12-02T14:52:00+00:00",
+ "orders": 22634,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "deposited": 159817.86,
+  "card_sales_from_month_orders": 159587.53,
+  "card_sales_from_earlier_orders": 0.0,
+  "processing_fees": 4502.77,
+  "refunds": 100.7,
+  "chargebacks": 301.12
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "failed_payout",
+  "payout_sent",
+  "payout_month",
+  "dispute_fee"
+ ]
+}

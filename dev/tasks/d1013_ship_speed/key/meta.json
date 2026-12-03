@@ -1,0 +1,28 @@
+{
+ "id": "d1013_ship_speed",
+ "world": 1013,
+ "split": "dev",
+ "family": "ship_speed",
+ "title": "How fast July 2026's orders went out",
+ "tests": "Parcels taken as the records show it (TAKEN_DEF): a label with no tracking event counts from the label unless its goods were sent again because it never left; lines an app marked sent in a parcel that had already left were never sent.",
+ "track": "operations",
+ "store": "Synthetic store: Footwear brand in the US, on Mountain time, selling in USD; runs returns through a portal; authorizes cards at checkout and captures them when orders ship.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "footwear",
+ "export_at": "2026-12-01T09:44:00+00:00",
+ "orders": 5839,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "orders": 625,
+  "first_parcel_within_2_business_days_pct": 79.68,
+  "not_fully_sent_by_cutoff": 4
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "no_feed",
+  "paid_status"
+ ]
+}

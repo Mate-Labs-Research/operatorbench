@@ -1,0 +1,36 @@
+{
+ "id": "d1019_sales_tax",
+ "world": 1019,
+ "split": "dev",
+ "family": "sales_tax",
+ "title": "Sales tax by state for August 2026",
+ "tests": "Tax customers really paid, by shipping state, less tax really given back.",
+ "track": "finance",
+ "store": "Synthetic store: Outdoor bags and gear brand in the US, on Arizona time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "outdoor",
+ "export_at": "2026-12-02T16:32:00+00:00",
+ "orders": 2786,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "sales_tax_ca": 611.0,
+  "sales_tax_fl": 346.79,
+  "sales_tax_tx": 309.77,
+  "sales_tax_ny": 236.04,
+  "sales_tax_az": 232.9,
+  "sales_tax_mo": 210.01,
+  "sales_tax_pa": 179.81,
+  "sales_tax_tn": 162.95,
+  "sales_tax_sc": 127.56,
+  "sales_tax_wi": 124.95,
+  "sales_tax_other_states": 1053.23,
+  "sales_tax_total": 3595.01
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "swap",
+  "store_time"
+ ]
+}

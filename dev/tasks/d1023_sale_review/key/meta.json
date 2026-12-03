@@ -1,0 +1,38 @@
+{
+ "id": "d1023_sale_review",
+ "world": 1023,
+ "split": "dev",
+ "family": "sale_review",
+ "title": "Labor Day Sale review by product type",
+ "tests": "Sets recorded as component pieces; unpaid add-ons; replacements typed in by hand.",
+ "track": "operations",
+ "store": "Synthetic store: Wellness supplements brand in the US, on Eastern time, selling in USD; moved to this platform on May 11, 2026 and imported its order history; runs returns through a portal that keeps a $7.50 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "supplements",
+ "export_at": "2026-12-02T04:34:00+00:00",
+ "orders": 24071,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "units_no_product_type": 1064,
+  "units_capsules": 627,
+  "units_powders": 368,
+  "units_accessories": 196,
+  "units_starter_kits": 99,
+  "sales_no_product_type": 30982.92,
+  "sales_capsules": 20021.75,
+  "sales_powders": 13914.39,
+  "sales_accessories": 3207.04,
+  "sales_starter_kits": 2738.08
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "addon",
+  "set_pieces",
+  "imported",
+  "store_time",
+  "cancel_refund",
+  "paid_status"
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "d1011_welcome_codes",
+ "world": 1011,
+ "split": "dev",
+ "family": "welcome_codes",
+ "title": "Which welcome code brings in better customers",
+ "tests": "Checkout basket without add-ons accepted after payment; first paid order across all history.",
+ "track": "customers",
+ "store": "Synthetic store: Specialty coffee roaster in the US, on Arizona time, selling in USD.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "coffee",
+ "export_at": "2026-12-01T06:06:00+00:00",
+ "orders": 24109,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "hi10_new_customers": 644,
+  "hi10_avg_basket": 58.53,
+  "hi10_discount_total": 7657.47,
+  "hi10_repeat_60d_pct": 22.83,
+  "first20_new_customers": 130,
+  "first20_avg_basket": 130.81,
+  "first20_discount_total": 3914.8,
+  "first20_repeat_60d_pct": 16.92
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "addon",
+  "store_time",
+  "no_feed",
+  "paid_status"
+ ]
+}

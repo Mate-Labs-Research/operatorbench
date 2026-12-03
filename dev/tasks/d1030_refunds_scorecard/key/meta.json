@@ -1,0 +1,32 @@
+{
+ "id": "d1030_refunds_scorecard",
+ "world": 1030,
+ "split": "dev",
+ "family": "refunds_scorecard",
+ "title": "Refund scorecard for August 2026",
+ "tests": "Money really collected and really paid back; hand-typed payments and failed refunds.",
+ "track": "finance",
+ "store": "Synthetic store: Home fitness brand in Canada, on Atlantic time, selling in CAD; runs returns through a portal.",
+ "country": "CA",
+ "currency": "CAD",
+ "vertical": "fitness",
+ "export_at": "2026-12-01T20:05:00+00:00",
+ "orders": 22678,
+ "draw": "natural",
+ "trap_blind_answer": {
+  "paid_orders": 2647,
+  "collected": 1133778.21,
+  "refunded_to_payment": 5279.69,
+  "store_credit_issued": 1841.37,
+  "refund_rate_pct": 0.63,
+  "store_credit_share_pct": 25.86
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "cancel_refund",
+  "no_feed",
+  "paid_status"
+ ]
+}

@@ -1,0 +1,724 @@
+{
+ "s001_monthly_close": [
+  "typed_payment",
+  "swap",
+  "imported",
+  "store_time"
+ ],
+ "s001_new_vs_returning": [
+  "typed_payment",
+  "failed_refund",
+  "swap",
+  "imported",
+  "store_time"
+ ],
+ "s001_refunds_scorecard": [
+  "typed_payment",
+  "failed_refund",
+  "imported",
+  "store_time"
+ ],
+ "s001_sale_review": [
+  "typed_payment",
+  "set_pieces",
+  "imported",
+  "store_time"
+ ],
+ "s001_sales_tax": [
+  "typed_payment",
+  "swap",
+  "imported",
+  "store_time"
+ ],
+ "s001_ship_speed": [
+  "typed_payment",
+  "false_fulfillment",
+  "imported",
+  "store_time"
+ ],
+ "s001_support_a": [],
+ "s001_support_b": [
+  "store_time"
+ ],
+ "s001_welcome_codes": [
+  "typed_payment",
+  "addon",
+  "store_time"
+ ],
+ "s002_card_approvals": [],
+ "s002_monthly_close": [
+  "typed_payment",
+  "addon",
+  "store_time"
+ ],
+ "s002_new_vs_returning": [
+  "typed_payment",
+  "failed_refund",
+  "addon",
+  "store_time"
+ ],
+ "s002_refunds_scorecard": [
+  "typed_payment",
+  "failed_refund",
+  "store_time"
+ ],
+ "s002_sale_review": [
+  "set_pieces",
+  "store_time"
+ ],
+ "s002_sales_tax": [
+  "typed_payment",
+  "failed_refund",
+  "addon",
+  "store_time"
+ ],
+ "s002_ship_speed": [
+  "typed_payment",
+  "false_fulfillment",
+  "store_time"
+ ],
+ "s002_support_a": [
+  "store_time"
+ ],
+ "s002_support_b": [
+  "store_time"
+ ],
+ "s002_welcome_codes": [
+  "typed_payment",
+  "addon",
+  "store_time"
+ ],
+ "s003_card_approvals": [],
+ "s003_monthly_close": [
+  "typed_payment",
+  "failed_refund",
+  "swap",
+  "addon",
+  "imported",
+  "store_time"
+ ],
+ "s003_new_vs_returning": [
+  "typed_payment",
+  "failed_refund",
+  "swap",
+  "addon",
+  "store_time"
+ ],
+ "s003_refunds_scorecard": [
+  "typed_payment",
+  "failed_refund",
+  "imported",
+  "store_time"
+ ],
+ "s003_sale_review": [
+  "addon",
+  "set_pieces",
+  "imported",
+  "store_time"
+ ],
+ "s003_sales_tax": [
+  "typed_payment",
+  "failed_refund",
+  "swap",
+  "addon",
+  "imported",
+  "store_time"
+ ],
+ "s003_ship_speed": [
+  "typed_payment",
+  "imported",
+  "store_time"
+ ],
+ "s003_support_a": [
+  "store_time"
+ ],
+ "s003_support_b": [
+  "store_time"
+ ],
+ "s003_welcome_codes": [
+  "typed_payment",
+  "addon",
+  "store_time"
+ ],
+ "s004_monthly_close": [
+  "typed_payment",
+  "swap",
+  "addon",
+  "imported",
+  "store_time"
+ ],
+ "s004_new_vs_returning": [
+  "typed_payment",
+  "swap",
+  "addon",
+  "imported",
+  "store_time"
+ ],
+ "s004_refunds_scorecard": [
+  "store_time"
+ ],
+ "s004_sale_review": [
+  "addon",
+  "set_pieces",
+  "imported",
+  "store_time"
+ ],
+ "s004_sales_tax": [
+  "typed_payment",
+  "swap",
+  "addon",
+  "store_time"
+ ],
+ "s004_ship_speed": [
+  "typed_payment",
+  "imported",
+  "store_time"
+ ],
+ "s004_support_a": [
+  "store_time"
+ ],
+ "s004_support_b": [
+  "store_time"
+ ],
+ "s004_welcome_codes": [
+  "typed_payment",
+  "addon",
+  "store_time"
+ ],
+ "s005_monthly_close": [
+  "typed_payment",
+  "swap",
+  "imported",
+  "store_time"
+ ],
+ "s005_new_vs_returning": [
+  "typed_payment",
+  "failed_refund",
+  "swap",
+  "store_time"
+ ],
+ "s005_refunds_scorecard": [
+  "typed_payment",
+  "failed_refund",
+  "store_time"
+ ],
+ "s005_sale_review": [
+  "set_pieces",
+  "store_time"
+ ],
+ "s005_sales_tax": [
+  "typed_payment",
+  "failed_refund",
+  "swap",
+  "store_time"
+ ],
+ "s005_ship_speed": [
+  "typed_payment",
+  "false_fulfillment",
+  "imported",
+  "store_time"
+ ],
+ "s005_support_a": [],
+ "s005_support_b": [],
+ "s005_welcome_codes": [
+  "typed_payment",
+  "addon",
+  "store_time"
+ ],
+ "s006_monthly_close": [
+  "typed_payment",
+  "failed_refund",
+  "swap",
+  "imported",
+  "store_time"
+ ],
+ "s006_new_vs_returning": [
+  "typed_payment",
+  "swap",
+  "imported",
+  "store_time"
+ ],
+ "s006_refunds_scorecard": [
+  "typed_payment",
+  "failed_refund",
+  "store_time"
+ ],
+ "s006_sale_review": [
+  "set_pieces",
+  "imported",
+  "store_time"
+ ],
+ "s006_sales_tax": [
+  "typed_payment",
+  "failed_refund",
+  "swap",
+  "store_time"
+ ],
+ "s006_ship_speed": [
+  "typed_payment",
+  "unscanned",
+  "store_time"
+ ],
+ "s006_support_a": [],
+ "s006_support_b": [
+  "store_time"
+ ],
+ "s006_welcome_codes": [
+  "typed_payment",
+  "addon",
+  "store_time"
+ ],
+ "s007_card_approvals": [],
+ "s007_monthly_close": [
+  "typed_payment",
+  "swap",
+  "store_time"
+ ],
+ "s007_new_vs_returning": [
+  "typed_payment",
+  "swap",
+  "addon",
+  "store_time"
+ ],
+ "s007_refunds_scorecard": [
+  "typed_payment",
+  "failed_refund",
+  "store_time"
+ ],
+ "s007_sale_review": [
+  "set_pieces",
+  "store_time"
+ ],
+ "s007_sales_tax": [
+  "typed_payment",
+  "failed_refund",
+  "swap",
+  "addon",
+  "store_time"
+ ],
+ "s007_ship_speed": [
+  "typed_payment",
+  "store_time"
+ ],
+ "s007_support_a": [
+  "store_time"
+ ],
+ "s007_support_b": [
+  "store_time"
+ ],
+ "s007_welcome_codes": [
+  "typed_payment",
+  "addon"
+ ],
+ "s008_monthly_close": [
+  "swap",
+  "imported",
+  "store_time"
+ ],
+ "s008_new_vs_returning": [
+  "typed_payment",
+  "failed_refund",
+  "swap",
+  "store_time"
+ ],
+ "s008_refunds_scorecard": [
+  "typed_payment",
+  "failed_refund",
+  "imported",
+  "store_time"
+ ],
+ "s008_sale_review": [
+  "typed_payment",
+  "set_pieces",
+  "imported",
+  "store_time"
+ ],
+ "s008_sales_tax": [
+  "typed_payment",
+  "failed_refund",
+  "swap",
+  "store_time"
+ ],
+ "s008_ship_speed": [
+  "imported",
+  "store_time"
+ ],
+ "s008_support_a": [
+  "store_time"
+ ],
+ "s008_support_b": [
+  "store_time"
+ ],
+ "s008_welcome_codes": [
+  "typed_payment",
+  "addon",
+  "store_time"
+ ],
+ "s009_monthly_close": [
+  "typed_payment",
+  "failed_refund",
+  "swap",
+  "addon",
+  "store_time"
+ ],
+ "s009_new_vs_returning": [
+  "typed_payment",
+  "swap",
+  "addon",
+  "store_time"
+ ],
+ "s009_refunds_scorecard": [
+  "typed_payment",
+  "failed_refund",
+  "store_time"
+ ],
+ "s009_sale_review": [
+  "typed_payment",
+  "addon",
+  "set_pieces",
+  "store_time"
+ ],
+ "s009_sales_tax": [
+  "typed_payment",
+  "failed_refund",
+  "swap",
+  "addon",
+  "store_time"
+ ],
+ "s009_ship_speed": [
+  "typed_payment",
+  "store_time"
+ ],
+ "s009_support_a": [
+  "store_time"
+ ],
+ "s009_support_b": [
+  "store_time"
+ ],
+ "s009_welcome_codes": [
+  "typed_payment",
+  "addon",
+  "store_time"
+ ],
+ "s010_card_approvals": [],
+ "s010_monthly_close": [
+  "typed_payment",
+  "failed_refund",
+  "swap",
+  "addon",
+  "store_time"
+ ],
+ "s010_new_vs_returning": [
+  "typed_payment",
+  "failed_refund",
+  "swap",
+  "addon",
+  "store_time"
+ ],
+ "s010_refunds_scorecard": [
+  "failed_refund",
+  "store_time"
+ ],
+ "s010_sale_review": [
+  "set_pieces",
+  "store_time"
+ ],
+ "s010_sales_tax": [
+  "failed_refund",
+  "swap",
+  "addon",
+  "store_time"
+ ],
+ "s010_ship_speed": [
+  "store_time"
+ ],
+ "s010_support_a": [
+  "store_time"
+ ],
+ "s010_support_b": [
+  "store_time"
+ ],
+ "s010_welcome_codes": [
+  "typed_payment",
+  "addon",
+  "store_time"
+ ],
+ "s011_card_approvals": [],
+ "s011_monthly_close": [
+  "typed_payment",
+  "swap",
+  "addon",
+  "imported",
+  "store_time"
+ ],
+ "s011_new_vs_returning": [
+  "failed_refund",
+  "swap",
+  "addon",
+  "imported",
+  "store_time"
+ ],
+ "s011_refunds_scorecard": [
+  "typed_payment",
+  "failed_refund",
+  "imported",
+  "store_time"
+ ],
+ "s011_sale_review": [
+  "typed_payment",
+  "addon",
+  "set_pieces",
+  "store_time"
+ ],
+ "s011_sales_tax": [
+  "typed_payment",
+  "failed_refund",
+  "swap",
+  "addon",
+  "imported",
+  "store_time"
+ ],
+ "s011_ship_speed": [
+  "typed_payment",
+  "false_fulfillment",
+  "imported",
+  "store_time"
+ ],
+ "s011_support_a": [],
+ "s011_support_b": [
+  "store_time"
+ ],
+ "s011_welcome_codes": [
+  "typed_payment",
+  "addon",
+  "store_time"
+ ],
+ "s012_card_approvals": [],
+ "s012_monthly_close": [
+  "typed_payment",
+  "swap",
+  "addon",
+  "store_time"
+ ],
+ "s012_new_vs_returning": [
+  "typed_payment",
+  "failed_refund",
+  "swap",
+  "addon",
+  "store_time"
+ ],
+ "s012_refunds_scorecard": [
+  "typed_payment",
+  "failed_refund",
+  "store_time"
+ ],
+ "s012_sale_review": [
+  "addon",
+  "set_pieces",
+  "store_time"
+ ],
+ "s012_sales_tax": [
+  "typed_payment",
+  "failed_refund",
+  "swap",
+  "addon",
+  "store_time"
+ ],
+ "s012_ship_speed": [
+  "typed_payment",
+  "unscanned",
+  "false_fulfillment",
+  "store_time"
+ ],
+ "s012_support_a": [
+  "store_time"
+ ],
+ "s012_support_b": [
+  "store_time"
+ ],
+ "s012_welcome_codes": [
+  "typed_payment",
+  "addon",
+  "store_time"
+ ],
+ "s013_monthly_close": [
+  "typed_payment",
+  "failed_refund",
+  "swap",
+  "store_time"
+ ],
+ "s013_new_vs_returning": [
+  "typed_payment",
+  "swap",
+  "store_time"
+ ],
+ "s013_refunds_scorecard": [
+  "failed_refund",
+  "store_time"
+ ],
+ "s013_sale_review": [
+  "store_time"
+ ],
+ "s013_sales_tax": [
+  "typed_payment",
+  "failed_refund",
+  "swap",
+  "store_time"
+ ],
+ "s013_ship_speed": [
+  "typed_payment",
+  "unscanned",
+  "store_time"
+ ],
+ "s013_support_a": [
+  "store_time"
+ ],
+ "s013_support_b": [
+  "store_time"
+ ],
+ "s013_welcome_codes": [
+  "typed_payment",
+  "addon",
+  "store_time"
+ ],
+ "s014_monthly_close": [
+  "typed_payment",
+  "swap",
+  "addon",
+  "store_time"
+ ],
+ "s014_new_vs_returning": [
+  "typed_payment",
+  "failed_refund",
+  "swap",
+  "addon",
+  "store_time"
+ ],
+ "s014_refunds_scorecard": [
+  "typed_payment",
+  "failed_refund",
+  "store_time"
+ ],
+ "s014_sale_review": [
+  "addon",
+  "set_pieces",
+  "store_time"
+ ],
+ "s014_sales_tax": [
+  "typed_payment",
+  "failed_refund",
+  "swap",
+  "addon",
+  "store_time"
+ ],
+ "s014_ship_speed": [
+  "typed_payment",
+  "store_time"
+ ],
+ "s014_support_a": [
+  "store_time"
+ ],
+ "s014_support_b": [
+  "store_time"
+ ],
+ "s014_welcome_codes": [
+  "typed_payment",
+  "addon",
+  "store_time"
+ ],
+ "s015_monthly_close": [
+  "typed_payment",
+  "swap",
+  "addon",
+  "imported",
+  "store_time"
+ ],
+ "s015_new_vs_returning": [
+  "typed_payment",
+  "swap",
+  "addon",
+  "imported",
+  "store_time"
+ ],
+ "s015_refunds_scorecard": [
+  "typed_payment",
+  "store_time"
+ ],
+ "s015_sale_review": [
+  "set_pieces",
+  "imported",
+  "store_time"
+ ],
+ "s015_sales_tax": [
+  "typed_payment",
+  "swap",
+  "addon",
+  "imported",
+  "store_time"
+ ],
+ "s015_ship_speed": [
+  "imported",
+  "store_time"
+ ],
+ "s015_support_a": [
+  "store_time"
+ ],
+ "s015_support_b": [
+  "store_time"
+ ],
+ "s015_welcome_codes": [
+  "typed_payment",
+  "addon",
+  "store_time"
+ ],
+ "s016_monthly_close": [
+  "typed_payment",
+  "swap",
+  "addon",
+  "imported",
+  "store_time"
+ ],
+ "s016_new_vs_returning": [
+  "typed_payment",
+  "swap",
+  "addon",
+  "imported",
+  "store_time"
+ ],
+ "s016_refunds_scorecard": [
+  "typed_payment",
+  "failed_refund",
+  "imported",
+  "store_time"
+ ],
+ "s016_sale_review": [
+  "addon",
+  "set_pieces",
+  "imported",
+  "store_time"
+ ],
+ "s016_sales_tax": [
+  "typed_payment",
+  "failed_refund",
+  "swap",
+  "addon",
+  "imported",
+  "store_time"
+ ],
+ "s016_ship_speed": [
+  "typed_payment",
+  "unscanned",
+  "imported",
+  "store_time"
+ ],
+ "s016_support_a": [
+  "store_time"
+ ],
+ "s016_support_b": [
+  "store_time"
+ ],
+ "s016_welcome_codes": [
+  "typed_payment",
+  "addon"
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "id": "d1035_welcome_codes",
+ "world": 1035,
+ "split": "dev",
+ "family": "welcome_codes",
+ "title": "Which welcome code brings in better customers",
+ "tests": "Checkout basket without add-ons accepted after payment; first paid order across all history.",
+ "track": "customers",
+ "store": "Synthetic store: Fine jewelry brand in the US, on Eastern time, selling in USD; runs returns through a portal; authorizes cards at checkout and captures them when orders ship.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "jewelry",
+ "export_at": "2026-12-01T06:40:00+00:00",
+ "orders": 21559,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "first15_new_customers": 2779,
+  "first15_avg_basket": 1210.29,
+  "first15_discount_total": 955260.42,
+  "first15_repeat_60d_pct": 17.7,
+  "welcome15_new_customers": 2901,
+  "welcome15_avg_basket": 1399.59,
+  "welcome15_discount_total": 438995.46,
+  "welcome15_repeat_60d_pct": 17.55
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "addon",
+  "store_time",
+  "cancel_refund",
+  "no_feed",
+  "paid_status"
+ ]
+}

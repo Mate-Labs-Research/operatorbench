@@ -1,0 +1,54 @@
+{
+ "fields": [
+  {
+   "name": "units_beds",
+   "type": "int",
+   "truth": 60
+  },
+  {
+   "name": "units_food",
+   "type": "int",
+   "truth": 104
+  },
+  {
+   "name": "units_treats",
+   "type": "int",
+   "truth": 102
+  },
+  {
+   "name": "units_toys",
+   "type": "int",
+   "truth": 73
+  },
+  {
+   "name": "units_bundles",
+   "type": "int",
+   "truth": 6
+  },
+  {
+   "name": "sales_beds",
+   "type": "money",
+   "truth": 5078.0
+  },
+  {
+   "name": "sales_food",
+   "type": "money",
+   "truth": 4502.08
+  },
+  {
+   "name": "sales_treats",
+   "type": "money",
+   "truth": 1315.44
+  },
+  {
+   "name": "sales_toys",
+   "type": "money",
+   "truth": 1225.53
+  },
+  {
+   "name": "sales_bundles",
+   "type": "money",
+   "truth": 243.0
+  }
+ ]
+}

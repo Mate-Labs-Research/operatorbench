@@ -1,0 +1,29 @@
+{
+ "id": "d1030_effective_fee_rate",
+ "world": 1030,
+ "split": "dev",
+ "family": "effective_fee_rate",
+ "title": "What card payments cost us in July 2026",
+ "tests": "Card charges by the day the card was charged; card processor only; cross-border and in-person rates; fees are not returned on refunds.",
+ "track": "finance",
+ "store": "Synthetic store: Home fitness brand in Canada, on Atlantic time, selling in CAD; runs returns through a portal.",
+ "country": "CA",
+ "currency": "CAD",
+ "vertical": "fitness",
+ "export_at": "2026-12-01T20:05:00+00:00",
+ "orders": 22678,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "card_charges": 1079760.73,
+  "processing_fees": 32084.75,
+  "effective_rate_pct": 2.97,
+  "card_charges_shipped_abroad": 7904.86
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "payout_sent",
+  "order_date"
+ ]
+}

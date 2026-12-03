@@ -1,0 +1,34 @@
+{
+ "id": "d1014_sale_review",
+ "world": 1014,
+ "split": "dev",
+ "family": "sale_review",
+ "title": "Memorial Day Sale review by product type",
+ "tests": "Sets recorded as component pieces; unpaid add-ons; replacements typed in by hand.",
+ "track": "operations",
+ "store": "Synthetic store: Home and garden retailer in the US, on Mountain time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "garden",
+ "export_at": "2026-12-01T02:33:00+00:00",
+ "orders": 21023,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "units_planters": 1042,
+  "units_outdoor_decor": 463,
+  "units_tools": 784,
+  "units_tool_sets": 245,
+  "sales_planters": 50602.2,
+  "sales_outdoor_decor": 26645.94,
+  "sales_tools": 21056.07,
+  "sales_tool_sets": 5622.68
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "set_pieces",
+  "store_time",
+  "no_feed",
+  "paid_status"
+ ]
+}

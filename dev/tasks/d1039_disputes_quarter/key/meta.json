@@ -1,0 +1,30 @@
+{
+ "id": "d1039_disputes_quarter",
+ "world": 1039,
+ "split": "dev",
+ "family": "disputes_quarter",
+ "title": "Disputes opened in this quarter so far (October 1, 2026 through now)",
+ "tests": "Dispute fees are kept even on won disputes; open disputes in two statuses; refunds that failed or were swaps do not make an order refunded; the store can lose twice.",
+ "track": "finance",
+ "store": "Synthetic store: Skincare brand in the US, on Eastern time, selling in USD.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "skincare",
+ "export_at": "2026-12-01T03:46:00+00:00",
+ "orders": 22224,
+ "draw": "natural",
+ "trap_blind_answer": {
+  "disputes_opened": 42,
+  "disputes_lost": 8,
+  "lost_cost": 536.14,
+  "disputes_still_open": 32,
+  "still_open_amount": 1869.0,
+  "refunded_before_dispute": 11,
+  "refunded_before_dispute_cost": 1177.49
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "dispute_fee"
+ ]
+}

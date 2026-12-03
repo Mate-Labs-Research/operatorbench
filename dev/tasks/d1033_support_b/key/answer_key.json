@@ -1,0 +1,84 @@
+{
+ "fields": [
+  {
+   "name": "t1_carrier_took_parcel",
+   "type": "string",
+   "truth": "no"
+  },
+  {
+   "name": "t1_already_sent_again",
+   "type": "string",
+   "truth": "#SC15399"
+  },
+  {
+   "name": "t2_item_left_warehouse",
+   "type": "string",
+   "truth": "no"
+  },
+  {
+   "name": "t2_already_refunded",
+   "type": "money",
+   "truth": 0.0
+  },
+  {
+   "name": "t2_refund_due_now",
+   "type": "money",
+   "truth": 239.45
+  },
+  {
+   "name": "t3_net_spend_12m",
+   "type": "money",
+   "truth": 253.98
+  },
+  {
+   "name": "t3_qualifies_for_vip",
+   "type": "string",
+   "truth": "yes"
+  },
+  {
+   "name": "t4_paid_back_to_payment",
+   "type": "money",
+   "truth": 0.0
+  },
+  {
+   "name": "t4_store_credit_issued",
+   "type": "money",
+   "truth": 29.4
+  },
+  {
+   "name": "t4_still_owed",
+   "type": "money",
+   "truth": 0.0
+  },
+  {
+   "name": "t5_can_return",
+   "type": "string",
+   "truth": "no"
+  },
+  {
+   "name": "t5_refund_to_payment",
+   "type": "money",
+   "truth": 0.0
+  },
+  {
+   "name": "t5_store_credit_option",
+   "type": "money",
+   "truth": 0.0
+  },
+  {
+   "name": "t6_successful_charges",
+   "type": "int",
+   "truth": 1
+  },
+  {
+   "name": "t6_total_charged",
+   "type": "money",
+   "truth": 189.56
+  },
+  {
+   "name": "t6_other_charge_was_for",
+   "type": "string",
+   "truth": "none"
+  }
+ ]
+}

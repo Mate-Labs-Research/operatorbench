@@ -1,0 +1,54 @@
+{
+ "fields": [
+  {
+   "name": "sales_tax_tx",
+   "type": "money",
+   "truth": 6750.5
+  },
+  {
+   "name": "sales_tax_ny",
+   "type": "money",
+   "truth": 3826.29
+  },
+  {
+   "name": "sales_tax_fl",
+   "type": "money",
+   "truth": 2093.83
+  },
+  {
+   "name": "sales_tax_pa",
+   "type": "money",
+   "truth": 1634.23
+  },
+  {
+   "name": "sales_tax_nc",
+   "type": "money",
+   "truth": 1501.96
+  },
+  {
+   "name": "sales_tax_il",
+   "type": "money",
+   "truth": 1460.5
+  },
+  {
+   "name": "sales_tax_ma",
+   "type": "money",
+   "truth": 1109.04
+  },
+  {
+   "name": "sales_tax_md",
+   "type": "money",
+   "truth": 886.37
+  },
+  {
+   "name": "sales_tax_other_states",
+   "type": "money",
+   "truth": 0.0
+  },
+  {
+   "name": "sales_tax_total",
+   "type": "money",
+   "truth": 19262.72
+  }
+ ]
+}

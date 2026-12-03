@@ -1,0 +1,13 @@
+I'm filing our sales tax returns for September 2026. For the orders placed from September 1, 2026 through September 30, 2026 (Eastern time), how much sales tax did customers pay us in each state, as things stand today, so after taking off the tax on any items and shipping we have since refunded to customers (to their original payment method or as store credit)?
+
+Count every sales tax on an order (state, county, city and district taxes, and any tax on shipping) under the state the order was shipped to; orders shipped outside the US carry none. Count the retail delivery fees some states charge on deliveries as tax. Leave out test orders and orders we were never paid for. Test orders are orders our own team placed to try the store, whether or not they went through a test payment. An order counts as paid if the customer paid anything for it, even if only its shipping.
+
+Answer with a JSON object with exactly these fields:
+- "sales_tax_ca": California, in USD to the cent
+- "sales_tax_tx": Texas, in USD to the cent
+- "sales_tax_ny": New York, in USD to the cent
+- "sales_tax_fl": Florida, in USD to the cent
+- "sales_tax_il": Illinois, in USD to the cent
+- "sales_tax_oh": Ohio, in USD to the cent
+- "sales_tax_other_states": every other state together, in USD to the cent
+- "sales_tax_total": all states together, in USD to the cent

@@ -1,0 +1,43 @@
+OperatorBench V1
+Copyright (c) 2026 Checkmate Intelligence Inc. (Mate)
+
+This repository is under two licenses.
+
+1. Data and documents: the task questions, synthetic store records, answer keys, task meta and solution notes
+   (everything under dev/ and tasks.json), the preview benchmark (preview/), the paper and figures (paper/,
+   figures/), the commitments, provenance and pre-registration documents (commitments/, provenance/,
+   bank_v3_routine/, bank_v1_hard7/, bank_v4_mkt/), and the base-rate and shortcut-audit analyses
+   (analysis/) are licensed under the OperatorBench Evaluation Licence:
+
+   a. You may use, copy, modify and redistribute the data and documents for evaluation, benchmarking,
+      research and educational purposes.
+   b. You may publish scores, results and derived aggregates from the data.
+   c. You may NOT use the data, documents, answer keys or any derived materials to create, develop,
+      train, fine-tune, evaluate-as-reward or otherwise improve any machine-learning model without a
+      separate written licence from Mate (a "training licence"). For the avoidance of doubt: inference-time
+      evaluation of a model on the data is permitted under (a); using the answer keys as a reward signal
+      or training target requires a training licence.
+   d. The 50-task sample under sample/ is additionally available under Creative Commons Attribution 4.0
+      International (CC BY 4.0) for attribution and verification: https://creativecommons.org/licenses/by/4.0/.
+      Credit "OperatorBench V1, Mate Labs".
+
+2. Code: the harness, the generator, the scripts and the tests (everything under harness/, generator/,
+   scripts/ and tests/) are licensed under the MIT License:
+
+   MIT License
+
+   Copyright (c) 2026 Checkmate Intelligence Inc. (Mate)
+
+   Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated
+   documentation files (the "Software"), to deal in the Software without restriction, including without limitation the
+   rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to
+   permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+   The above copyright notice and this permission notice shall be included in all copies or substantial portions of
+   the Software.
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+   WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+   TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.

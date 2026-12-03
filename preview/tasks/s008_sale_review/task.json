@@ -1,0 +1,47 @@
+{
+ "id": "s008_sale_review",
+ "split": "preview",
+ "world": 8,
+ "store": "w008",
+ "store_zip": "preview/stores/w008.zip",
+ "store_orders": 7092,
+ "track": "operations",
+ "family": "sale_review",
+ "title": "Labor Day Sale review by product type",
+ "fields": [
+  {
+   "name": "units_planters",
+   "type": "int"
+  },
+  {
+   "name": "units_outdoor_decor",
+   "type": "int"
+  },
+  {
+   "name": "units_tools",
+   "type": "int"
+  },
+  {
+   "name": "units_tool_sets",
+   "type": "int"
+  },
+  {
+   "name": "sales_planters",
+   "type": "money"
+  },
+  {
+   "name": "sales_outdoor_decor",
+   "type": "money"
+  },
+  {
+   "name": "sales_tools",
+   "type": "money"
+  },
+  {
+   "name": "sales_tool_sets",
+   "type": "money"
+  }
+ ],
+ "matched": false,
+ "key": "preview/tasks/s008_sale_review/key/answer_key.json"
+}

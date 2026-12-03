@@ -1,0 +1,39 @@
+{
+ "fields": [
+  {
+   "name": "orders",
+   "type": "int",
+   "truth": 2840
+  },
+  {
+   "name": "gross_sales",
+   "type": "money",
+   "truth": 421916.58
+  },
+  {
+   "name": "discounts",
+   "type": "money",
+   "truth": 67954.8
+  },
+  {
+   "name": "returns",
+   "type": "money",
+   "truth": 5530.2
+  },
+  {
+   "name": "net_sales",
+   "type": "money",
+   "truth": 348431.58
+  },
+  {
+   "name": "shipping",
+   "type": "money",
+   "truth": 15482.35
+  },
+  {
+   "name": "gift_card_sales",
+   "type": "money",
+   "truth": 1700.0
+  }
+ ]
+}

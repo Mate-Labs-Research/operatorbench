@@ -1,0 +1,38 @@
+{
+ "id": "d1028_sale_review",
+ "world": 1028,
+ "split": "dev",
+ "family": "sale_review",
+ "title": "Labor Day Sale review by product type",
+ "tests": "Sets recorded as component pieces; unpaid add-ons; replacements typed in by hand.",
+ "track": "operations",
+ "store": "Synthetic store: Candles and home fragrance brand in the US, on Central time, selling in USD.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "candles",
+ "export_at": "2026-12-01T10:09:00+00:00",
+ "orders": 19686,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "units_candles": 829,
+  "units_no_product_type": 538,
+  "units_room_sprays": 448,
+  "units_diffusers": 227,
+  "units_accessories": 323,
+  "units_gift_sets": 48,
+  "sales_candles": 26397.55,
+  "sales_no_product_type": 21927.26,
+  "sales_room_sprays": 11382.1,
+  "sales_diffusers": 10686.15,
+  "sales_accessories": 9221.43,
+  "sales_gift_sets": 785.4
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "set_pieces",
+  "store_time",
+  "cancel_refund",
+  "no_feed"
+ ]
+}

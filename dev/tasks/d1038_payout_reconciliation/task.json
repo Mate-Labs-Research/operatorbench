@@ -1,0 +1,41 @@
+{
+ "id": "d1038_payout_reconciliation",
+ "split": "dev",
+ "world": 1038,
+ "store": "w1038",
+ "store_zip": "dev/stores/w1038_payments.zip",
+ "store_orders": 25735,
+ "track": "finance",
+ "family": "payout_reconciliation",
+ "title": "Card payouts that landed in August 2026",
+ "fields": [
+  {
+   "name": "deposited",
+   "type": "money"
+  },
+  {
+   "name": "card_sales_from_month_orders",
+   "type": "money"
+  },
+  {
+   "name": "card_sales_from_earlier_orders",
+   "type": "money"
+  },
+  {
+   "name": "processing_fees",
+   "type": "money"
+  },
+  {
+   "name": "refunds",
+   "type": "money"
+  },
+  {
+   "name": "chargebacks",
+   "type": "money"
+  }
+ ],
+ "draw": "natural",
+ "control": false,
+ "key": "dev/tasks/d1038_payout_reconciliation/key/answer_key.json",
+ "solution": "dev/tasks/d1038_payout_reconciliation/SOLUTION.md"
+}

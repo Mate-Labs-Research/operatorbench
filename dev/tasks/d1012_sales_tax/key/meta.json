@@ -1,0 +1,36 @@
+{
+ "id": "d1012_sales_tax",
+ "world": 1012,
+ "split": "dev",
+ "family": "sales_tax",
+ "title": "Sales tax by state for November 2026",
+ "tests": "Tax customers really paid, by shipping state, less tax really given back.",
+ "track": "finance",
+ "store": "Synthetic store: Home fitness brand in the US, on Pacific time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "fitness",
+ "export_at": "2026-12-01T11:58:00+00:00",
+ "orders": 25618,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "sales_tax_ca": 7815.88,
+  "sales_tax_tx": 7737.45,
+  "sales_tax_fl": 3377.88,
+  "sales_tax_oh": 2489.97,
+  "sales_tax_ny": 1711.11,
+  "sales_tax_nc": 1577.18,
+  "sales_tax_tn": 1483.42,
+  "sales_tax_pa": 1412.07,
+  "sales_tax_wi": 1265.53,
+  "sales_tax_mi": 1221.48,
+  "sales_tax_other_states": 14354.37,
+  "sales_tax_total": 44446.34
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "addon",
+  "store_time"
+ ]
+}

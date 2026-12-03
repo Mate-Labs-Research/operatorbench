@@ -1,0 +1,64 @@
+{
+ "fields": [
+  {
+   "name": "units_accessories",
+   "type": "int",
+   "truth": 596
+  },
+  {
+   "name": "units_candles",
+   "type": "int",
+   "truth": 270
+  },
+  {
+   "name": "units_room_sprays",
+   "type": "int",
+   "truth": 386
+  },
+  {
+   "name": "units_diffusers",
+   "type": "int",
+   "truth": 145
+  },
+  {
+   "name": "units_gift_sets",
+   "type": "int",
+   "truth": 56
+  },
+  {
+   "name": "units_no_product_type",
+   "type": "int",
+   "truth": 95
+  },
+  {
+   "name": "sales_accessories",
+   "type": "money",
+   "truth": 17901.22
+  },
+  {
+   "name": "sales_candles",
+   "type": "money",
+   "truth": 10887.02
+  },
+  {
+   "name": "sales_room_sprays",
+   "type": "money",
+   "truth": 8581.29
+  },
+  {
+   "name": "sales_diffusers",
+   "type": "money",
+   "truth": 6333.4
+  },
+  {
+   "name": "sales_gift_sets",
+   "type": "money",
+   "truth": 3045.94
+  },
+  {
+   "name": "sales_no_product_type",
+   "type": "money",
+   "truth": 1993.32
+  }
+ ]
+}

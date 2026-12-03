@@ -1,0 +1,29 @@
+{
+ "fields": [
+  {
+   "name": "sales_tax_mn",
+   "type": "money",
+   "truth": 242.91
+  },
+  {
+   "name": "sales_tax_mi",
+   "type": "money",
+   "truth": 205.69
+  },
+  {
+   "name": "sales_tax_ne",
+   "type": "money",
+   "truth": 64.95
+  },
+  {
+   "name": "sales_tax_other_states",
+   "type": "money",
+   "truth": 0.0
+  },
+  {
+   "name": "sales_tax_total",
+   "type": "money",
+   "truth": 513.55
+  }
+ ]
+}

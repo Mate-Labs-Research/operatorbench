@@ -1,0 +1,54 @@
+{
+ "fields": [
+  {
+   "name": "units_equipment",
+   "type": "int",
+   "truth": 533
+  },
+  {
+   "name": "units_recovery",
+   "type": "int",
+   "truth": 515
+  },
+  {
+   "name": "units_apparel",
+   "type": "int",
+   "truth": 610
+  },
+  {
+   "name": "units_mats",
+   "type": "int",
+   "truth": 326
+  },
+  {
+   "name": "units_kits",
+   "type": "int",
+   "truth": 30
+  },
+  {
+   "name": "sales_equipment",
+   "type": "money",
+   "truth": 82128.39
+  },
+  {
+   "name": "sales_recovery",
+   "type": "money",
+   "truth": 73257.52
+  },
+  {
+   "name": "sales_apparel",
+   "type": "money",
+   "truth": 31480.9
+  },
+  {
+   "name": "sales_mats",
+   "type": "money",
+   "truth": 21453.6
+  },
+  {
+   "name": "sales_kits",
+   "type": "money",
+   "truth": 1710.0
+  }
+ ]
+}

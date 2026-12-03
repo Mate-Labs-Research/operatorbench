@@ -1,0 +1,37 @@
+{
+ "id": "d1021_sale_review",
+ "world": 1021,
+ "split": "dev",
+ "family": "sale_review",
+ "title": "Labor Day Sale review by product type",
+ "tests": "Sets recorded as component pieces; unpaid add-ons; replacements typed in by hand.",
+ "track": "operations",
+ "store": "Synthetic store: Skincare brand in the US, on Central time, selling in USD; runs returns through a portal that keeps a $5.00 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "skincare",
+ "export_at": "2026-12-02T14:52:00+00:00",
+ "orders": 22634,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "units_no_product_type": 753,
+  "units_serums": 360,
+  "units_moisturizers": 271,
+  "units_kits": 108,
+  "units_sun_care": 115,
+  "units_cleansers": 130,
+  "sales_no_product_type": 28703.38,
+  "sales_serums": 14902.58,
+  "sales_moisturizers": 9474.16,
+  "sales_kits": 4608.0,
+  "sales_sun_care": 3011.9,
+  "sales_cleansers": 2709.68
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "set_pieces",
+  "store_time",
+  "paid_status"
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "d1037_sales_tax",
+ "world": 1037,
+ "split": "dev",
+ "family": "sales_tax",
+ "title": "Sales tax by state for November 2026",
+ "tests": "Tax customers really paid, by shipping state, less tax really given back.",
+ "track": "finance",
+ "store": "Synthetic store: Outdoor bags and gear brand in the US, on Arizona time, selling in USD; runs returns through a portal that keeps a $10.00 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "outdoor",
+ "export_at": "2026-11-30T11:01:00+00:00",
+ "orders": 23592,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "sales_tax_tx": 6903.03,
+  "sales_tax_ca": 6361.78,
+  "sales_tax_fl": 4457.63,
+  "sales_tax_ny": 3335.3,
+  "sales_tax_il": 2922.17,
+  "sales_tax_oh": 2738.09,
+  "sales_tax_ga": 1940.25,
+  "sales_tax_nj": 1914.53,
+  "sales_tax_other_states": 25332.26,
+  "sales_tax_total": 55905.04
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "swap",
+  "store_time"
+ ]
+}

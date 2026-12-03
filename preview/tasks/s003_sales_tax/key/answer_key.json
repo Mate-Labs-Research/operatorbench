@@ -1,0 +1,50 @@
+{
+ "fields": [
+  {
+   "name": "sales_tax_ca",
+   "type": "money",
+   "truth": 1255.81
+  },
+  {
+   "name": "sales_tax_tx",
+   "type": "money",
+   "truth": 864.91
+  },
+  {
+   "name": "sales_tax_fl",
+   "type": "money",
+   "truth": 787.66
+  },
+  {
+   "name": "sales_tax_ny",
+   "type": "money",
+   "truth": 471.1
+  },
+  {
+   "name": "sales_tax_il",
+   "type": "money",
+   "truth": 463.79
+  },
+  {
+   "name": "sales_tax_mi",
+   "type": "money",
+   "truth": 419.76
+  },
+  {
+   "name": "sales_tax_other_states",
+   "type": "money",
+   "truth": 3540.14,
+   "also_accept": [
+    3544.42
+   ]
+  },
+  {
+   "name": "sales_tax_total",
+   "type": "money",
+   "truth": 7803.17,
+   "also_accept": [
+    7807.45
+   ]
+  }
+ ]
+}

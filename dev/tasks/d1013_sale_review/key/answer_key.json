@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "name": "units_boots",
+   "type": "int",
+   "truth": 92
+  },
+  {
+   "name": "units_sandals",
+   "type": "int",
+   "truth": 133
+  },
+  {
+   "name": "units_sneakers",
+   "type": "int",
+   "truth": 79
+  },
+  {
+   "name": "units_care",
+   "type": "int",
+   "truth": 99
+  },
+  {
+   "name": "sales_boots",
+   "type": "money",
+   "truth": 15647.16
+  },
+  {
+   "name": "sales_sandals",
+   "type": "money",
+   "truth": 8618.75
+  },
+  {
+   "name": "sales_sneakers",
+   "type": "money",
+   "truth": 7643.17
+  },
+  {
+   "name": "sales_care",
+   "type": "money",
+   "truth": 1670.4
+  }
+ ]
+}

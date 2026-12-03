@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "name": "sales_tax_on",
+   "type": "money",
+   "truth": 166994.11
+  },
+  {
+   "name": "sales_tax_qc",
+   "type": "money",
+   "truth": 110097.84
+  },
+  {
+   "name": "sales_tax_bc",
+   "type": "money",
+   "truth": 56824.26
+  },
+  {
+   "name": "sales_tax_ab",
+   "type": "money",
+   "truth": 15064.37
+  },
+  {
+   "name": "sales_tax_nb",
+   "type": "money",
+   "truth": 14472.55
+  },
+  {
+   "name": "sales_tax_sk",
+   "type": "money",
+   "truth": 14374.6
+  },
+  {
+   "name": "sales_tax_other_provinces",
+   "type": "money",
+   "truth": 34912.23
+  },
+  {
+   "name": "sales_tax_total",
+   "type": "money",
+   "truth": 412739.96
+  }
+ ]
+}

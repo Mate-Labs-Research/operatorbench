@@ -1,0 +1,39 @@
+{
+ "fields": [
+  {
+   "name": "sales_tax_fl",
+   "type": "money",
+   "truth": 1912.61
+  },
+  {
+   "name": "sales_tax_pa",
+   "type": "money",
+   "truth": 1309.77
+  },
+  {
+   "name": "sales_tax_il",
+   "type": "money",
+   "truth": 1133.05
+  },
+  {
+   "name": "sales_tax_mi",
+   "type": "money",
+   "truth": 874.87
+  },
+  {
+   "name": "sales_tax_va",
+   "type": "money",
+   "truth": 651.49
+  },
+  {
+   "name": "sales_tax_other_states",
+   "type": "money",
+   "truth": 0.0
+  },
+  {
+   "name": "sales_tax_total",
+   "type": "money",
+   "truth": 5881.79
+  }
+ ]
+}

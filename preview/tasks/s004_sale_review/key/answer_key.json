@@ -1,0 +1,54 @@
+{
+ "fields": [
+  {
+   "name": "units_sheets",
+   "type": "int",
+   "truth": 146
+  },
+  {
+   "name": "units_blankets",
+   "type": "int",
+   "truth": 113
+  },
+  {
+   "name": "units_pillows",
+   "type": "int",
+   "truth": 147
+  },
+  {
+   "name": "units_towels",
+   "type": "int",
+   "truth": 97
+  },
+  {
+   "name": "units_bath_sets",
+   "type": "int",
+   "truth": 12
+  },
+  {
+   "name": "sales_sheets",
+   "type": "money",
+   "truth": 19402.59
+  },
+  {
+   "name": "sales_blankets",
+   "type": "money",
+   "truth": 12286.37
+  },
+  {
+   "name": "sales_pillows",
+   "type": "money",
+   "truth": 10919.76
+  },
+  {
+   "name": "sales_towels",
+   "type": "money",
+   "truth": 4878.4
+  },
+  {
+   "name": "sales_bath_sets",
+   "type": "money",
+   "truth": 1723.8
+  }
+ ]
+}

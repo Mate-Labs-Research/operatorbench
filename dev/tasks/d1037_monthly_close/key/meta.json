@@ -1,0 +1,35 @@
+{
+ "id": "d1037_monthly_close",
+ "world": 1037,
+ "split": "dev",
+ "family": "monthly_close",
+ "title": "Sales summary for August 2026",
+ "tests": "Paid sales, products only, returns by the date money really went back.",
+ "track": "finance",
+ "store": "Synthetic store: Outdoor bags and gear brand in the US, on Arizona time, selling in USD; runs returns through a portal that keeps a $10.00 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "outdoor",
+ "export_at": "2026-11-30T11:01:00+00:00",
+ "orders": 23592,
+ "draw": "natural",
+ "trap_blind_answer": {
+  "orders": 2855,
+  "gross_sales": 539500.63,
+  "discounts": 66766.08,
+  "returns": 23293.07,
+  "net_sales": 449441.48,
+  "shipping": 9896.55,
+  "gift_card_sales": 425.0
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "cancel_refund",
+  "kept_refund",
+  "return_status",
+  "no_feed",
+  "paid_status"
+ ]
+}

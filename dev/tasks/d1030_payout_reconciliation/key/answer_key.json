@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "name": "deposited",
+   "type": "money",
+   "truth": 1110724.87
+  },
+  {
+   "name": "card_sales_from_month_orders",
+   "type": "money",
+   "truth": 1026277.88
+  },
+  {
+   "name": "card_sales_from_earlier_orders",
+   "type": "money",
+   "truth": 139369.1
+  },
+  {
+   "name": "processing_fees",
+   "type": "money",
+   "truth": 34568.37
+  },
+  {
+   "name": "refunds",
+   "type": "money",
+   "truth": 14982.32
+  },
+  {
+   "name": "chargebacks",
+   "type": "money",
+   "truth": 5371.42
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "fields": [
+  {
+   "name": "t1_paid_back_last_60_days",
+   "type": "money",
+   "truth": 0.0
+  },
+  {
+   "name": "t1_store_credit_last_60_days",
+   "type": "money",
+   "truth": 0.0
+  },
+  {
+   "name": "t1_still_owed",
+   "type": "money",
+   "truth": 0.0
+  },
+  {
+   "name": "t2_can_return",
+   "type": "string",
+   "truth": "yes"
+  },
+  {
+   "name": "t2_refund_to_payment",
+   "type": "money",
+   "truth": 59.95
+  },
+  {
+   "name": "t2_store_credit_option",
+   "type": "money",
+   "truth": 69.95
+  },
+  {
+   "name": "t3_successful_charges",
+   "type": "int",
+   "truth": 1
+  },
+  {
+   "name": "t3_total_charged",
+   "type": "money",
+   "truth": 104.07
+  },
+  {
+   "name": "t3_second_charge_paid_for",
+   "type": "string",
+   "truth": "none"
+  },
+  {
+   "name": "t4_carrier_took_parcel",
+   "type": "string",
+   "truth": "yes"
+  },
+  {
+   "name": "t4_resent_on",
+   "type": "string",
+   "truth": "none"
+  },
+  {
+   "name": "t5_item_left_warehouse",
+   "type": "string",
+   "truth": "yes"
+  },
+  {
+   "name": "t5_already_refunded",
+   "type": "money",
+   "truth": 0.0
+  },
+  {
+   "name": "t5_refund_due_now",
+   "type": "money",
+   "truth": 0.0
+  },
+  {
+   "name": "t6_paid_back_to_payment",
+   "type": "money",
+   "truth": 0.0
+  },
+  {
+   "name": "t6_store_credit_issued",
+   "type": "money",
+   "truth": 463.89
+  },
+  {
+   "name": "t6_still_owed",
+   "type": "money",
+   "truth": 0.0
+  }
+ ]
+}

@@ -1,0 +1,1547 @@
+{
+ "split": "Mate CommerceBench V1 family-matched synthetic sample (90 tasks of the hidden test split)",
+ "frozen_at": "2026-12-03T15:26:58+00:00",
+ "scheme": "tasks: sha256(salt_task || file bytes), one 32-byte random salt per task, kept secret until audit; extras: plain sha256",
+ "root": "5c0d121b1d1788d6ea6214c4d73b2b687e4bf518fba781765ebcbfafae5ae7ba",
+ "n_tasks": 90,
+ "extras": {
+  "bank_v1_synth/MATCHED90_SELECTION.json": "86ed1ac08cd94454d6b37630594a9afff002cb3d61ad4a3e3d2e2074a02014b2",
+  "harness/grade.py": "86a792269e669430d2c1aae934665ac2d7d83346168b7afe1d9a0f6358aacbaf",
+  "harness/agent.py": "b8558bc6da2f8253e823e9ab8fcecf2f8a7fc66ff5923cb34c363a308317cf61",
+  "harness/sandbox.py": "e98df45afaf7874e5994888ad3e17e65a197814f833fcca42cbc53cff9c5043e",
+  "harness/run.py": "faa334c8de87c89683149108cc6e0fb29b5bd152ae8454ad15b8de9a16a3d473",
+  "harness/batch.py": "bd7ad53674f6ac22ae58c93b177ce7f6431e875d083630d8012fe7de83f4993b"
+ },
+ "tasks": {
+  "t001_new_vs_returning": {
+   "question": "c918dd89ed80c10881437ac3a22587bdf1975ab1a4e847c2d2f53a39d5651424",
+   "key": "b3cdb62f49b9339f3fa6ad232a14d5c56580fb14d588368df482ad62ecb985a3",
+   "pack": {
+    "README.md": "000f6c179738ffadb081c95ceaa4959633ee8b51ec03cfaec195b0e7e765f496",
+    "discount_applications.csv": "f6ec32a1fd89774fb4433882717a996f6201ea4a212a7ace5b701afcd4bf0bc7",
+    "fulfillments.csv": "771937aa824909c877ac640579c5ac2e490de5ff7b1b0c85b35430a7807d3f9e",
+    "line_discount_allocations.csv": "1a4d83e343e368941d5ebc1e7312063285faf8729e61327caffb442ef4b240be",
+    "line_items.csv": "764bf94e0621e78cfc9576d8bf1a441f8ce5663720159b0fc3d8d6a6c63f96f0",
+    "line_tax_lines.csv": "18ce7c81454f22d889d1b98144f27f38be0381e5120cf27c682a9e87c001fac5",
+    "order_tax_lines.csv": "7472b526c4b19ee8283c3cdbef96c35f0ccb128d1b5de478319cba47c505dd54",
+    "orders.csv": "583ad3621d221280138c83762f5ea399e6f64cff44c486e18ebf01009d0870ba",
+    "refunds.csv": "79290a0003c74fb0afa034be3a10b8848bd273db4d63c2be9be73999a5f74108",
+    "shipping_lines.csv": "a8c7631b8485c2a6a6dbf2351a615aa13f6c5d01424a990a70d6041e09614ea2",
+    "transactions.csv": "7d6898f4165162fe52dbd4544457ba8cfb55c396e2aa232a4cfeb09e90f584d5"
+   }
+  },
+  "t002_monthly_close": {
+   "question": "d84e9964f2c23e35aa5db5bafb11a3be58a0970d9f3d3cb98548de895870e4a1",
+   "key": "3cd405c03937c779a39fa3de878204ae07e6a5366dd932774af749662abc32d3",
+   "pack": {
+    "README.md": "e76b3b515bf3adcb6f45c5b909788b0d29a7b6bdbee685ab2ce25dcc4949e216",
+    "discount_applications.csv": "b6b66c2c61b4f910f4af7deaf73d883b21ec9af32cd4e02c75d5569b18dfde3a",
+    "fulfillments.csv": "de6ff4d2e451e743eba2e8277fdde8a21f624e4726d164385471165f0f8366cd",
+    "line_discount_allocations.csv": "e8eac45868791ee8e09e0e52bae69ea34c0bfedfe55e10c986f6789bb997d17a",
+    "line_items.csv": "a55754d71f26e5dc3d24280ab4e3d2f76b2ce3d4243ecf62028e30b97b7b3097",
+    "line_tax_lines.csv": "19f3ad7c8232b4816ab6c33238ecfc7f2c651043d55ec693dc9f6268a4d747a0",
+    "order_tax_lines.csv": "e0181b024dc57c51806e2c8d465543d26a75c3901007eb097c1fb91629417557",
+    "orders.csv": "eb5ff057dd84b18aa8d416861108da0d4aa0b3e2e2bf2d6c1cc82c0cf241b96e",
+    "refunds.csv": "a7a7bb8258e721e865b827bd2b8526002d07be3b817bcbbc396fe2d0968b138e",
+    "shipping_lines.csv": "759bd1509e39f753694e104c731c0d810ae727f5dac6e6753ee08c52df2b65d4",
+    "transactions.csv": "ef348c312ba7cec64a0c1bdf7201bcf0a1d69352387e0ba88b44453c7b96cbd4"
+   }
+  },
+  "t002_sales_tax": {
+   "question": "fe9b90bad219d5f21d457ef9555c3a51952fbb5dd44b46199dcd164c7f3e0e4b",
+   "key": "a6c8e44ebf61f945758e006032974c51e66254b0cc7c85e477a415a44d3d4494",
+   "pack": {
+    "README.md": "612a9011c3aff905aac510fadfe4ddd78ead51a715e7f0e30790d45475668673",
+    "discount_applications.csv": "967281e18bdaa384a0860101db928dcd2706c0676a8f9af52478f1df94eb5691",
+    "fulfillments.csv": "d9d703024ee41fbe62821e3d0f99551221743d6b706a6c1f5dac5a387d655125",
+    "line_discount_allocations.csv": "cd4e15ddf896188406ef68a82b8ab2233b0d026146d4b6c5964e0e57d178470a",
+    "line_items.csv": "8b62d1db3a94b8978a01f1b94fca8da2b715c2473db268064202ae63b97187cd",
+    "line_tax_lines.csv": "4ffcf9bd02b21fe025c232a58ef92cda8568ea46e28b54c2033612cc47f1b818",
+    "order_tax_lines.csv": "6b15772d46dba2bd51eecd11a4584de20f0a388213356429ffe6b6231e4809ad",
+    "orders.csv": "37b365d03034c24886bb4d1c84a36594d4a1b53ed70d827778f4486abb158ad6",
+    "refunds.csv": "3a74dc38ea2fd18d2ae3ce333705b69c984a0bdb75c3a7a94c435c208e3d5430",
+    "shipping_lines.csv": "a28586ec19998d3eba20b870a6eb8f2ca204c24d149f505575514544ac32d43b",
+    "transactions.csv": "06e597ca9fc284bead9397d50e246479309fa0a3c3cf38229e2f980604e23729"
+   }
+  },
+  "t002_ship_speed": {
+   "question": "7b4390e2549f30bd27ccc047b5feab442c96de3b598eee286d5dd0b11feb0c0c",
+   "key": "35da12dda1382c16d3c4d6d34077d14014f6665d85d384f31b8d6c5f9986e812",
+   "pack": {
+    "README.md": "4da95852bf1ab0649342fac8c2360222feeeee571c2a68be1adc8e16a7925be9",
+    "discount_applications.csv": "50cd0636ef72a6fc87b5346e47ffb65039876bc2bfd3ffe1a2c896a2c088e016",
+    "fulfillments.csv": "2f20361ad1765a5a4a0f0237e34ee133b3091bd02e9e13dcbca6906776696e54",
+    "line_discount_allocations.csv": "92dd63a07f8f3766c9ce19704deeb8fb4d81eeb558c48c4c69ff3ab7a53abe22",
+    "line_items.csv": "1b65c4aac9caef9586a0c44361c812cab7fac3acd1a6a73b8575979aa5767413",
+    "line_tax_lines.csv": "eb0359ce8b878148a46054383bb2743ba6039859e3b8a306e23b92788e7376c0",
+    "order_tax_lines.csv": "a9f458fac9253ff78d707b61e2ea49de64f66931d15a10c147e33f2099208741",
+    "orders.csv": "7c78fd2d0a3e394540139de47887eb07e4fe2cc26c62bf4170f66d3c5c735658",
+    "refunds.csv": "e380609c31faa3cf6b598b5a934368cd1490527fb8f147692aec6fbd77136a36",
+    "shipping_lines.csv": "da5160da973391a32eafcdb8a44e5802f2ec7090e53d9c9302fe9735ca5b7b8f",
+    "transactions.csv": "42bb27fc8d3b1c57bbab00346c62c9db760bb403fa151d4304f8072fb7d8e4fb"
+   }
+  },
+  "t002_welcome_codes": {
+   "question": "d75a1ada96795692674d3706ba6cbe736abd795aa30482bbbefd894765524cd7",
+   "key": "590c8ad8f472f0745cd5dff49cd7c1f0b24bd45caff8ac79ee60d1efb6b5072d",
+   "pack": {
+    "README.md": "e7c527f060eef50aaf049e099a990d3cf357aff12b54dec3fc0555890833bb63",
+    "discount_applications.csv": "8aaa62f5daa15bf183ac5cb8ed5150800d16e7d0fbf4e4c917f4ede4c9803761",
+    "fulfillments.csv": "4f3e7a3bde4320e6a489c1e02a1661c5a1c3055189c0f89459410fceae1614e1",
+    "line_discount_allocations.csv": "ac20c919e72f3994696ba52773a40b44fa3ceac089b455857d8684cb70d26d8e",
+    "line_items.csv": "975cf2a62968afd08b2cbd83f9bea2c810100268d4b574a5fe77dc6594872bc3",
+    "line_tax_lines.csv": "b62faf855e008bdb1f336611a782a7abf4466cc29faf98f08a19dbdc0b9ab9be",
+    "order_tax_lines.csv": "84cd0b3ae4ba248464ca06009c5b0b012e73f7cd3791fb45b2aecac1be796c39",
+    "orders.csv": "f2433f7fad2a188af05ecad18156ec52cc72eee93168d8d9f092dcfffd0cb7a6",
+    "refunds.csv": "6e327200feee5733b1948705fdc331310b74a54cf258589b06bfbed172e876ad",
+    "shipping_lines.csv": "aab711f21245f273b1072e54aad3cd637ace94819dec8c26d5794a2dcb3258bb",
+    "transactions.csv": "dde1b131a1f935b21d3a68fa15da151e2ef8c438271cc5525abf7f349b369e60"
+   }
+  },
+  "t003_monthly_close": {
+   "question": "d09d38c97e918dc040ec5759a7a57a71b43559ea7089807bf635059b270e711a",
+   "key": "6c291cb9f8c3c287c35bf37209e606d082df66aa0f780688ccf96b0e3a80534c",
+   "pack": {
+    "README.md": "92c104de6e4da67338d087e7a514ea6d3c6c395f9fab3e4a849bc0abea24bb51",
+    "discount_applications.csv": "63498c1ce38ac0bc42b67c01c13a8a5913e8d56519377aafeff9dc6627fc1628",
+    "fulfillments.csv": "68446992370cb6e5929635eaa455c7a20f91c63004cdcc420b57053ec10570e1",
+    "line_discount_allocations.csv": "374f1cb89c8350a27b2647e483f8184d43535cea6bde911bf51376d75bc1d11f",
+    "line_items.csv": "f05b3c363af0a9e20cfe82cfc09e6511e13cb11cc63bc56f7bf449ad6151ce0c",
+    "line_tax_lines.csv": "9121e475bf301effba8d206be7d057b38f33e345821bb6210dcd7698ff912600",
+    "order_tax_lines.csv": "d584f2372cf49d6703e204b0d08cf0a826e1a1ac282017bab49d69a91291bbd1",
+    "orders.csv": "d68c2aba37d1f401ba57eb44f471e2a0ed6c11cf3c68e0f72256ad7c5533f700",
+    "refunds.csv": "85ec727d6ff1853cff1c2c96c314025eafd1540a8f3e1bc3c235ab7ca0af7bdb",
+    "shipping_lines.csv": "c4d52edfb5952f8b52d50bede7e70df52d0d82d6340dd7708bd3ede0acbc0931",
+    "transactions.csv": "8f28d52d159acfd8852f709b87d3763158ac8074df6557a2b5ef828608cc3cc0"
+   }
+  },
+  "t003_sales_tax": {
+   "question": "3a950f391aed29f66fcd6fa07234fd3c8445f5bf262c5b462288542dae1b30e3",
+   "key": "46f86e384ce462a562a05bcec6a70e4cd280733c1b57110496afeb0abf4900ad",
+   "pack": {
+    "README.md": "dba865dbd8fd8080070a8dd729408466e956196c7869b287847867eddca6844c",
+    "discount_applications.csv": "727e2d90706f856b3ec65abddf65f0e18ffc7a8be3a61b9f442831a858efc746",
+    "fulfillments.csv": "5c3a4fdfcb06e1c96478b5412e47bcd2e32be0d0c185de35f2dacf1efb007981",
+    "line_discount_allocations.csv": "d70fef14960a8eae7a38bde6084e57cea68ebaaff936a9268347465e6bb4ad37",
+    "line_items.csv": "1ebf4e123e70b4a214ed5a2dd27b361f18640915219f5285de640403ea77ea32",
+    "line_tax_lines.csv": "c4d2b526e08225076d6eb16a241ce2a4c20f927d32fe4907a7a24b93c305b9ab",
+    "order_tax_lines.csv": "cade8d44e66ff6cd9d7e6dcb02057aa1698af8b58629630edb1b4dbc4a88a8a0",
+    "orders.csv": "b3e08fa7199cafddbdc54902111ba53123fd181c13e2407235f951f3a63f77af",
+    "refunds.csv": "048e59735b621aa4b02d7a96fc8b035d5fc4023d4b21fa550034b0811b95bb5d",
+    "shipping_lines.csv": "1a4ce8f6faccf541069f519cbd3be37c3d381b88f2f3f7602c945a0f3fcf79d3",
+    "transactions.csv": "3499525d9fa76951321b58a2fe3747d2a5d6e1fc56f00997269e86adfc6b6c02"
+   }
+  },
+  "t004_new_vs_returning": {
+   "question": "6268e4498a364094568c28766aa100eafa378276934094a3b50d11dd48be3443",
+   "key": "7174c38d5c9a2574a83abab3cc6293dd19f46b6882b9bd8842926f503043b88f",
+   "pack": {
+    "README.md": "899946bcc5bb15291ec3960f0cc810ee7bd1b4e0ef465c5801034e1bc936d5d3",
+    "discount_applications.csv": "34b97c8bdd8e55a7599a6d062fbd4c7c5fbc07f707d36a75e3875d31be4793d6",
+    "fulfillments.csv": "bc46c0b65fbeeba7591ae195cc68ea74ea0357280f10436703c0905307114da1",
+    "line_discount_allocations.csv": "7212b67995a3bd22ad7afa3cacc14720cf2ea1596106f334c99742b175b8a460",
+    "line_items.csv": "d7472c6012340cd77cee443e26b529a222c3e25027d171f494695b4100f57d8b",
+    "line_tax_lines.csv": "a87e6c200d06d78ab207ff55ad17da884d94916d9d338a4448f438d01fcf8270",
+    "order_tax_lines.csv": "664614e47ee48057be7bc75bb4823137dc08ba8014a4b2407b6b0657273da9fc",
+    "orders.csv": "3fb0fe1f7b0490895310274b429a00bc285245dc647044006959cf5840e13e68",
+    "refunds.csv": "e2950e0b9bbc371b90ec338f762d3c1dbce38fc6163a1d3086ba4aead0739112",
+    "shipping_lines.csv": "b358b4284945a37b8752acd8fc025a4bbbb4b703fa672d7b09f94edc4d580a2d",
+    "transactions.csv": "5228858b19108507b9fd986c742491f9d5185080eba60855168607a6a112c2b5"
+   }
+  },
+  "t004_sales_tax": {
+   "question": "446de574d8b18ef6d5ef4809ff09d483b45a8f0d7c6a2e6b72eb69a2a9790303",
+   "key": "f6d4e458cf5f7178b35ff7db1a37943dba3f21543ddbab4dbbacf407113ba319",
+   "pack": {
+    "README.md": "3406dd6624a55195850474a7ea6ec3889a48bb1037dd3129c5e24cccf508680c",
+    "discount_applications.csv": "b1058654ef4b7699624776c845d641709be9ef857c021079c5963428b77e77bf",
+    "fulfillments.csv": "377840385306bae1ee2b956ea1d2bccf022f4a9f76c6d9c29895fbccab737f1e",
+    "line_discount_allocations.csv": "d35b663fe9f2ffe532ba4e76b5cf64bc707094da2bfbd6df07b04272ba655121",
+    "line_items.csv": "fc5344c22fa7edeefb8bb90b355be9a24d7ef0f39d6b689f69af2798aafed632",
+    "line_tax_lines.csv": "a7ac081cb72a790cfcb104f457381304f41045475daa9b03155a4358d17ac1a8",
+    "order_tax_lines.csv": "4835ad608412d096eed70412a8ebd06006b95f192bf0f3c23fa0584f0163d35a",
+    "orders.csv": "0c6a1426677d8a3097a53c218919cfc294c8bf677aa7ec07ed4b5155634eef0f",
+    "refunds.csv": "ba13421a42cc54411d23aa4f137c62ae24f913edb9ccf5b9661c9539bae3eef4",
+    "shipping_lines.csv": "3d554be5ed9e69793a55eb7df29ec792c3bda51488dc21962d896155fdb1b7b8",
+    "transactions.csv": "c5feda9a93da92c62a36510243005df58278f56743540dd34acf9f9c565a933f"
+   }
+  },
+  "t004_ship_speed": {
+   "question": "34c0036faefb24f899645d71a7ab7d077c02bc45c8d1a45476d95175b197faf8",
+   "key": "70db6bf9fb4c442fc8f8bd17306af5efc88ee02d776df85c104287416a69b23d",
+   "pack": {
+    "README.md": "fb487933a005ca13722635412f9c6092035e2ac77f5be110aa51e2461ffd1d23",
+    "discount_applications.csv": "c3510c33f5734c5ca774b77918091f3ddd1dfb37c078ecf4a8bd6cb01f57b67d",
+    "fulfillments.csv": "f9575daf67cc88e0abb4ca99d49470ca4c5834b1a1417be11b609f8aca48c0f1",
+    "line_discount_allocations.csv": "c12e02bd7e4f15d56e53703a7427e4527f6918452c201955f420f0b846c5ace9",
+    "line_items.csv": "cf37df7689be158511eeae9fb8d380ac4deecd489dcdea8f217f1f8b5aaa28a6",
+    "line_tax_lines.csv": "aa2b8da71ec50ea4a325a18adc462de4cdf12a7a2cb703f53d5103a7e5c964c3",
+    "order_tax_lines.csv": "0fa5dd5db976a05327636e7232c4bd8d38918b6e4097fe83c02f7848b9b7a6b8",
+    "orders.csv": "849f41d4ae99968ba6ff8c5ef683f0ad822b52003b0bed554244bce97ecd27d7",
+    "refunds.csv": "fa1e7a0781586cc80da82a9c0635272049592955010c06423a9fa57cec0de581",
+    "shipping_lines.csv": "63fe830252863d50dc532cf11e21f16e657b8380244257a553f4b3bd37ac9007",
+    "transactions.csv": "b63479aaf2f97581df12e0767bf87d8c5862209043fd7e1ca337490c2067b179"
+   }
+  },
+  "t005_sales_tax": {
+   "question": "3ca2f12b7a6b5392b078bb0be12bcda96b81ba39664ed47010bcff7f726beef6",
+   "key": "c2637df5d2dc2ac6072da835f1982be1e9286f9f2f3cf2330d3ada8f54dddada",
+   "pack": {
+    "README.md": "096d67482df09a034742645517db8e22f0360451573a42d78dcebf12016a96e4",
+    "discount_applications.csv": "365ed97f67e63b8f37c023f0a1078d0f6e73b622f656af5f247af24a9158b9b3",
+    "fulfillments.csv": "a5ca35c47dc973e7675cd4ca7f14f1bd2793de2993076adeb63bb218b11b5f16",
+    "line_discount_allocations.csv": "7e0b6b52b1eabfc4d71d882c8b99669b76c7e2e76199d355d5994b0ce3b14746",
+    "line_items.csv": "c378cc81a6af1926cc037b95a2ea8f067cc29cde158e528760fb9fa14e5b3883",
+    "line_tax_lines.csv": "8bb7ef0174a52f4fe99b162e2c441215ca452fab0fe00bace558d2f0500c1a2d",
+    "order_tax_lines.csv": "fe78918d03bc1d492284e3d98733efdd7db9a11bcd5e3e14b45cda88c94c1fb1",
+    "orders.csv": "71796b68a9b1bb47f1e252a1dae9e139286bed0d47b1b055a3d2308f314d6cb2",
+    "refunds.csv": "fbe4825c4ea5cfde0372f2529f6b9c36e85a2d3e4a4974d36e1891659d435303",
+    "shipping_lines.csv": "b9578e72832481bbb70bff8d09b84e89521f97287b8abbecf7b611e1f2155a97",
+    "transactions.csv": "ff178aa76869987ce8c374376c4b4386d35b16328dd6a3dd9f75dcf61a0755fc"
+   }
+  },
+  "t006_refunds_scorecard": {
+   "question": "481e2a719873683181a09ef2b354c7307c2250ca2fd72c39f2b35bb8b3b7a974",
+   "key": "05f3e93379f49eac1d32b38e2ec3388af401dcf1118ca2d6f8e0f78b10e2aabb",
+   "pack": {
+    "README.md": "74b8998b64efd771e2063353422336083382b41d1595faa85e7ca1e0fcf39a8a",
+    "discount_applications.csv": "04083f16a9fa27cf1f39c27b4c2632a0be50ecd99b627f8dafaafed402f78588",
+    "fulfillments.csv": "e0d4b1d58efc05f6d5af300248ea71a3ca815e21595d8c6359f971ce9ee3e643",
+    "line_discount_allocations.csv": "190d7c6013bf91c2f89eb72af07c2a29a04f5011f788e90bc91fb8d923d5b2e2",
+    "line_items.csv": "ed60465ed657b0c4eaab62d2fe9a55a019f020bb68aaf428f3afbbd891e71fa9",
+    "line_tax_lines.csv": "85772feaaf922d7a83a20183103b49910a8199d2493712570454ccc6f991e6f1",
+    "order_tax_lines.csv": "986591c9424a79eeefca4c8c5af3be5c59ccfb2d5a9262b5660d9f9b7af4cb03",
+    "orders.csv": "41d8f46f9969a10154ace4e003975dbcd4e429650772ce769dbf8a4c4af2cbdc",
+    "refunds.csv": "80d95a97ff0a46ae5e6690c22280d755d8be9b25f8421a05a7aabbf531020928",
+    "shipping_lines.csv": "4c0e572eabdd2c52543c149a47c44aa74c95aed8f45d4e0cdea58be7b3a6ac41",
+    "transactions.csv": "03fc7d14a96621cd548d7af257ab44ed48e75a02d381395b385f24f07e355d27"
+   }
+  },
+  "t007_monthly_close": {
+   "question": "6e3734cff19dcf0a08e07fdf2b4511bc362518e9183182d984974a862c0256dd",
+   "key": "a12cb278bd661f6634b5b1af3396dc7a3cf0c90e03a131d66e1c79165ac4b638",
+   "pack": {
+    "README.md": "6fbf93d374f736c4038c75b7f10959616536363641b04bb6bf9a75291283d2a7",
+    "discount_applications.csv": "1d8697d95661b373ebf7ded43808f92d231b350ac27d8f290731c8cdb6a65dc3",
+    "fulfillments.csv": "faba6847087f278b7a26ac9acf5c77c20ea3093195635f39a3349cc41822a1f8",
+    "line_discount_allocations.csv": "2f20f622e3fa446b34ce138905918bceabab7c88eef93e125e3032f22fa8559c",
+    "line_items.csv": "7ad7b9c79dc4a1cc6b4f5e4846dc8d026566a3e64b08bc7dd8f493f5f986cac9",
+    "line_tax_lines.csv": "6e9a5be71500158fe3e993dc03e8742eb046f51cd3c2222b12f27943de07ac8d",
+    "order_tax_lines.csv": "709915c15645b2afcaff799d7ce3f6a9db1ba4f1cdb1d78837ad8e54592bb55d",
+    "orders.csv": "239143598f3bab9a9f9795f153135de63e18456ff8387e7888e9df0f2b26d8c6",
+    "refunds.csv": "5bf0def4f51ad079a345fe80d0a48f3c45f1d151d11fafbe15b189b4efe35b1d",
+    "shipping_lines.csv": "bdcabb255b76b146e3f749eb75a0ee345a262ce287851427f9248f7226adf8a4",
+    "transactions.csv": "458e6fb5f21affa7cfd1a30611c17416e2965d2bff03e165f5ee86ef7dc3b613"
+   }
+  },
+  "t007_refunds_scorecard": {
+   "question": "4acffd3572adebdb3ea29fb56b4093d6421ca8e82939d1aa7e05180daadcb7ee",
+   "key": "5c81707033b20c15227e7b5636a6c5ee25ae3e7211e9e649177b68f600828fd5",
+   "pack": {
+    "README.md": "606b7b151a99ae77a0a9fad018a68fb25054ca2d7eba66f15eeef6f7a9aecc5d",
+    "discount_applications.csv": "1b49aaee61da7bf0c9a1b0874f9e333448821016220ae6bf855ca0af6343f4cf",
+    "fulfillments.csv": "bf407512c8979d1f42dbf913a3f4997215d192cb079e817e5eb70927f19136ce",
+    "line_discount_allocations.csv": "0ff799d9a36563a779ec7c422dde4536e9d3a877a16ae9d52d27d7c3565da91c",
+    "line_items.csv": "3984a9e02015985d4a995b0e88a63d3d4e5a58756df23c07fe2d5a12e532bfd8",
+    "line_tax_lines.csv": "257454a63179e7f70606f552fe3281d7408ce0c6b8123fdd135eb98af90afe5a",
+    "order_tax_lines.csv": "403275c71bf8404fe3ad2b88cdd44e7e04607bc425db93e1738e10fa47060c4e",
+    "orders.csv": "702aec585c37e9fecafc34962a5f8a7a032675fce7fc5a4ecfb3e1e44cccef56",
+    "refunds.csv": "5adac7fb5e18d050f3bd3bac5a59935e46b0c6f64dd6f40ee9b270a66afc1085",
+    "shipping_lines.csv": "97d4093ce6e182e0dc99fcdf5fc038f74040b1b389e6513c51a40aac576789d9",
+    "transactions.csv": "37b94c138867d669fe3ae11c625eb9c7bbe354a86ebc71d951a6a4694b11a73b"
+   }
+  },
+  "t007_sales_tax": {
+   "question": "52eb396da38570dee0f6850d1e215094b54b6ff73655c9d6cf98966a32a56b34",
+   "key": "9ee92217659e0092c449966454dd3176320ba4d5d2897dde70a9912086e97167",
+   "pack": {
+    "README.md": "67d85088a657d913931a91405bb6dc2b971df26443ee2ca8f11f7fd5397de29a",
+    "discount_applications.csv": "5cf4696f897502edc86d485676948f4f0181ccd3a0539370dea209c8bb502a60",
+    "fulfillments.csv": "d61d637fc17988ad1cc62de4771770466423a26fa6e1eb69f11bc3b307c794b7",
+    "line_discount_allocations.csv": "8bf88401d4513bb6519b4e07f2c4e16cc788538946aee1182519eedcb4249b22",
+    "line_items.csv": "8d81bd6275e27b3eece9a6779a175c3bcde561c8f09dba414d79f5aecc5cea70",
+    "line_tax_lines.csv": "af25ca41bc0b7d7a4359b125e3d41a1905bd9d035ac589ed6b13f4eed5aa325a",
+    "order_tax_lines.csv": "309b2bf4338584a99df577b0303880421569cb354c75c95b4fccb0a2838990df",
+    "orders.csv": "0e2578f4d1cc2978590df6e2c56c31cc46d8859726318606d05b7ce1df6a9e20",
+    "refunds.csv": "7d061af77a11083223a9a748b9fe6b120a69b3adb07289056c46bc47a8a93b89",
+    "shipping_lines.csv": "35504e66f051618783a14e2a36b23206e4eff420a08af701ca81f803f1ff6abb",
+    "transactions.csv": "c29d0e062d0cb9b9db898117679ef49bc54e13c66fdb37ad8849ecbd0e0c6965"
+   }
+  },
+  "t007_ship_speed": {
+   "question": "66e0c7b16078cb1660705559c04887a23dde8f28823960fbf69d0e51df8fc21c",
+   "key": "ea29fbd5349ef543062cb5acfad168e66f54337ecb1c5c63a1b735b01bdede09",
+   "pack": {
+    "README.md": "cf50f2de72511c144fce10e40cf57dc72705e47ee768677febe9186808806bb1",
+    "discount_applications.csv": "9e610e6e1bc81ba1f8c08da5012c4ff8b8244888d0c7e7f6e5e64432e951d128",
+    "fulfillments.csv": "6a706802cb36d3f56c73a13618864ff3ef4c47a3847bf5c84413ee133df40577",
+    "line_discount_allocations.csv": "88f123ce44b6c4fd4a7608d70a8a229519811cd78be25b2a81c1031fca04aa15",
+    "line_items.csv": "a5fc2877d95a49fe97443e87577a439f9699ec41cb300bc8e3c40ca2e61cd9be",
+    "line_tax_lines.csv": "fb261231796185db2fe8d75cbcdfe2617c23585623e891457659975a3a36544d",
+    "order_tax_lines.csv": "98900e5945480b5c3c6615849295d3bdb87f6ca546dcf86d6f5e9cf7fca407ca",
+    "orders.csv": "1c52159c1bea4d6ea00e803118f0685fc839974c804252d9498911544a53d69f",
+    "refunds.csv": "5d08315f9cc22d1e60884dcf16f18540f0c710641a695f95242004bbf3482600",
+    "shipping_lines.csv": "4fdd8701c992f5b553a61b1e322475b5ceb742690b63805bc2999bcab5cf090e",
+    "transactions.csv": "c913a15054e5895d0036f8122d5ae8e25b43035c9c787682725b335090c7e341"
+   }
+  },
+  "t008_refunds_scorecard": {
+   "question": "3805a2177e929c6bd40d61a61251220b7dc4d5797b4edf7239d837910f37c8fa",
+   "key": "567a117a2d81a3f29c85e9e7ef66104430a59d68e333d2e64c6b5228703d61e3",
+   "pack": {
+    "README.md": "9086fe38239840eda731fd98207867b7cc09241acb288d267819157cc7067017",
+    "discount_applications.csv": "6f4ab53d34f978a0b359df72612cecbe7143abc100502d0bf9603e8fadac8164",
+    "fulfillments.csv": "7a078966fb429d9c31a8710ea474644d4545b365ef7c294489af40b77e06d019",
+    "line_discount_allocations.csv": "88545eaee8c6f8774fd9377096aaaad8f7f876c80ddba2963e7192adfcc3cb42",
+    "line_items.csv": "aea240cba3e3a1d575c7483e50f585c7f0457f9be292083e935c7a6f6f19cd27",
+    "line_tax_lines.csv": "35c901e1c430e5dddc2a16dc63a023b42795d989398a47cbf29fc9ee1fece79a",
+    "order_tax_lines.csv": "6dd65e41dd985893938de49859f1012aee8af77ced093dbd1a1652398bf1e551",
+    "orders.csv": "9d220507f10666905bdd9d2931159c2f62eb4b265130704a5155a87d1d77de4e",
+    "refunds.csv": "c09bb08fd1b1a261b1245390565e3e7a5ad33796f21b6ddf2cb96e6f3947e316",
+    "shipping_lines.csv": "e8695a411da15399b0bd319f4e3c75b769542890ed22377d8412d19f6ed08e06",
+    "transactions.csv": "f9ecca73a6971bab96ea80cd23ba3fa695f7303befa0f0ae81d3e89932177575"
+   }
+  },
+  "t008_ship_speed": {
+   "question": "561f70fbb5db4b6922d79d8d0bc19a4873a4ac274f0007571f6eda63eddc422c",
+   "key": "bd4ef7e77b4c6e21c924c57d22a3c0111d286f64a84fb3366b692152ec75b1f7",
+   "pack": {
+    "README.md": "970d07693741dfb1c83ee42dee3afc4bd73bdeb7818872832942b3a4ad4ce7a3",
+    "discount_applications.csv": "511d5e00ae271d81e8d26821111f994e263cb952ab9df1ee055db8f7def480ea",
+    "fulfillments.csv": "e81f89f5a5b25ac2bdeb2f0e6a5ba476b964a9a2f8789932cd656ac245b8ce0a",
+    "line_discount_allocations.csv": "1c22e79b53acc23708010ec7d3c8b54facb3651dcd3cf5b9a634e87cc839fff0",
+    "line_items.csv": "402b87991767fc32428043a67ccc38366cc9c8083f794e04b0c406722e5a026b",
+    "line_tax_lines.csv": "dd056f8d560fa95740fc5edaf8eded59fc7b4366d82f552430adb6073cc22e18",
+    "order_tax_lines.csv": "8a941bdfa78c82b0dad0c2e6227a3c13a3bfe5b3327c021c0de96141f3295cf9",
+    "orders.csv": "3c23e3c2064b59afda204790238622115cba2d4f867a185055b10495d2c9862e",
+    "refunds.csv": "61c6b6f540f1b1b9591f412f9a82f6ac34963baa77580e199325e1c8a5c871fa",
+    "shipping_lines.csv": "120d9570d0406379000e1f08c2aeeb9e703e33704c79d719568c470803aa60d7",
+    "transactions.csv": "3ecd44eb23f6dae60aeba88436f071e071d10cfc455052bc8dfd77135ad6c925"
+   }
+  },
+  "t008_welcome_codes": {
+   "question": "2a20a303dd42e56a794ff1b64af08290c1f0211995d777e917e3d99b43411e84",
+   "key": "325c70987b49d8dd18ee92fa5839b66b6871f5185396e48f0ef5b4f6825c98a2",
+   "pack": {
+    "README.md": "a1b1ebac92bafeee7988cfc6bfa2d2e0e238dd128f365d6b9878e11f492d4e72",
+    "discount_applications.csv": "eaf482c6813b44e25f08d5d19570608e442a8c67bc3999e57911dae8764caf61",
+    "fulfillments.csv": "e7171b525b243beb4bf7e37686be70fce21f6aebc6094671fc5b3479fee39887",
+    "line_discount_allocations.csv": "6e0ab22dee7c23bba481c7eb99246c8e6eedac1d662d3b22c483f79afa2a6024",
+    "line_items.csv": "cb65238453b90d0e3da4663f5942e83c35628f7ee37abad9641634702d1ebc06",
+    "line_tax_lines.csv": "b098bda59a375fd21f41b2c4675529e4da2c31c9945af0d7b04dd3707252eb42",
+    "order_tax_lines.csv": "87ca2736077289a1b053e11c06e4d398b2fb70fe7a74ce6c1e42244a8dbc31bd",
+    "orders.csv": "f735a1c2994f09658d17922c68a989876162c488674bfc0b3495b895c9e4e173",
+    "refunds.csv": "25a128c1fdeaf1908eea8d305219848271a3f6b5c7f0e2513dafda9ce8002458",
+    "shipping_lines.csv": "9bd68f11857d9fa953122c347221ebfb196977c5c85e300d48ec55a5fd234077",
+    "transactions.csv": "a5ee340f1ec2f44ae54eb470ed8ada80d0923d8cdba1f55514709fb9159b732c"
+   }
+  },
+  "t009_monthly_close": {
+   "question": "6b9cf7927dd56b4b6237e4ba192b877a94d6c6d64a36f8a9c0915b9d0f0f2a29",
+   "key": "ee826a4fdc169e6ddf80580999b804f64643464303d68949c5863146d9af0952",
+   "pack": {
+    "README.md": "a12ac29a5ca95cd3e1510cf50b80025be066065a74eb66cf6583fd364319c705",
+    "discount_applications.csv": "8290fba97ac122a0ef59ca9903515585713a32ae2441e00e3f8b0866149f0622",
+    "fulfillments.csv": "b8ed72a3dd6edab5e6b8122beca0857cb1a760400a05c26a67b42cbca99059f1",
+    "line_discount_allocations.csv": "2276ef9037cc69591911bc918fbb45cc824c9a50a6433290f95a94775b5662eb",
+    "line_items.csv": "c7c18805d0e3db5253ca98d4014d416efd8861a6862b71c992331cc3976eb7a6",
+    "line_tax_lines.csv": "4fb0f183eca2e67cd39cff5bf9db27cf6e12eb7ae3b818611b41890c635a12c9",
+    "order_tax_lines.csv": "5b8c72ae337adde44becf64e7f61064d2eaad3fd0637b0c6b803e29c41f29927",
+    "orders.csv": "e09f4e547c547ab6f9aaf9675915f88c958387233e5ada0c1b349bc1a2fcf3aa",
+    "refunds.csv": "14644036a91440e79fb53a0087929f130ec3bc9c7c8f5507ce7aa196b4c34fe4",
+    "shipping_lines.csv": "6a4a8e007ea0dc7fa75d3170652b370434fb9468463127cbe67a1b01460bbd4b",
+    "transactions.csv": "95c93b2c8375679305e55f205b61c15686b924909d0c1fee5f639512bb398f5e"
+   }
+  },
+  "t009_ship_speed": {
+   "question": "0097a8d3c9104d348744526426a1690fa7467a9d69d53ddcf640874df908b93c",
+   "key": "b6b7868da72efe0b9305f1b2474762f6a2887916c2e1a20950d23a139d725183",
+   "pack": {
+    "README.md": "c39e5454a2f0ab4fd84de63be673fa9d84c97e5b17da3e24f99f05a9e902e447",
+    "discount_applications.csv": "381a797cc72e996198a5e833fea90140079aa7df02c419c2e3775694b4c2c177",
+    "fulfillments.csv": "87c08b0e8350876fcf27417b837a22205bdeba426d9c1be28018468d418c481b",
+    "line_discount_allocations.csv": "4a0c50fd22c767d024b0db78fe37c33205b81365ddd0579e904fcb6862a2a5f5",
+    "line_items.csv": "d1486ae239074fc1e54769de4ea23778b0e0940ad5803dc74b4c7e2df9d69910",
+    "line_tax_lines.csv": "1fcac4f0d371454719c0cd0fec5e64d2303d9bc1a47c56bb1e797e959c814720",
+    "order_tax_lines.csv": "d61447d189651985760a714f663ee9df51de34fb163d57240bef9fb2e2f507a9",
+    "orders.csv": "26db5a210a2006dd42ec3512e7eae29364d1f79861d166f12e8e4e287c339161",
+    "refunds.csv": "c3a19f230d87d8049045281e9df2600e3dba35e53235f61e044b9a256070bcd5",
+    "shipping_lines.csv": "974c0edd59fe38823bb81f4e8c3d8d5776076f0312319907d21b3beeb1f56b32",
+    "transactions.csv": "aee3c7d69933efda506fd2537b3c3a40af47f6500ae30776c283880b3a552940"
+   }
+  },
+  "t009_welcome_codes": {
+   "question": "eabdd1254d9ff33a0095719d81857d5232184e3e72044e78a4773d6300bb4753",
+   "key": "cf6322e79a3bae4806d1a6cbdba046fbeab78eec9ae10b705ba532f784a595c1",
+   "pack": {
+    "README.md": "e6c4852766b205aab61c8bb13f69eaeda298f8a34a860f0a127cb62535de33ff",
+    "discount_applications.csv": "145c4f795186f2b58f3096a66f1d4d93408eeae6ec40272b4cc7f07949ce9904",
+    "fulfillments.csv": "102bb0c84813efe6781b561b872993836d5c31858baaa17cb568a863e97fa211",
+    "line_discount_allocations.csv": "c596a9b3826ce35bfe11b7e4c1af04361d3b1ef3e683e452d75c2399b072d667",
+    "line_items.csv": "83788057ebacd7c080582328043c970be915336b15e0da7191e53e04693fba0c",
+    "line_tax_lines.csv": "aa975479d3277cc9f7287ec503667c72bd4ff90fb346743028d261a0175d08a8",
+    "order_tax_lines.csv": "e70025c7b63c9a84344b30147b7091e6e802b206ec73ea2771f313a668dcf35c",
+    "orders.csv": "f78a77bcd1b21a96200cf220015a9f48095b5ff1a21335f4d8937afd8b27d143",
+    "refunds.csv": "8b61ed1e7849f9ec93b7896420d6593a69c0bd1c22bd0519e763607094831952",
+    "shipping_lines.csv": "cfff1483bf6878016ea990eebd158992b67b6b484b824fe7c0230b502ec2bb13",
+    "transactions.csv": "2a976cae77c67b57463899101866f9d5dbf429c967a8da0c9123ca3b29e0cd13"
+   }
+  },
+  "t010_monthly_close": {
+   "question": "ba4dca4bbccf87e5719eb0ca056fe089dbc9fb9f32b6409bc83ab3f7ec837b2b",
+   "key": "d1063f7d81004350d69acf74901cd372cb95b90d712dc3102a727c9001564044",
+   "pack": {
+    "README.md": "5d957465d1a4b929677bdf969ae9176fb00394424f8f79bb6ab8f708f523064a",
+    "discount_applications.csv": "53dcfa7e2ad054741a0e37b18ea9780578b72cd4f2b0ded0bbc064f068afc425",
+    "fulfillments.csv": "7764bf75fdf80c2fa7bc1247f4089e44b14da2813df48ff72bb9379b7405a74b",
+    "line_discount_allocations.csv": "027127b570b2f5ec5768771a5ec90cdffd430cf2c491d46683f929d9eeb72b21",
+    "line_items.csv": "0d29de23c9b0ce2d80ad67954c6e952201f8ab08abd37dec1e75ed1ddc3b5871",
+    "line_tax_lines.csv": "07588e126995ff69c03a3e93328b0a1aa67e90eeef965a5e9f80dd36ad2b668e",
+    "order_tax_lines.csv": "7bdd2a8c15b4ea70f3b1e943260aac99172990690172f1ccc8197550c5cd42e0",
+    "orders.csv": "a290162c78f000fad9753cb63b4f659227b287d3762dad0fff74db8e103d47ab",
+    "refunds.csv": "628a5a8f3f4a0d584cd8ccd6a518d6207b34e4a5f640ccabade12619f12df710",
+    "shipping_lines.csv": "0047047cb8fbc4fcda78c0c30e15a8cf6b8c5d02808b3d099e8af4b6d45cc83a",
+    "transactions.csv": "dcec79c48020609153cbd21a181b28762916e7ae2546fbfcf954decb5e2e26fc"
+   }
+  },
+  "t010_ship_speed": {
+   "question": "547d0cc1fe907aa074f4d7c40cb6febc5d2eb0a3f53f4b1abbd2f568f2d83d0d",
+   "key": "4db7d7410175a675efaea7d1d842e57eca0d279ce4e61999695f7a8b7988d5fb",
+   "pack": {
+    "README.md": "ba10efb23cfa358d68940bb0873e0d7f0f6f9013ed4d20af8773d76f687e1d9b",
+    "discount_applications.csv": "862886f119b90c4db269e3c13cc8fa12e18faab063d60f3ab8e8fa033293477f",
+    "fulfillments.csv": "057cbf0411e0cdfdc63c2c05a36a4c5e63ed0a693fe106da1c30b12aee085097",
+    "line_discount_allocations.csv": "9a64db16514ce04ef395ab03b4445d892557d7d7e3d0334db1238d670c822927",
+    "line_items.csv": "57678ef7baef85c1131087f5329cfdada1ace11ec5adb62a772e287166429a81",
+    "line_tax_lines.csv": "b36fc35a6befc2154b526e99b6bbe4720119b380321f0c2220a9f2e2312a2ab1",
+    "order_tax_lines.csv": "ada95749566cbb37b187bbeca13ba0ecd2503ba3bcd2f16d16c712117c49065a",
+    "orders.csv": "d41f78a84d3366c6f68e6b64c875c6d3ffcd0e93bed52dd98fc6d27502ddd093",
+    "refunds.csv": "d2d731718a7a1b794bbc7c3fba5c48d6af24c14ef102643eb19458a302622e5e",
+    "shipping_lines.csv": "26f673841f18af80be0fdfb1bf12053fdf24209ea069b896cff2ebf958a3cbbe",
+    "transactions.csv": "02ee7a81dbaecafc8127df91f6cef686ba5522737115da6ad5821e61ac7f6119"
+   }
+  },
+  "t011_monthly_close": {
+   "question": "165b6519e6e168191a954923e11f0b9745af5a1b2c1a427c6f37ca06b1fbe679",
+   "key": "bba25a3b508850406dddcf90594980069bbe7e91b167060e9913a6d04c3d9063",
+   "pack": {
+    "README.md": "c1be274db36fcc2b9efd4ddc92e07a79189add51d42415da96c100382b8b947e",
+    "discount_applications.csv": "0523807f5625ef8a517624c20b7d7443ad57af566895f04e97ebaaa22f4e7778",
+    "fulfillments.csv": "ed5779121c4cb7d08e8ac5ff4341bb2dbed1cec10b6ec93e15805f17d3562ab0",
+    "line_discount_allocations.csv": "ae7a807ba236ebd79519793aca191b24b84f057dab1cf2137f4bbee49dca62b9",
+    "line_items.csv": "261b1ca4dc319aa6ada7a0f5702eebc4d55ccf8c8ca54d7d73694a60482f7b91",
+    "line_tax_lines.csv": "5d4183548d0309ed9a6695aec58bcd1d3eae95afd81878ba97bf64e788769a36",
+    "order_tax_lines.csv": "4d53a5e719cdd11fd04b42ccdf60b468c2e5f593e2ff089d6db424f6b33f99c3",
+    "orders.csv": "45ae309e5043c8dcf9434713e69404ab32616a4147112bf1198f1c2f9a816bf9",
+    "refunds.csv": "b8b94c25a94731f2b35da935915401fdc58c244754eae39257775e6892f5e56d",
+    "shipping_lines.csv": "0bcd482b72fd6fd74bf68b92987c47e0a4b6be7aee7a95373e170d6802ee5409",
+    "transactions.csv": "4889eb3fdce2e9cc5895fca7f29c1f01cbbe5ba7e64dbf9a9451ef6716d4416a"
+   }
+  },
+  "t011_new_vs_returning": {
+   "question": "8727f56cdf0affd707cb6c47ea4de08fde7583f397baa773e04d7556ef90b66c",
+   "key": "cac37d27eb7a8c3723ec8262f38c88add22747497c25af5370c84c46adf72897",
+   "pack": {
+    "README.md": "4e619e60eebad74402fdc9aaedefd326ecb43873babe26b2c4e79b4a7103664d",
+    "discount_applications.csv": "a8bc08f1c21d0847c34428ae32c2e414cc96e8305dbc12210217db5360a9412b",
+    "fulfillments.csv": "1a1107575710dc1e5dff119b76b3a5be58e2cb6309c872e54bfc00cdbd0e0ef1",
+    "line_discount_allocations.csv": "9842533a9e089b460d25335af67a8e9f1c01e30ad29e392c909df91cf412fe9d",
+    "line_items.csv": "23094d2a522382956e0095a7246120749ba5204eb819bdc38037ad6db8f27a52",
+    "line_tax_lines.csv": "8db051ff9e8443a89236b36573b08aa216fb24eb3701cae1e936c1fc84b8cc3d",
+    "order_tax_lines.csv": "7359c2d725ef425e22f0038fe26f623688274bbbe90a81465c91e0923e5298a4",
+    "orders.csv": "f002e8d7e626dc26789faaae54dbd57e1bdd8390a9a4ccbc1440c43fa8dd1248",
+    "refunds.csv": "8819870719cacae3df82ce8cbc93a70f40adb5488de89783733151be6400edb2",
+    "shipping_lines.csv": "11ab0b4b21539d4cdd1a12cc4b7e2668bd78db152f3fd74b6efccfb683139b58",
+    "transactions.csv": "5d04aa7f10c198399274270742163d0d995be64d45a802814a4c03f355db7d3f"
+   }
+  },
+  "t011_welcome_codes": {
+   "question": "3178ed2cecd24fe6ba280f30c43045b22438d8e7f703acb2bb6e536260e88730",
+   "key": "8f80cd3506d3a1a9c59b5efc1f2f99a362bed34f209c8deb2fee4d8366106db1",
+   "pack": {
+    "README.md": "ea73acbfcceb3a24e1f9642b0cb85f3d78fcf451f12f07b9bd8e6d1840df315e",
+    "discount_applications.csv": "ecca08c9f344c9b4181a8f066ea2c194c4ff12fe6c121b158e2377c66a64e5ea",
+    "fulfillments.csv": "f53fad0b3dbc5cda50cd1596c6e1fde391dbdb0b02aecf6ca53785599208854f",
+    "line_discount_allocations.csv": "ded2fe1fffd311219fb3de2da0b82cc5e633a41931f67c9e6a9d7cb56e248404",
+    "line_items.csv": "f7e1cd171c4cf93f7491317ad95d54d1878a7e24fa81e0dcf5c32804c1fa1fcd",
+    "line_tax_lines.csv": "5ecea4c33df41822e524f900e780431aa642188fd05e206b7d73fb2fd794489c",
+    "order_tax_lines.csv": "eb466bf5956d8b46233547480c1dbd1316fad18479f3445388054c0f7d8b3d00",
+    "orders.csv": "f5ed7830d61b458e45ab92163f164cc3dea753de6f488f27cf7b89bd2ac3dedf",
+    "refunds.csv": "794258b721c57d9dd0ae5bd3ea5e535248bfb1091e25d3556bffd87ec9671ba9",
+    "shipping_lines.csv": "0047b9a077af41cd2e1faf0b5b5465989669a197679ef22d473f4413f01ba955",
+    "transactions.csv": "02625108155afd62c1648f3b04802e67c6bc1fac145f19230f6a9165b311cb9b"
+   }
+  },
+  "t012_new_vs_returning": {
+   "question": "d77ed73ecdc51d17a0315b5af875aad4ff6d5ba593748628e758011caa89f6c0",
+   "key": "c6cfbfe64f01f9e83c8f3dbcfd75ceb1d3c21adac1889896b40a44c11ae30f0a",
+   "pack": {
+    "README.md": "a8d5cbc8847152cfa6203d51eaf71f2f0b1c38ba56986f8c79417065a056a18f",
+    "discount_applications.csv": "9a89b3c656e974022b8b783460b9588e426cfe62037886911691a51bdf19026b",
+    "fulfillments.csv": "ca573b1db3695a7d680ba590a71156fc5c203eac2308b2cece2f250e43f41385",
+    "line_discount_allocations.csv": "a6012f4f2d058fd0cdfdbe3c84b78302290d971892f845f13be8b556dfd09e11",
+    "line_items.csv": "4cd033439b991f0431d5169f991f3c091bbfc4f7b1b68efa1ba1949241495a69",
+    "line_tax_lines.csv": "a4e3474bf9e331c625b13d766d25ca6e5123d3f8ab42ec744122f808df2125d4",
+    "order_tax_lines.csv": "a9b4769537ba281789100efbff6891e8710d00e9b91896966751f6a4f1285ba0",
+    "orders.csv": "2106a8c33abc9a1327983678137b9784f9a5a855e83941ac8b02ad811cfbc2b5",
+    "refunds.csv": "738d825eade3fcaba1e39fd40e891cdb3546d998e80a9f85bd198d24b58a1873",
+    "shipping_lines.csv": "f55d93d9cd643fe405ff50888a4b6bfb924116d846d067561e8055ff725648af",
+    "transactions.csv": "ed695fc5a6de32b94e1a74c0424773bdfc3385845cbdf75ee6bfab114a2cfe00"
+   }
+  },
+  "t012_welcome_codes": {
+   "question": "b80b5b7e90b6a4c80f67a646a0057de1c80abe7b27b78ad301f1e2a10779b6f0",
+   "key": "627084413b47518900723208bee4157c243ad1b9f51929942ce098ab11e98974",
+   "pack": {
+    "README.md": "c06ff3dcddc4488b1562c4635c9eca28d65992b490fdeb29cada2ee607eaaa9f",
+    "discount_applications.csv": "48554af0ae8c4364e249e1c9a4ef520bd9a56151ba5e073c151f9cce239bdcbc",
+    "fulfillments.csv": "5027ef74b312c26a1b892ba3222e16bc6f61b4d55a3f152905c6be1fad51d971",
+    "line_discount_allocations.csv": "10e59c7ce2f0b1df7a69e8013d530b576644744cb6f77ac9eefdc7b423f3162f",
+    "line_items.csv": "813e20218feb90c41583ed57bee00ad8208471763ec9f0e54619802d844247f6",
+    "line_tax_lines.csv": "2caaa98076cfa7ba35bad4d173d1d50a0e87b7acec18319c6c75c54a6b939b74",
+    "order_tax_lines.csv": "570188b977d304c9c1caeff728746cee8429075049d012030bcb5ba002f61343",
+    "orders.csv": "45c2e76c2d7c054f440543f89f41c055e0bf0f092e8bf5888e3adf3a7a3071e5",
+    "refunds.csv": "75d06a7d845959ba391ba65cd2c04289f42a4cd3ee73685aa655c9f50dbc3d40",
+    "shipping_lines.csv": "30654d921dbcc36d0c982cdc5fd4bcabdb71cea5d1599ca616d0b341661394bd",
+    "transactions.csv": "22ee5352d079eaadf15d5e1adc6eb3ae86bfb36c8208a87ad2139bfae27a28a5"
+   }
+  },
+  "t013_welcome_codes": {
+   "question": "9bd1e3889369884cef318d7632ad6aa38c73433e77a856ce5f9b8ca177c80522",
+   "key": "4cec4401dc1c9aa2d9ad93e74d105bb404c37ab24f935911de2b3d1cccd679cb",
+   "pack": {
+    "README.md": "3fb6a522ffd8729f12fcd53b8fdc55ad80c4e8287dd27d15ae59a4bc495282dc",
+    "discount_applications.csv": "39ab28d8fb9af7c6e3ffedda636c4f914db5f2f829dafb6a4b99c4446cde418c",
+    "fulfillments.csv": "0885daeaf037f832e31df6ee023500f1a2ed4514fe7636d891540e1d07615670",
+    "line_discount_allocations.csv": "9abf1d74159886c77d5e8443e9eb9d2ffc9c72c12dfd16480b59185a7311902b",
+    "line_items.csv": "362784dad845f11cc9d6fd336af1f85e137ea5648cd7fef7d161856e7e1d541c",
+    "line_tax_lines.csv": "888259305129d94222a90026433dcbf54dbec7bba4d143370d54abb34dfada0d",
+    "order_tax_lines.csv": "44b4f935ed213595c53dae927c627bc9965db5c1a8550ba5a6deae48d19bdec5",
+    "orders.csv": "f377cfb052b65d693632bbb5e5d2a0e5d731c6161bc0918952211ecddb8e223a",
+    "refunds.csv": "1434aef20d9d731e9cd698057903a82d90d1324f4bc8f03380faa1586835ccf3",
+    "shipping_lines.csv": "15181b272cb4f04398e8df4dabcc363a7a6eb8b11501b73b58167a38885fec16",
+    "transactions.csv": "f5726e47e20033425b4f2347365562b72fd857bff8553aa10d3a849374412b33"
+   }
+  },
+  "t014_monthly_close": {
+   "question": "2a81bf61cf2c4bcca296307a70a832ebebb4aa564ec8e69a23a6aa23ca21d441",
+   "key": "013a0cc025e16dc0f4db5b3c25f6baed63251e42040a295415d0bf155c99f97f",
+   "pack": {
+    "README.md": "148cdd97699e50c2f2ca6676b62b513c3a56a1d2b6037ced5055686aeaf3e923",
+    "discount_applications.csv": "80cd1df03ff8860615fbc8e492e49d6fa0f42776e3c2113a21f17cd66889807f",
+    "fulfillments.csv": "4e694161dbc8c6e1727b0a3be2188e05203d53c61d75e75f64b9476d9751b43e",
+    "line_discount_allocations.csv": "9b981bb088369cd969e4fcb0d48cf9a30c56e3cb233d8c144db07692e421acf1",
+    "line_items.csv": "17067a94db20849bae7532cfcbc5759558760b78f183db655a7d2881bd77becf",
+    "line_tax_lines.csv": "cb9f498a8bb947bec2522021ff6969f6c8f4c64405537125e26a2c6a678e816f",
+    "order_tax_lines.csv": "972d78f77808ee3bfa6c5ba89979005171df90a7fd0f26d3a5ee58382e8d2758",
+    "orders.csv": "f4a5b8be51ec41686078649989814e61c6d84ee0b1c6558346e68425a0129d43",
+    "refunds.csv": "3ce8d4a593637e56bdfd485fc06a71a1e09e01c82fd229c616d5d2e66463e224",
+    "shipping_lines.csv": "c08ee197e154204afa20970c587435f99408eda49ceb0e7a17c104440e599d04",
+    "transactions.csv": "13108c90ed4f692d3955fa74a967c808b96237fb648dcf74abba0424927b415b"
+   }
+  },
+  "t014_welcome_codes": {
+   "question": "83c0328bf443e9f62b332c02b8d5b8646cb384507c168ff9ceb5f4c02f9b4d80",
+   "key": "025b407b918b0733b237f8d407f48574413cac5dda76c4798cf7e38fad6eb354",
+   "pack": {
+    "README.md": "6dace6bf379e90de5a511adde9cb44765bdf372fe607a99efbf2f5bedbb08fab",
+    "discount_applications.csv": "e29e1caa3316df967c06ede7ecd58538af6b68fec685dc0add6b0656699c9518",
+    "fulfillments.csv": "e66466feda5128da8e135ff3b7c66e53eb67d8f55a1a3d9a442dc8f854786917",
+    "line_discount_allocations.csv": "847292134ed830f5d4f79d23335ebba612336f2de36f21a8ead178fc1ec14c4f",
+    "line_items.csv": "07311551489bfb82beeb3487693b33194b5570657bbad53da5c16155b4d6618f",
+    "line_tax_lines.csv": "f8038dfb87ccfc5c38c45f12913cd569433a43031bd7bc6dbc9af08f0ffa29dc",
+    "order_tax_lines.csv": "108a7ff6e434026a4540f74c4602332cca6e754e15adf6f759799e164df3945b",
+    "orders.csv": "302cd8b3767fc97681a9ef4bde7b002337aebd41fdad1ef235125b63871489db",
+    "refunds.csv": "40acb1bc4adbd6629ddcd3c774742f97134387087bd9997f63f48c5cf5bb69de",
+    "shipping_lines.csv": "1438d8e78ceee783879a957812a660f363ce67f2d17b1d82a7a1e3806794acda",
+    "transactions.csv": "4221aa90595eeb46f9e639dbc1adcb21606956c6ea7eaab3a0aa7baa5a682913"
+   }
+  },
+  "t015_new_vs_returning": {
+   "question": "b78ef188f3d0a9d94e602547a835adfe189d6f235059b990ea4d7eefaa60d4f5",
+   "key": "64305fbf7aa91644670d6f4d006cd4970b17aa4580a36853d6f4d297b21f44d4",
+   "pack": {
+    "README.md": "4a89bcab5ac8dbe87bab600edfe90de332d911f9387f9e2f1f45033e1411d4eb",
+    "discount_applications.csv": "48ed1681d7bf3bf92620e54d614b426488f6971015b900be5203b5aa9a0da538",
+    "fulfillments.csv": "438fee8ecccf4b3196d4f7ceff8bd51e1fd4f85e6ee3626dfe82cd7ddaa40696",
+    "line_discount_allocations.csv": "a1c65db88d08f157c83bb8c7484fd9787036e5503db3bfa74acf3640c3902a09",
+    "line_items.csv": "bc99047ce13c073b10e1d23fe08699e097cad3436e6dec8c9c0352674e51699e",
+    "line_tax_lines.csv": "37304f03c44eabd894f2d2ca296d9282c54ab4f7ce3b7352ab8fb70c86180cec",
+    "order_tax_lines.csv": "81738f20ea8c83db057bacc256a696ffd6d87673a6feb44e596d3c2a75b2dbe1",
+    "orders.csv": "5fc18f8c2eaab4c8ae3b22a6b66c2db8ce44484aa3f23b9c526abd1485b3f7ac",
+    "refunds.csv": "58e6f6ce468da12f394a5d99409b0cb6a4b5a8f1522c36affbd763cff98fd67a",
+    "shipping_lines.csv": "60f47b462819ad4a7110d12c50738560b19474922061f9722a0cec871cc00cb2",
+    "transactions.csv": "9c5109608ad5b47469a0efec3ac898972fd8ddc725e2fbe1e3617299d04264fc"
+   }
+  },
+  "t015_refunds_scorecard": {
+   "question": "542e2cdd4418b45f3d32c69c9674ff5937ca643f0ab23b44f8f42a5cc06dffcb",
+   "key": "62217d9823ed56abfe91281f80e635b6dc721b452d97cff96e28c237f6f87a05",
+   "pack": {
+    "README.md": "52beb569a356165bdbb37c0df21cfb90feb09adf79c7b87e7ec5d712aec7069a",
+    "discount_applications.csv": "0aa76dc5550460c08730f7acdfd30835a543342e2b15ce3967c2da20f7ddf115",
+    "fulfillments.csv": "00fe5147819ea6ec42ded04582a756a676b0cc5136417d72e0e9e08ee792963e",
+    "line_discount_allocations.csv": "9d236688d3cbb9e69c850c55d682c3a788d0f96e4b951f5cd392c7324d9fa2b7",
+    "line_items.csv": "3f5be39e14fc781741983667f0daa1d114f02e411726307932b4971325abdc08",
+    "line_tax_lines.csv": "bfafa5c5864ba3dd753f1b33515761e3848ae2b681b92befbcafc236de63f3e2",
+    "order_tax_lines.csv": "42240cd35aaafc42acc59b09ec25c0727cbd4edb2d77f23081196256e4a8d1cf",
+    "orders.csv": "314d84e4df195438a2cfae7afa609ee8c8cc3fb4345668bc1d32be17931ae97a",
+    "refunds.csv": "fb2915282af82f5751f1975b88c38123d4e63b8c7130c86ffce020fa0ec1b50d",
+    "shipping_lines.csv": "1cdeb05cdb0b16c9167d59c2ea24578c7dbcf153b97239eb6b15c229fdbd84eb",
+    "transactions.csv": "4b123f4aff035fb76bfbf7b7e8e42fbc20653ef6075dda2bf206f5d224bdfddb"
+   }
+  },
+  "t015_ship_speed": {
+   "question": "191f7f352b6f8981a82fca756d16367e530ea4cc27cf93848297f470470d197d",
+   "key": "44b9a8f0d6317ad14e85a179f5a01428cc9f508b43d9f130614750bf09885c38",
+   "pack": {
+    "README.md": "8c95cd0d61f0510438895d9eaa8bcc34afe1a16680d28326949d4e8e8a99b67a",
+    "discount_applications.csv": "f720190928d5732dc98778b27c00d9914baeed93f0dc91e47f6a6d3cf8257eef",
+    "fulfillments.csv": "1f971070c3526f01ec7ad63b495a4654ea3bf0a63f464968b373d24cc1e4dfc2",
+    "line_discount_allocations.csv": "65fafbc4f73c3423060ade84534425d8fc08ae2430bb4ad739a5f137a06626eb",
+    "line_items.csv": "da891f1bea41c780d4d2a13a100ae0da04fca9acbca97f19b7e40b8eb634de28",
+    "line_tax_lines.csv": "a670763d378c4d74399eefaf12f13bbe0114c2298dbd33be7f0d24ef06a980aa",
+    "order_tax_lines.csv": "128383e12b7628743d8699c83fa7119750c79c1d8c3dd20a25df9dbedfed620e",
+    "orders.csv": "04275d9534a8aae7096d556fbe03be8e8fd9bd5cffb490e40d60ba861b42213a",
+    "refunds.csv": "3dc57658546b2abf7e556f8ecd0d5f8480085511cbb3e2bbe4655fd838df7948",
+    "shipping_lines.csv": "2498ec30d61f852684b002329f911f2faaf463143da3ada3f302ba2bb1bc6e97",
+    "transactions.csv": "68d0717e825a1d5f364fb8d3b863cf116af1538ebf7ce8945b380c70099fcfa3"
+   }
+  },
+  "t017_sales_tax": {
+   "question": "0d5e71c4c73c24c7468b019a47b1535e3f3d31b0b68924fe0247caf1a14ba4b5",
+   "key": "73f576d0baa99cc3577825d4c860fb04d8bafbd1f69c9c2b3f07e3799124433c",
+   "pack": {
+    "README.md": "2019c250f9fc6821bf5c99fe385f6033e2efa3ec22b4e2e18518d73057bf34f6",
+    "discount_applications.csv": "f668207f702a6d8ccc8be648af9147b446edd13f9889d2b30e13deaba1fc2e75",
+    "fulfillments.csv": "ada2f8134cf99baa13a60a181bf2eb185aad3cd3d9355a9c2b4694e4a16f1eb6",
+    "line_discount_allocations.csv": "eaf8e3fca412e69363438f8776676df1e653086eb506c6a23e9741ef5a78ce31",
+    "line_items.csv": "c1aa0cf59c8e59db9c64353ec1db2dc97427868ca1c5422888bb90a99f25e668",
+    "line_tax_lines.csv": "0582c7856ee0b97c431c2a0e7754165d2a5c7698cb4c1727d1ea70f81052d93b",
+    "order_tax_lines.csv": "3b987c39eecc2b17f38fec680a75c0b30947a588758b48f97561810ba11d1ec9",
+    "orders.csv": "1a36f5825b06c40f6462f56e59e37d237cbbd8cd438cdfedf19bcca7ab704915",
+    "refunds.csv": "98acdda6c3d9feae9c9f6ba7b32ee8d18a950581fbd79e5a1457115e6b6ec7d0",
+    "shipping_lines.csv": "2275cf615da37fd99af294a2a8bcfb6d21241ebfe389743c523da5be5968aab5",
+    "transactions.csv": "1cfbdb701ed51d9bb4d16f07ff2e6aa3b57fa9f3f019222bd9b88cac25c8be3c"
+   }
+  },
+  "t017_welcome_codes": {
+   "question": "81c95930a21a2039f5c572f3ab7005f205473f7fdf5596a86d7afbf422a5877f",
+   "key": "d247a7fdd412f858522e23c7db8065d0ef87dedd8b6fef3320e65e7cbdefd284",
+   "pack": {
+    "README.md": "75419b15ceac51c8d5d28290ce87c8d6252f23e5159550e127ce43839cebad7d",
+    "discount_applications.csv": "941878a5430ce48b1f1164073c73648949f1b06d1e5f17da588f33c58b924a4d",
+    "fulfillments.csv": "b0efa26218023050c311d70e638281fa08a54b546feaf14ea4867284a50175f4",
+    "line_discount_allocations.csv": "a2fbbe5b125710a584e76a7e2ee02404c2c26b85f06ccd7a2008c0101fe46d58",
+    "line_items.csv": "f64423311ec93e3bcdf8f9885801c29883192c5da56e3244088e8510b2b9fc67",
+    "line_tax_lines.csv": "24dc1d213eac5ebb37ee79c5a099d469b7b0909c57c39d3de1529ac066f26698",
+    "order_tax_lines.csv": "e8a841dd0f6220e4608985bb9220d3c1de55e47b1f9f8b4855a7524c59125da7",
+    "orders.csv": "88d20fe9f22881ff52d3b5a9b3dd036a820e77ddefa044a45aac81f470455e86",
+    "refunds.csv": "579de46936c9740c679fe0c1bb05bb0c342707db5a3113e2e3e8f28cd0b033fe",
+    "shipping_lines.csv": "cdffcac51546362ca68984750c2169c5bb416520e696d4672fb349e2543874d4",
+    "transactions.csv": "5ab7023a294d59b9c3bfbcb745aa56131283ccd4c93b486f54b51b0acaef6a4a"
+   }
+  },
+  "t018_ship_speed": {
+   "question": "52feefce0d7d59795c189a05ff53ff51b2c26c63be5424279b68420a6e65ebfd",
+   "key": "dd86ea810e35312e455ea017f5fcb822cac71f46b83ab2168ce697723f341664",
+   "pack": {
+    "README.md": "74c6499493ccb85bea697a3ce84d9881260f4bf4e3bd5adc2b82fedde6b5198d",
+    "discount_applications.csv": "b1a2f0fea0557be58e5b68a40334a4cd5b52e9ccf5d580495c9996e6ce30f5da",
+    "fulfillments.csv": "ea0bfa6f0a7cbb3046520a7cb7aab3921218bcc64c996092d635f6a708b89ba9",
+    "line_discount_allocations.csv": "6dbc3dc5e02d8107632167419eb70e5a8b5d6e78ea013e7b0208ad5a847a3a61",
+    "line_items.csv": "a51848a992abc6a50642891383c585419af9d25fd4d0f4496ca0b2694d1a77d2",
+    "line_tax_lines.csv": "6adfe5612b07a7b93928c88c996c933b16fa4b0e16fd5fd4b11543cc130eab29",
+    "order_tax_lines.csv": "a7e470176863420e5f5b89d1cc5ad2c78a9ac01e00ab8243a2637db65d4af35d",
+    "orders.csv": "7f7831d34c38b0207ec0cbae49afc79d2498becbe88e69d633a985f776be2ba5",
+    "refunds.csv": "2878e343ea7465d26613ba4ef452549cdc80893a2f751daa45221beffe06d268",
+    "shipping_lines.csv": "49ab6e907232db4600c52102c0e23eb0e6c3c0614247376ca610e401b32bb9a8",
+    "transactions.csv": "9dc373662cae4229553f283579a0902d7beb779c10f8da0c0a26196d9249c839"
+   }
+  },
+  "t019_monthly_close": {
+   "question": "6f167a9a4152f0010a35583c4b7e32f56ccf082266a48397384cb010a2bd6585",
+   "key": "946153be52ba467d1021b066cba2a6245f68555535c5f8ac75f036df2045128c",
+   "pack": {
+    "README.md": "293494914a2de24d9149f0d76f73f46ec930a89442a072d8bbfed8667cdc5939",
+    "discount_applications.csv": "92386e66cb200d011ec3c660525cee4a5de433cf36c7cc81665750e7c50391ad",
+    "fulfillments.csv": "3b97d02d37ab25e80552e03f61e8c6a3ecf75dba32657d1e46a31113dcbdeb6a",
+    "line_discount_allocations.csv": "6bfaa5d0883136dcfaf5b000b7cb3d1c3a104579858bdd647d3d5d52418b15e1",
+    "line_items.csv": "2df17972e0de53ce2792d5447a8b8775511225e1ca22988bf2d59674febad82a",
+    "line_tax_lines.csv": "1acd07a7c8ab5f3d9a75f69bc4deda397e45843c188a7e2761730ad7cd8e5469",
+    "order_tax_lines.csv": "cb9a7e51e9eb22d8f081baaeec8d7ad1150e28cfb5b45be8d0d640ab0249a6f2",
+    "orders.csv": "9a1f79854cae959e90c43ccf8b7fda70860bcfd773b9a7f5959e7c62c869d273",
+    "refunds.csv": "93a31749a786cf5cae4970660d538322f008c8965bab5360547eb4b53b065eb2",
+    "shipping_lines.csv": "30e3029d97b38cdfe1e4eaeb63f28e9f0e4b2c550d32d4732b757919a1364e3f",
+    "transactions.csv": "272d186f44d3a39736d74c84fde24c96d501dfe7464a36be80fd702c4ff45a98"
+   }
+  },
+  "t019_new_vs_returning": {
+   "question": "bcd7f349fb8d69177c7450147add0381f432c05d0a344a46cfc908db5dbcef78",
+   "key": "d55eb56884361f57d8cb1e57721ab6e55d822ce08c2f21ce460f7fd709c81a3b",
+   "pack": {
+    "README.md": "c445980d0220afce78b59754732eaa2b791e0888fc297f3ebe4b7bf8fdbdf1a1",
+    "discount_applications.csv": "246004d56a8bf921f9112182a70b2d2c44886d4f4d7a02add199bd4b2eb70d87",
+    "fulfillments.csv": "6621eda93b969f227791ea4dab7b5141aba764036c47367821db6c8800c70aa1",
+    "line_discount_allocations.csv": "d48d4ff398e98aa8eb8838dc97cb8dd8a44846e65f0da8331dcf944cc3f1eb20",
+    "line_items.csv": "11b6eb25014d9e2b688ce0f3e001f32e28e824373b3c866bec4f5b61790e4e12",
+    "line_tax_lines.csv": "5bb97efb436f1cf3bfd564de976ab64d312070ba65b3e70c8822748882d558c3",
+    "order_tax_lines.csv": "5b8737c3977e1970acab19f02c73796bb09b7747ec165c400dcc6bd4fc8772f5",
+    "orders.csv": "424b4abd16c76733c505a45d5cf6e9cffc1af02542a1f04b8c748047a086d202",
+    "refunds.csv": "894fd1b56f0942d10e7b0d4ecd677946f6ed9eaa5c7860ffd647dfbcd72a081d",
+    "shipping_lines.csv": "36f139d9b57111cc2ee569a5680f0f57b77ed2bebfe2e1f9f33f55f7f785ae69",
+    "transactions.csv": "85da4593b89e04c1dff5d9e4a8df65385072d8b2bd7eecbfca50c80551694500"
+   }
+  },
+  "t019_refunds_scorecard": {
+   "question": "c6adff96230125e7098ff24e0923bd4314c815f4af7398af3a5082e1575adb64",
+   "key": "32c6838f2605b44ae678fd91ff9b0dce027192c9d745c8cb599cf5a58ccde3cb",
+   "pack": {
+    "README.md": "28af9a1d224d2807ddd5caa5e5454137f3ed049946444c590a6a030abcfea362",
+    "discount_applications.csv": "975e6616a0b7ca3d44a87630e943d32a351a194189f8ffec4846f68fe3909eca",
+    "fulfillments.csv": "f2142c3db750f078b05c7df65cefb059e709f039df940e495e199b3427143941",
+    "line_discount_allocations.csv": "17cb9ea2ae1c4bb7ceee9a73481b07f92f42d6d9604be9284254c1eead49ca3b",
+    "line_items.csv": "4e9dfcb6d17d9143f06fbb443e155b6692732b80e342cfeb5ba3d9d8eeaa2369",
+    "line_tax_lines.csv": "c52cb05f4f5b340e81a45a4540e1e423253e1e56495054ca546ebbd608012821",
+    "order_tax_lines.csv": "a8faf9379866e33cbc1095f21ba7fb9f1ae0f2f7ca553470ff309bfd1f34fc92",
+    "orders.csv": "45e72bfcfed7e3a7dd7cb49a733c6e66c26b0bc39ca5a867060e94fb54f39e2b",
+    "refunds.csv": "e1882705cc66a21479bb67731a5a8d62001fd26d25b6ff7b11941c5a1ad43d17",
+    "shipping_lines.csv": "c697a939a06d1ff64cad0134fc3e4b869b27e1d2b77ffb2fd95d2ce9033d27c5",
+    "transactions.csv": "7970dad29769a0a513739bb19ff868656247ec2363f4b14ec2af4d180f66290d"
+   }
+  },
+  "t019_sales_tax": {
+   "question": "1261cde1bd3905f4464b46cb1ec8b98ad5e1738b2a354cf4760a04552cfef3c3",
+   "key": "c86d94106e803f171f10e2ac17284d5e703e5888f3559afebad880f0136c44d5",
+   "pack": {
+    "README.md": "1a2bdeb828f3653f0c1d7f355f0a13d4e1109bacf812bce9c8855c3197c98b5f",
+    "discount_applications.csv": "07cdb400fc0a51e04d8644f450317b00293b632a0c7a44fb04fc78ab3f55c0f3",
+    "fulfillments.csv": "f78f8c8477534d1ebb686bba404bd3d048f278ffb4d234f4c94fb0ec41af96e8",
+    "line_discount_allocations.csv": "41175aab9023e003d724c0990c178071e4cf00183093a1ffb468060b1f6b55e9",
+    "line_items.csv": "7fe972a8dfa5038f684a407d0c181ba92c5f1c28e83da8402b9f508b26a1aec7",
+    "line_tax_lines.csv": "d4acafd237a1e0af243f1f713602d64b0a0fe8a1e8b60c7183eacccd09963e36",
+    "order_tax_lines.csv": "f5d0530b88c5d5c3b54ced7f15a17145cf465c40a0073349c3bf2a68a790b54e",
+    "orders.csv": "9ffc95d96345b506c481c3f9f4795efbb6a525c4399f2496aad4b2542586804b",
+    "refunds.csv": "3bf74d29dcbf7a7c22de0e53e8b70a9418cc02db58d658e8c678b98bcd7156d9",
+    "shipping_lines.csv": "8576245bd576274d096d609d954e63ef88f1918142b4be2824eab92c9b40dfae",
+    "transactions.csv": "fa138eb43d8b98f3ac6739f5cc1efa7a12534fdb49e8f3bad7df3b089513fca9"
+   }
+  },
+  "t019_ship_speed": {
+   "question": "5d7cb63e1e0d05dc3128dd01090ad5046cde74c4156bbd00f5d99ec0c7e2dc33",
+   "key": "93944956dbb507c125486ab07ae50f1962c21219a6a4952eaf40d85753273394",
+   "pack": {
+    "README.md": "f99cc30e2535dd024a4de04c07338bcf6be0791e3d920e283c9e05cbdb7961fc",
+    "discount_applications.csv": "f95a4bc4b1563d0fdc41a42f07fd7f5099dbe9b05480d4f4d8845f143929cab9",
+    "fulfillments.csv": "7f7c7e822bec1f3c744ee0f817085835da8c459397407d22bdd953f2e2ffa873",
+    "line_discount_allocations.csv": "0a587889b2392ba68a04ddf70ece5f4f4a586f91abf64f3bcc8a937194b95169",
+    "line_items.csv": "ba2f507ff021ccf0907068755b0bacca53f6d599a19699bb6398e196a6e0e808",
+    "line_tax_lines.csv": "53564592664995009e4316c1d69099b98e27e77332e334b7a5e0bdb067ce9e9f",
+    "order_tax_lines.csv": "0dc3788beed86336de0b82e71e1358d4ac1c2e1bb9c3fa90938d8e6a97ed5ba0",
+    "orders.csv": "3b5cdcd221dc279c0611eabc16ab6a4cbf85c4733b75fbe5bb434162c4bffc13",
+    "refunds.csv": "92a36ebf54cf40a5dc6b5b43a881d64786548b7fc7a39e0eba5e913835cf5d10",
+    "shipping_lines.csv": "faf23bc5e7ea8effc76a595344333d3b98f4a4c82e19f031c5562e6a1fa0b5f1",
+    "transactions.csv": "43f221dbb93543624e45f76e6abfbb64d04942d9276aa787ac8ea032ea713d02"
+   }
+  },
+  "t020_ship_speed": {
+   "question": "82f798be036ce74f8d1309604d5698febd66a4c35eef47d0891771de6033977c",
+   "key": "6c8e439003a890a9fcb111321a8736c0e6f769b7e108ec334826f1dfd26b63af",
+   "pack": {
+    "README.md": "26599b262ca4f378a4a4b495582fc4fc881c64a9a3e0437daa3c51ab767140ac",
+    "discount_applications.csv": "2c67af7af225d37027487bfcd065015b912a4878ab6659efbb0ac3a29a02061c",
+    "fulfillments.csv": "fd18db89d84fd0c235704414b9d1c48206177ee0d3994af1c9954d1b4f302a97",
+    "line_discount_allocations.csv": "cd733f1798846bc6735049c3d79fdec2851d752123225a411baa81c03f6fe130",
+    "line_items.csv": "8edf9ddf40e8483cba8e1d768dc4a701d0c51d8a18da1c1e6edbc86895f1e973",
+    "line_tax_lines.csv": "5f3325feb93aa26efbf6114689e2255a480c2bf44abf451c5672db1463f0f39f",
+    "order_tax_lines.csv": "bcfcdbc07f1d158a4b61a624fccc62786647beb022d2a1db1aeaad0b33a3de95",
+    "orders.csv": "9995434bf34460b1217e6a82250766b4c0d43fa58ee21064836194da1d4b1320",
+    "refunds.csv": "68357e1bd8d6cba665373488d8e7a615a8cc4f41f8239c1e4f757e419690e88d",
+    "shipping_lines.csv": "a502c54a112dd3d556c10bc534e7ad01274ce49d947ee65b734e00d6c169d44c",
+    "transactions.csv": "ce6d6df8f30f4b02a3f40cceaab11b7284519eb0691733e34b58726f2f844c8e"
+   }
+  },
+  "t021_new_vs_returning": {
+   "question": "983862dac7278d9047a1914c3b261911a39ee48808c59a6585875e4600244d03",
+   "key": "4d00366ea3c59413fe7848bd8866f90acb31410b56556235b333d4d02e05f50d",
+   "pack": {
+    "README.md": "baf2baa946f5b84fd96b9f8a2ee2105c7bab214dc3e01a78ce23d1d5b5d5ba75",
+    "discount_applications.csv": "2a019aebf132c2ddfc9cc29077c419005e36ce2eef4e3fd072d31f0ae7bea2a7",
+    "fulfillments.csv": "f80c8a45142858a7d80ba822109b93555b9ae1f673cd2b1f525a0c5ac57cf8f3",
+    "line_discount_allocations.csv": "66276676a825a8d3dc0cbeff3bc61549e0ce0e34cf576fd07d40535d8747ad8c",
+    "line_items.csv": "51641b96a0763ecdafe3b43d948c0458100b5ed7f55f750ed39255371598ca17",
+    "line_tax_lines.csv": "3756eaef8a5f4cad23723d50afca771e554df3fb600b62905b47e502f874a600",
+    "order_tax_lines.csv": "e0a3897f4b794a8a59253d49b27ccdb02ffdf31636a864770460000a96ec0d93",
+    "orders.csv": "096cd483098b8c430ba2b5fabac8cda4d9d522fd347a43641383592df6aecfb8",
+    "refunds.csv": "ade31bd8c22b00752a9527058118efb2a4a84bf0182fd38cf33dcffc5aeb5d8d",
+    "shipping_lines.csv": "a0d8865deb553dfcddbc58d8cf9a943f1b71d95a20cea21ee8747784366a7a77",
+    "transactions.csv": "69da2456fab8faf6759764c491a9096e69f806309a9b36e627fd8ff999791089"
+   }
+  },
+  "t021_refunds_scorecard": {
+   "question": "76b5c5373485b9d1e507432a297d6a5fa5074b80ca762eca92de0df6c20df1ee",
+   "key": "d8b719e0b54050fb45841d47760658796e019111b9afb0339558277fba0688d0",
+   "pack": {
+    "README.md": "11c46184023beddfa89d4298a4cb16f2992433ccfbf936f1d984eef3e4eed493",
+    "discount_applications.csv": "b6ab034f16f745321e7b670b72b4fe76dfacbc31fab0f0759684792f296cf9db",
+    "fulfillments.csv": "f962746d99d210a9f496a09731e35583a3de421d86c7332d3863b57f993dc2f3",
+    "line_discount_allocations.csv": "a16072bbde1b91954dddaff975e751d4ac16c6ad66cfe1ade43af1ef1235daee",
+    "line_items.csv": "886a4def9ef9d8b0fcc3bdd9dcad08b859a8dacfab1bba5700fbc4b8471bfe77",
+    "line_tax_lines.csv": "72c5bc5db7fe12965abd7c2b08314531acf1f7c00fc07d79f48ea4f723c285ee",
+    "order_tax_lines.csv": "e20d21282be9448f9d228b42e8869726f13b9f763cd08a890cf070ce9e735116",
+    "orders.csv": "fc5f4c84691dbbb2c3f64972cf428ed3a29f831276fe7e6e202a23bf8952aa2b",
+    "refunds.csv": "f56ff42d28809ec5e7b996ae305a5aaeba5ee00246fa07be1ca0b83e9542d68e",
+    "shipping_lines.csv": "b8d1f18b18259205747d65f281cd0d4146bbb3b01b819960e1a701b94c5a8a27",
+    "transactions.csv": "215655829a691d7f0814a890149d925bbb94dc6159fc51948e80a1dd12e3d24d"
+   }
+  },
+  "t021_welcome_codes": {
+   "question": "5d2bf379edcca69de9987eadf8f47228afaf749a7dfb1649f138d0e51243e82b",
+   "key": "b6557a13cafca9ecd8ecb596a34dd5ea2a91ef6b1ab732c86dbd0953e9091361",
+   "pack": {
+    "README.md": "43263dc7f43d40d0dbe17b3b742255049fed737320b33a429ec31a9a066f2373",
+    "discount_applications.csv": "756866d726db29da9dc24c1f047206b8ce953eabbfd41597e61c8c2ed483d937",
+    "fulfillments.csv": "f7a12040627f4a407817a42aa9632afac600539653dcb774c5ad9ce4758cd3b3",
+    "line_discount_allocations.csv": "55c33e78035e6ce0fd86c7f9fecf38f1f95a0b78415e99c7752ad16c2b5f1c00",
+    "line_items.csv": "03c9091083dbf5ee120c4274c9df3c78558c68092b9c658428c8742dfc9a8e00",
+    "line_tax_lines.csv": "89d2764625d6b5fec0350559bb0ca4606e0b17710f02fa53d93eb2b826fc989a",
+    "order_tax_lines.csv": "8667f10dd1a32b70e3f41650aabdaf1b83de2dfc44f9280f9c71c3d432053f54",
+    "orders.csv": "e1ca9bf3600ac1279d9c9489cac9ad1d51c2628cbbb5fb38744b4e282939e255",
+    "refunds.csv": "6ee9e9b87209099db4acc89ada4063d2dc59af1952431208f89c4b9189a5f861",
+    "shipping_lines.csv": "f3c8763e6bd1c3973add61c02759155725f2341644018432bfaf01697ca65aa2",
+    "transactions.csv": "dcc9549fe37cfd662d9cd9fa0c7264b92450e05b1c82a52a2f7e1dad2660ea4c"
+   }
+  },
+  "t022_monthly_close": {
+   "question": "48d34ba4f09a7e0b8e221ac94d3214694350feb4ad19e780d86f56859e9ef0fb",
+   "key": "395c55a95046b045ada8112de05a2af5220e7c104ba0c7479ea7bc18864d986c",
+   "pack": {
+    "README.md": "6eb51cd34b6cf72e26037b83a69420bb4c1e2b3049d586acf5c84b6f403f9ba1",
+    "discount_applications.csv": "4521ac0fd52f70cb35fd9df9e62c9473ce23e9c7c18a8608c7359a41663c5de4",
+    "fulfillments.csv": "b3c315774b56715513146a2646f2d62316e7d4f7a23a1830121b13015eb6eeb8",
+    "line_discount_allocations.csv": "a906f6da9c460158d8b483e6fd9919ab94259df19effc7e825ec7ab78261fbe8",
+    "line_items.csv": "f42b672c7c96c31957ce899b9a69e30abef305d3787c2254feef0c3c9a438afa",
+    "line_tax_lines.csv": "cb96722dd808afce54a78893ba7900e816ec3101eb6ae8812facff610d149380",
+    "order_tax_lines.csv": "4f1cab36ca4da7e6a03aada77d95d6f2f356c8403b34b51f36911e0b54b76c9d",
+    "orders.csv": "23d361242c9730f2857174592b08ee1d838d2bfe35f873e714421b403ed1c568",
+    "refunds.csv": "267c2817c730e1648e6f23e7175674e95dafd5853146640341208b48c9912cba",
+    "shipping_lines.csv": "583645bf2d85f939eb07ba8e40bad13073b9526355093b7ebca6322f96d4b8c4",
+    "transactions.csv": "c2ceae410eda26572a6fae05c520840a0c239f9e40038b7d744f8e74ed746a17"
+   }
+  },
+  "t022_new_vs_returning": {
+   "question": "b137a3f4be0ae840fda3935e5f919f6d3d9e808ebbcc8da2478e5f415025e5b7",
+   "key": "1548404434ba8f68b115044ea6f75c2eb5ab3cb5b0a75e645d8f3ec6fa41e4c8",
+   "pack": {
+    "README.md": "af2a6509408a231ee43b2c89ce71f3de0a3437a4d27f5a73e339aedbe1d08642",
+    "discount_applications.csv": "712906def39b98a9af39d29bc5fe0451a42d196238be2af6edaa0a1729a50188",
+    "fulfillments.csv": "b8a86f2e3ed3ef56aa2e51a88e47cd4a26d8f04e32fa50a9460851cff076baaa",
+    "line_discount_allocations.csv": "869ca5a9f1e8782f8984c0038a637e631ad173b5df44a023f5f5a633ac0340ff",
+    "line_items.csv": "a0493592c7368d189a5805252f2015d6bfca23d1cf8945d053d0dd5c98b5d883",
+    "line_tax_lines.csv": "1e0ab0bce123cdf2588ca64c33abf80b94a73a2c2264b30e1ad5fb2c0c665bd2",
+    "order_tax_lines.csv": "2100bda24a4a937b13d2459b3fa2f7dedeb0dc00070bcbd620852a8798000165",
+    "orders.csv": "6cf6f8afccffc91b3687ba425d6a46605ad4dd6546c0289218b2596015d7b57b",
+    "refunds.csv": "f67de02dc16ed9c7435646a25bec26064eea50b4256b0b495495c5d794e635e0",
+    "shipping_lines.csv": "a69442830b0a109bc2667b8f65a45cd7bbe9af5bfded5459ddf8b9a102a29dcd",
+    "transactions.csv": "292185af518744a01e1a12a7e798db988db5a73428a6454d690c37f9abbd1b94"
+   }
+  },
+  "t022_refunds_scorecard": {
+   "question": "346551a79dbd1356aa2c2bcb9163e90c7eb5cb3994fffac0c4c66acd97f5c919",
+   "key": "03067fb73bd0b55da71c8364bcbda5af134eaff8f8dc1231b81ffd719d80545a",
+   "pack": {
+    "README.md": "0f2c98024193f1958014d8556e61d4d647c9c6fbd8b747c3eb612efc1febf3a7",
+    "discount_applications.csv": "d1c5f0c9c4811ca87f6eb42ec1f47a5b02d00564ac71da23d5d830311d6f2f46",
+    "fulfillments.csv": "c904dcfd206f7e6d94959494d70dbe0e98c340810719f5907a40f673f7618ff5",
+    "line_discount_allocations.csv": "69d027ae1cb12703267763523815b158f13ea4bb9c48071f9d1dae84a5aeeff3",
+    "line_items.csv": "89004deb56ba8bdf0c0726a1fcf7901e3b7ae27b34d1613cdff103543c59a8f1",
+    "line_tax_lines.csv": "6cbadde8012c629dc61cb4ffa92bc096993d3e75475c679860a826c5a4bc50bb",
+    "order_tax_lines.csv": "1523808dc8266a0878282527f1deafcb76515f1a5342a0c74afbc94e6662397c",
+    "orders.csv": "716435979f9b6c654b9a3e2304bd47614f93f61d8297736a027d809f2bd5dc3f",
+    "refunds.csv": "b61dc582b5f6791b9ad4d6b7286a3e6abe353562166e2bccf0810f31cca6913f",
+    "shipping_lines.csv": "8f358f278bcf4548144a7c6b89fb3599776204036f6abb07b934f0432783e890",
+    "transactions.csv": "66af44c5ec941a9944371cff55244afef703b8938685e14b6e3ca21d52973f59"
+   }
+  },
+  "t022_sales_tax": {
+   "question": "c3d5b295ea81a00534999928a78b59eefe134fbde9564651ac5a2f1ee240a966",
+   "key": "debb1e23d7ff5cf0570bb4dff137e37bb9be79359443a5b56ac42129195252af",
+   "pack": {
+    "README.md": "64d410371bd3b998442351563591d93d23706be95bd928b7f82ac872958bfeed",
+    "discount_applications.csv": "969f08b9962a70628847ee4b89d190aab62c86438fcd6855457c955ed5dcdcca",
+    "fulfillments.csv": "5058bd7bd9edeba232ff0f05121265056c1f7be20049bac26887c24e456fd619",
+    "line_discount_allocations.csv": "29d21df41524b9b9e665cf1acdffa904e2fb78342c587e65934c7b1e1f8c7814",
+    "line_items.csv": "6ddd67d6fbe775452dc5cef04c05451bd5c6833b3c0bd4d5b98a2dc2ea107181",
+    "line_tax_lines.csv": "bb66e091f5ae3c3ab158e5d7acb8bc275095f6e55102b10ba95ed788c7e50c8c",
+    "order_tax_lines.csv": "8608d40100f0c0ee40388c899b9fba3dc9ffbd095e0308d71df6c0cf812fd551",
+    "orders.csv": "661ca92245f111222c4243bbee0a32d5e1795e7ec8cb9f362dc48e974c1f514d",
+    "refunds.csv": "5805ca82d206956f0631c30ba2eea6315caac225491d08b34c942a5f2a6bd55a",
+    "shipping_lines.csv": "f13a12e1365bbe9fcc03c7dd7eb250bf05c2737e7b78f986c81f6ea546057253",
+    "transactions.csv": "14e46e1de9c22bb1f1cc33b4095e3bbdcf37f6b2215e4cd4e901d9067ca4a3b4"
+   }
+  },
+  "t023_new_vs_returning": {
+   "question": "ee27ca08107f0f79213adcea4d5b9bff7cf2595ccaee1098c11572bfaf7eb3f4",
+   "key": "e0576623388693babe245e48b798e42a6330bcce68e1791562d88a59f2fdf573",
+   "pack": {
+    "README.md": "9730a22b22b6b52f509a801e5559ddd5f9c03609f0ae7b6504db8800f309fdee",
+    "discount_applications.csv": "aef0985d6f776b0c0390408e7f4d3094c6a6417148bdf5f5dca248855b3d2d46",
+    "fulfillments.csv": "f3d1d51dd03c500cbf34e249ff3c086f9cebd56074a08adf1d94b86f9f946ff2",
+    "line_discount_allocations.csv": "3ebd77b7e15781669518d9dd75a5bb4860d4674b9ecb721c80912b760f42cb8e",
+    "line_items.csv": "e33e0ee6998e32af3c39d69ed6c896330a99643f64dd25856863225bc705dd6a",
+    "line_tax_lines.csv": "f1d1a85994a4a953af549be1e17896647d75d6fbafeb9d61235cd8e7a4c9b900",
+    "order_tax_lines.csv": "5bd5d056f6c6ef8577e3c446ea52096f3d5588d25985a18c49ef82471caccc47",
+    "orders.csv": "fc64093232b6ec2e8ee08a1501c7bcc260ff3ac032c504552ce98680cdfab130",
+    "refunds.csv": "da91f098a069619167552305eed1e95e817d6b678b94ebfa040a9f3feb0b854f",
+    "shipping_lines.csv": "64e0d7d9e08bad59309a0f0290348067fd5122779c644d2b5d039cdbb588b058",
+    "transactions.csv": "4954c56b61ad063632039ec654e04dfdcf5590f75318052b77bb1908f0be235e"
+   }
+  },
+  "t023_refunds_scorecard": {
+   "question": "3df1a9fd8b96dabff01eb0b893a8815ff373fb520a4214cce90bb7d3ae1e4d2d",
+   "key": "94613c49f51504c213fd679cc869caadce53d19ec9919212b9c89a9920368f82",
+   "pack": {
+    "README.md": "5663996cf0fc3a9b210c06824273d7e8ab703152cb9b078d763a7660bc278fac",
+    "discount_applications.csv": "b35d32a3138cfd97a8c02e9baf11690e31c3a1366005bbe97deabef620cbcc19",
+    "fulfillments.csv": "1b0875f2ec8f8a62ffa72ff717247074d2270507de668ec6de9860c6feddeccf",
+    "line_discount_allocations.csv": "0fce93322e5339781194a98b8b32d9234c7ac610a7a7ef9e62fae0518801e6fc",
+    "line_items.csv": "f920e89e3863ebba4d4fea53406689b0eca3887cb345e884918ac8d12bb663ae",
+    "line_tax_lines.csv": "58d4d8a5eaa10d9443720b1a60b3571aa09ecf35792d72857b4096ab48e9aa01",
+    "order_tax_lines.csv": "e630d80006c2c52cfe1f714e3a30d92df5e0169810d4b7bea2f7718b419d3356",
+    "orders.csv": "56b3239e646dd78a80be9341a3a7fb74e2586e08fd2238beebae0b3631c5a825",
+    "refunds.csv": "dabc2eedb5b1bbef3bfd863b11e819ce4973f8d623dc1fde5138f3579394e874",
+    "shipping_lines.csv": "366895ec2b554ddef0bf55630e674472a90a2728186b68046391e9043b553d7f",
+    "transactions.csv": "aeee65528be552bdf7054bbdaafc58044cf2eb09d33982f061a478d423ff73e6"
+   }
+  },
+  "t023_ship_speed": {
+   "question": "41040c0be007ad7c64e02af87fe44637bef65aed399bdb2903baa9efdbdcc5f8",
+   "key": "23da1d6ec4e27e3ed915cca0a161a256ce0b40f3b7075505c21836a0ce3b8a83",
+   "pack": {
+    "README.md": "c00e8bcacb47280bced0ef759fa79743afb82a7b39b1d12517adc1df6922bbc3",
+    "discount_applications.csv": "ee509996565326c1a6246eec268491fc2c451df6018e2cac419c6edc928ed79e",
+    "fulfillments.csv": "c72aef2e976aae464b69a4b4e8bdcea6fadffddcc21783ddb0f5ef8eb30c0499",
+    "line_discount_allocations.csv": "5add2baaa245fa25eb2353957f28d0ec894263043b1e2ee957698bd64de11cf6",
+    "line_items.csv": "78f2d5f8f4464cd317de7df7d9e6f59190cc562e65ed011ebebb6c011a12f4b0",
+    "line_tax_lines.csv": "f37953f53c4bec599b14c207ca783cb85fb3e34c6404be84c4207dc962b84a50",
+    "order_tax_lines.csv": "05ef889e3975048532d1f0ff5ee44e7afb2db35ad187894bc305be33ed5b0ab4",
+    "orders.csv": "29a1ffd00895f38882874aa001bb20a43a018aaa05aa91f14ada83ff93a0934b",
+    "refunds.csv": "ddc4ab5bd21a1de634864fdb4cde15aec2bc5b0e50c21366fd4da82197e6814a",
+    "shipping_lines.csv": "1f46a31c8f2a363991e7676b8ada45a06914212e883b5a5b1e0a3a554a7741f2",
+    "transactions.csv": "eb734f34fb70b24423ba6df482af36d1ec1c9464a336f260a23099c877fd1910"
+   }
+  },
+  "t023_welcome_codes": {
+   "question": "117843ac835eaf04039f778cc35c0fe8c41836f9c62c806005d1e80e9dd0b2b0",
+   "key": "8a27a4a43be860d7f5806de7043a53d21c2515c6e95118e52f634442ecaa6f77",
+   "pack": {
+    "README.md": "5eef55dc547e7c42a80121de160e3e6c838654aab47790566048b0e9f953a3d0",
+    "discount_applications.csv": "da65fbf8cdac8f7851ab9686e38112a3699fcace67861975e30c7ffb110e9056",
+    "fulfillments.csv": "c90225182172ab96ab3e8ec0da5c048ffd8b3ebe105c12c50eb73d6dc1ff709e",
+    "line_discount_allocations.csv": "5436b263c4e8edc257b90cdf842ec0ef6b5c1c5fd412583761557bc332791149",
+    "line_items.csv": "f8f787dcc9029c1cf0814007c56b97e51aea772fb3a3a7b6a5cd2c9c6544c995",
+    "line_tax_lines.csv": "ddf74fd99ba6e0381118ad6a2042334f799a1af9ed069c0951beb5c053d92410",
+    "order_tax_lines.csv": "f5f13a8dc8016fab968401f856a07c2c80a5b80e07d52994694f61e800c6d62e",
+    "orders.csv": "8121fc4efe1d8cd98c198bd1e034ed59adea7eac8f97e42eb07c483a94d29194",
+    "refunds.csv": "cc1b94df6d94e21ed79156b1afda574e097b8727fb5cec9ab7754b3625af1ddc",
+    "shipping_lines.csv": "8ec529121b04294662227388025b9fa9b3cae9f59647f9459448076eae352632",
+    "transactions.csv": "78b869ebfa56d65d42a32f8bb5833ab623e65d25ca30b3b3485a7575eb51eee1"
+   }
+  },
+  "t024_monthly_close": {
+   "question": "04818b87ad0590499faf6cebdf6f5e28a34796f68f1060797f69d2137eff58ac",
+   "key": "7d1b4dcd14c359b6ae612fbf572c4a7c2685baa9d5ab7df6ba7ade6554e01a24",
+   "pack": {
+    "README.md": "dde754b2b22ed026a806edabf80e325890eceaa88c63b35990867a0ff9064a4f",
+    "discount_applications.csv": "5efcc22bb23d94af4e160327a8074383d1d86ca0a9e61fec06a5f0533d99db1e",
+    "fulfillments.csv": "96da43ba8ff8c3643c71efbf906f71e946252db156f282a649cd00e4e17d3f73",
+    "line_discount_allocations.csv": "5391b88f1417429fdf1bd57d73ecdc95bbc98644daa7157d34c69139218a4670",
+    "line_items.csv": "7d914ea69afebed322d12a1c129b86040c008d88dbc43e3570a8df8bea6a04fb",
+    "line_tax_lines.csv": "825915081f4f56fca615c536092602195de34d10fc024bb9689b4eeb417580d3",
+    "order_tax_lines.csv": "194f73ef4a95ef4cf9a4ec8a2c72bc62b36f3d674cb4e32de65ee5a704821942",
+    "orders.csv": "0568889c2da72a6aba503d92e60d1efa38d67e8eddaa168064aaf7bba2a20645",
+    "refunds.csv": "e3f81f18786b3472e9591d8c576999e62dfc5106d6c7f400de91131815902df4",
+    "shipping_lines.csv": "4921876dd442f0796b2331918a6e306c11fa0219fac3766ba27a0b6538f27170",
+    "transactions.csv": "242f2175aa0c8713830b8d230ac15dc891b511d155e3b215c01a1768df2c8a57"
+   }
+  },
+  "t024_sales_tax": {
+   "question": "9f0e5d7352a2dff23e8a64d057843894e79a7beab80fe7c300402ceefa54b41d",
+   "key": "834de5134f8940350becfebc2dfbfd2213b18eeb9ae150268eae07959b7e97ac",
+   "pack": {
+    "README.md": "d2a0f56c181e6f6fa112af1ea7d1eac835687140260e01ba0720f959733c0e8b",
+    "discount_applications.csv": "05c0555874140259b1c2ba5ab4d724b91119822c0d786d7d5ccc02360782989a",
+    "fulfillments.csv": "6c65ff15a4217002a47362f916712c5c5f944b283a7e713e22e0b31496a2f58e",
+    "line_discount_allocations.csv": "a45691d4d30fe4541cde8f78fe9e05033819aa4e13e28a9d0e5d4154c400d0a8",
+    "line_items.csv": "23076e7855b4fa1e246c4b4ca73aa087f9f042d35ca811877db3610f0c51ee5b",
+    "line_tax_lines.csv": "e7149befeb516601ee9bec4cbd43d3440f3046b654f26f1d38f274f0d356984c",
+    "order_tax_lines.csv": "c0afe5e8c1e342aa7e640429cbf59980dc14dc9904ccf1285e21611211d35242",
+    "orders.csv": "b412f02f5632604859acd8ef064b5c9c54fa056f32d710048a847e2cbf74ce60",
+    "refunds.csv": "b5934dc99ee94d2df466d368d901e8f889afd547394acc3a51bd55a81b3b631a",
+    "shipping_lines.csv": "7beb6e13266df4eef22c87524f140def467eb0639527634f8eb355a9c8ec0589",
+    "transactions.csv": "09031c230af95a7c7745534b87105a207de76abcb929f90f60b7236255276c6d"
+   }
+  },
+  "t025_refunds_scorecard": {
+   "question": "1c0be707c6f0f2b8c141d16dcabd1d7d040d8c6add3c8f73b1a09560729a0f9b",
+   "key": "e3c977f2d016a9780d4452840473a16f540197ddf7b853efab4e887314aeb257",
+   "pack": {
+    "README.md": "a2864474de0cad8b0fd11ecb9dcb2c9a4ca7949b2c7abb05702e83fda2d45f3f",
+    "discount_applications.csv": "7777ec5d6d47d89e33c3623beb50614463033225aa34819df652c3ecf398e0cb",
+    "fulfillments.csv": "7c0d4cb8de4f0cd7054acf5fdd6cbadbf46fb51717f95bb5bbbbffe46a480688",
+    "line_discount_allocations.csv": "9fc4cd998209c6e1a100707405ce34431a0a5015bcd39239dbe6f317b6e24b54",
+    "line_items.csv": "2595372f7ebfb4a91bda1ebd0cfa8d27358952ba33d7d974a3b00ed454539bb8",
+    "line_tax_lines.csv": "304673171e5d902ebc4ea2ddfc773a4dc27569fe7631ac96b33f31b1b42f6a39",
+    "order_tax_lines.csv": "ef0f469bbdf68cb35c6b8828a399dc0d22da24fe8909ea41e51fdd5f629e77dd",
+    "orders.csv": "030b3ea023451d0d71dfd3e33f2456cadc64639cade6d44a9f76753a06d79270",
+    "refunds.csv": "f983ef3a450432ee928af47567f5a398d5affe7b08624aad5c3c1241bee7a90d",
+    "shipping_lines.csv": "0709ba96902640731b9bb47c44cc2ab435801db8cce1352844cd3378f22df829",
+    "transactions.csv": "600b3789367af7f1f60a8ba3f4b88161684127cac15b640847854193eac28ae8"
+   }
+  },
+  "t025_sales_tax": {
+   "question": "22172e99e9cbbf08fead9f3fa8fa903dcd3933f1c4a02043424b6df47c074af0",
+   "key": "1f0581bcb73485e0d844534d7f12936cd3e3e1817934e982454db21928fa65a0",
+   "pack": {
+    "README.md": "e3caf86801f0355b002cd00d140e0ad56a12473962ccee3ae31e82aab14082bb",
+    "discount_applications.csv": "973df7fe88b5c4724c3029c49bffc13c8ab2c9cabab14f82ba97e82745b23872",
+    "fulfillments.csv": "266a9a9b0e94b33f59640df1b8dba739d2e9b56bed93ac357219a0949853ff4d",
+    "line_discount_allocations.csv": "252d84fdd7c0d523cb3ac730759f14ca9aec0a284b6be31aba5846a6a5c07172",
+    "line_items.csv": "012c6552c3d8bcd5d35010f7c733e10abcdb2e24c7aecbc59091ff5487338d74",
+    "line_tax_lines.csv": "11098bb348c132fc9181b7b6790d94192a81fb2cbe799986cdcbcf1c7d325465",
+    "order_tax_lines.csv": "b884e5ef477b3c51c1ab7fea7c2b1bcb25123e5f3c5949b1d73f5f1681d9b1c7",
+    "orders.csv": "52951d20d5e7a2de0ee4d362a2a1530261f4c90d0c288039ee2e5cd3cc858080",
+    "refunds.csv": "b698870466c96b32fe742809a6cecc9ef9176d9abd0c0b2b1bca9d97df7e7586",
+    "shipping_lines.csv": "c0933f5278648cb79c301e1bf5582918fd389728787df643f2cbdc8bd4138eb7",
+    "transactions.csv": "6863418484b1a169e04aa7029fabca0be4dbe71d9cd04a75d3aed6b56e5c7f4b"
+   }
+  },
+  "t025_welcome_codes": {
+   "question": "057a03d92e64f9cbc0cd7815c15de87c0acd332127b06e99e8703c5b265693fa",
+   "key": "ff9ed3c311f9de69cbd72b2bed4b0f0c8f4c8f58b5b9366ae6f08b85728b2d80",
+   "pack": {
+    "README.md": "fdafdeb388a8e65a461a326321275c9a46454d805d78375655e1742b72d841ae",
+    "discount_applications.csv": "17ae5e273f20dab1b96fb8863f3aa2bfb88341f7cf7cdd9cf3f8891bbd33e2b4",
+    "fulfillments.csv": "d361773f6282f1a19079be15d957a03273d315bfaee42dda8f0dfa0ae768ddf3",
+    "line_discount_allocations.csv": "eb222914d17e73ebf386542397990f2637745d4ea114948fa4879d6cd8f2887c",
+    "line_items.csv": "4dccde3414f8947ec247fceac5b87d5e6778e67a82cd9f2441e2a8ef3741b8ae",
+    "line_tax_lines.csv": "df39a2f8b47e274c19a340e1c6c6f960a10127c932f4b76189fbd521d2183bed",
+    "order_tax_lines.csv": "8a7019251d0e19f49e0f0f3ce81e016bda67df920e54d004fbbe5c46959cc3e2",
+    "orders.csv": "91c479ccc0c0229cc493d041898bccdb649f57444afb9a75379b3d1fb73d62a3",
+    "refunds.csv": "5a1a87b05f03c7a13857289fb3b4e11c3395a0095c0d53e8ad60737ac3141ea5",
+    "shipping_lines.csv": "cfbcfee99b083c4b7f8c880cf9b6f1bd7396d7f8fd7fe56e6e06d69b02aed6c0",
+    "transactions.csv": "3edb5b6628473ea1d69a0c2ac9f5bffb64b354362f2567337b23a56ad407cec4"
+   }
+  },
+  "t026_new_vs_returning": {
+   "question": "65dda616565c0b23a9fcc85739878ee7f4dcd66c0567ea54fde98010c589b58c",
+   "key": "e585693b6950abbbacfc25a9118dd9cd51e1f5ab87b9f9a20c0c55512118b934",
+   "pack": {
+    "README.md": "b7b13b1faa1c6c2eff5b56d88b82cbffef4f23748f6a36d32930f2d227d01a88",
+    "discount_applications.csv": "ba661717342234547472c9c61bc1b20874626cb388027f0bb04144a2aa563d08",
+    "fulfillments.csv": "25dbea22c0a910c9742bd0bf91d0f60ab01a7eed8ad882b7906cd20d72e17fd1",
+    "line_discount_allocations.csv": "74260600f8585fec268d68f0a1fe8a0cd2a74763e0de0e68c65fa85e9a40d081",
+    "line_items.csv": "bac356b067277d7b6ef970a77e78169bb13f5bda8f7dffc9184368e9d7ad793d",
+    "line_tax_lines.csv": "1cdc2ae7b732f12b85fde4d0d7ea40c06f232031501710d7974a5c67a4de45ca",
+    "order_tax_lines.csv": "9f0c639a0ce15691fd7fcbc6a6637e1832f56bcc8b51435438bca4e792b8cfb0",
+    "orders.csv": "89b04c50f8a696a7165f77ddb63fafa89cf99c5708da56b6bffbcd57ae877477",
+    "refunds.csv": "492bd9a2b73c0bcf71dd5c9defa9d2f2d3aca93628416eb5a58b2166a281ed23",
+    "shipping_lines.csv": "edc8832d3652311c5f8010e115ec34776bf6bcd0334648e5899db595521fbe9e",
+    "transactions.csv": "5893dc372a9b4fd283e4603ca4e92c6b3d9a87497f6fef385a851e4e75e57dd2"
+   }
+  },
+  "t026_ship_speed": {
+   "question": "17bd8c0d61b8833e6e69e30600945e81b34d0f0f8731b7942f8f2fb4f9ec9cbf",
+   "key": "f818339cdfce433c2a46fc1279e63ef40300db999871ad5d5ac6e2c72c56c3c2",
+   "pack": {
+    "README.md": "6cd3492c29c77f8eea3b45cd0ac9a12efdc1cc974336ab5df3bde26abfe41757",
+    "discount_applications.csv": "b976959a8d52eecd204bc9bbf5f51a6bc7692d716c22281a8e37f65eeaf4cc27",
+    "fulfillments.csv": "31d489a3802ebd4b13789b0c1614c4c7edc6e9aa7c24313b0ddc32fdb48a0fd1",
+    "line_discount_allocations.csv": "59ed224577c51dc4df1084d8f7f56c4c02f81699f811a0e72bed2e5501a9fa09",
+    "line_items.csv": "485bccf6f8bea94a02a2a27698503785b13c6eceea2f84b5af4fc3e6c59d9ee8",
+    "line_tax_lines.csv": "5a5504de908a8321401b75d3461b0e49529f11fbc83beac73431913cad82c66b",
+    "order_tax_lines.csv": "b3feb42163bf20f944090b3abf211317015dcb7c730a71f0cd01e735094dbdf0",
+    "orders.csv": "ae7ddc75f58efe19ff726d8deba66a28c04ed9b00f89c2703526c8fed6aeef5d",
+    "refunds.csv": "f4e23737a2e417e1f3d1251a2793ab4a423930db1a8362e12be544a073dd89bc",
+    "shipping_lines.csv": "67cb3288e1ac0bf9f71f2be151feae92fd83969809dac9ac9b16b42753e0ba9e",
+    "transactions.csv": "31f7b2f7fc6b570e110aa5d1763328b227900a51589c4b2c604f5e517f070606"
+   }
+  },
+  "t027_refunds_scorecard": {
+   "question": "21f18b7cfaa4a820d6fe3bab0579b914f141a7f7cb99352fc14081fb9d42d59d",
+   "key": "d7e888b4f884238c18cc4e7eab9af149f47d7523e064f607a5b7fd014e8eef5d",
+   "pack": {
+    "README.md": "3663e47e2524c0f5bc2cd2d0cd947a6db0a0e344cf7704417c33bf71f7c8cf67",
+    "discount_applications.csv": "50924c4d08aed4f15326d4b4b4e5a9ced55394cbf15d54a136c2bdf632f914c9",
+    "fulfillments.csv": "32af94d9d75dd4fc66905a460a318dea19599250afb9494502a9a05e0d9d8523",
+    "line_discount_allocations.csv": "22a512ccce69c73ed02abafa0369fccdaa3cbe17464b1e44423ee265eeeb2248",
+    "line_items.csv": "75fce37582e1703019190a1e7a9d8f8cd75f005fc79d44b75ceaff35bdfbd50a",
+    "line_tax_lines.csv": "a21b839d7710fb663ecf395fddae0a03bf64c044859dbafb130f8912454f7837",
+    "order_tax_lines.csv": "9a935fe03306d21beac7d270bd6a935e537677f4173ad036113afc6d34c15efb",
+    "orders.csv": "1a85f129b40f5add16c2a2e233ade16e0a9f878ecc08f27e0dc4cf6baebef1ce",
+    "refunds.csv": "33e98abd8b9286b92820bb46faeb47ef7f2086ca0cca2d67d9f87a94716de83c",
+    "shipping_lines.csv": "fe364fcdc39e32c06d1f73ae84dfce5cf838d694d8d7b8593769d087b64d4789",
+    "transactions.csv": "0fcfe2b18248d58240b13696d7880fef3eabe4a1eb5316c394b79e8c8b5421bc"
+   }
+  },
+  "t028_new_vs_returning": {
+   "question": "86a48dd4a8f19ec6b7bf034957cc2d44ad9fa6639a705e6da09209e2f20bbfec",
+   "key": "04c3c862bdba344be39a4e93b5f83ab4e487c34be8a12f1a9aadc6b6979c72c4",
+   "pack": {
+    "README.md": "7030b908e1cc1050792698322728d01a08be4cfd90ed08bab5f1e95ce4532a71",
+    "discount_applications.csv": "e929f2e1911db03856b6c2f407e220a456d8487bcf7d0eb10511c2685c130f95",
+    "fulfillments.csv": "b01509046629a1d424ba72df23f7d770d6c83001702b72ec5ce8c4aa4f83ad8e",
+    "line_discount_allocations.csv": "4ca08e0548970cd3be159162dfef628ea1824a417a8d5f772f7912894fa10bee",
+    "line_items.csv": "6cf52b9a2da6215cc956a7fdc3f30b8750beb8f4704117e7f5db958eedd213e5",
+    "line_tax_lines.csv": "42a2263c5ba26cb39dfe9dd3ed1c9e9d55263b901a09f073cdb780eb4c6adf5a",
+    "order_tax_lines.csv": "0cf2b6acb12ca8481de3373f02fdedcbf74a29fcdcb1b0ef5ac75b78c0d54044",
+    "orders.csv": "e02d4ffc675b67065c56705c66f89e81d69e0adc938d2ff3b99e5d370a468d81",
+    "refunds.csv": "9ff757ff02a898b89f88d85f13ab634bf2e88d1d3af77d22f4fdc725c7c85d68",
+    "shipping_lines.csv": "89be87c0e4f3d75e9c2b60f7fe082acbe3f0caf650de2825b0a63300fc419825",
+    "transactions.csv": "9c00943b0460919d6499cef3d041ec5698b894cdcbb976e6dbd86e8e1f38206a"
+   }
+  },
+  "t028_welcome_codes": {
+   "question": "393075ec002920d6f5502baf51cb02f6d69ceb1dcbdc882adc225c3f6fe43235",
+   "key": "491fed54c7207a722322616240774904af1f4792957b96882637dfe577103f87",
+   "pack": {
+    "README.md": "e1afe4825c918d5b1aa0490991e7ca740b068fa9e6d31115552159e5c1790514",
+    "discount_applications.csv": "300564038de8f4d16d1a04ce3cd8d5450854a0e571d21c6257d573ae701a9aa0",
+    "fulfillments.csv": "9067a5c99248211f1202f30e27a5ebf82f21e18b29c3b23588baa46a9189b986",
+    "line_discount_allocations.csv": "ebeca7ab1c4fd86498a112fe546e56df7c2c5bfd83fb599380b7defd17bfa56c",
+    "line_items.csv": "38bcd1b9dda9f096001bbc866ddde6802bb8ef48d2f591ba2aae4ec848215312",
+    "line_tax_lines.csv": "24b443ef24526078854f61de82d6a58e27c439eee9b233cd6a686d61daf4164b",
+    "order_tax_lines.csv": "bf3b9b4f17348748ec5d03a34a5f0f84472025d3a48f5e3410c2103ac4560600",
+    "orders.csv": "8da83d5a30e81a1629f9bf01938491ab2a9d69fc3f7bcfc17fff6198aba3477b",
+    "refunds.csv": "6e59f2bd9a1d07f15e99e9ff7bd39a1627a16c00985f68a0a787b1a8c6f38e81",
+    "shipping_lines.csv": "bb254e3a634667723d89746777d08bffa7ae4b24731dd92123bb4de9f1a27bf7",
+    "transactions.csv": "4d8059f84c0a3d58a05406fa5bef1b65fdf289e50be79486c0a1565894b72f5d"
+   }
+  },
+  "t029_refunds_scorecard": {
+   "question": "7319e725554359af2c302cbe1e4522abe09678dab601a1e5148f70f7c942d94a",
+   "key": "1a00fbaec86b7ddf9053d19bc062572777b1a9a7175168dc6519d53355c18331",
+   "pack": {
+    "README.md": "6bac60ea85e54ddc7c8010450a77e9e0e99ce4399ca6580294d9f69e2f6972f1",
+    "discount_applications.csv": "588629d2e68dca308220552685bd6e421bd70f3759a253e9954b72e9eebeb1a8",
+    "fulfillments.csv": "23ad694c6fcdfada67b56ca319ba507cc2c6eb71f446bf52bb7c51dabbe19db6",
+    "line_discount_allocations.csv": "8a2c178cd0cd631b6c9c6d71f93a55984b8c426d7d7ddc466bf21c38b9979c52",
+    "line_items.csv": "74e0fb91b29394bac2e564b68292c235a8f955387805455b0160bfa7cd91ad38",
+    "line_tax_lines.csv": "28f9ae5ead27d89f0a935804e15f56bfb4c6d45efb1755f3dcda8b64c4376b9d",
+    "order_tax_lines.csv": "777cb666df686de75292d8dae5c5fbe63afb7c5fdd578abf863716bc9ed9ccdd",
+    "orders.csv": "f7c35e23d7aa3b002df29b2fa0dc95bf62c8cf5c02a54b025a609f4e07f6442d",
+    "refunds.csv": "e08e8c3d0dee0e25845fca77faeb27739a2a116ea25d5dd23db689ae9b5e8223",
+    "shipping_lines.csv": "1e6d24c1440379fab8933273df2ac4db6d63ad72c06c36d040558e5d3f7984cc",
+    "transactions.csv": "28fe9e655e77c6d71956bdca2a7affacd424719d37629ac1cea059787146176e"
+   }
+  },
+  "t029_sales_tax": {
+   "question": "c4031ece8b44bd1e495f1db03c11f37a1457c1a7668d437b5781e5b3e91bdd16",
+   "key": "e74fd6d94ea1745407b2cc68ec0cc8599e5f570953bc0b4e6c95bdfaea39183b",
+   "pack": {
+    "README.md": "d8d92282ab15495ab60ae8563ef87f5c4c20533068721dd3cd80cd21df42af00",
+    "discount_applications.csv": "d207bb106a7415ce73b1149f9b8ef969f423be2496d2e014c8205199a5fa601e",
+    "fulfillments.csv": "7215aa838a29783adff258a9b45cfe4d0fdc40d642b34411d16890fe806b6726",
+    "line_discount_allocations.csv": "0a3bb0b56495750ede5e8e15575a03f0c38320c92f9db297527ab9a6fae0ec69",
+    "line_items.csv": "4ecbacc068b7b6a5dbb7fcb11206c696f675dc80b5785f935a1791c251a7d701",
+    "line_tax_lines.csv": "42a00f7bcf9645c88b054ee7563b018d76c327ee9a12a1713eeeb014d1e4d43b",
+    "order_tax_lines.csv": "04805edd7d58c58010c50838badc910ea6abd163b2fedcd44498d2e251e44b07",
+    "orders.csv": "967de503d6e90aab6d018c94a72a726b2bea361ef15db0b0c9531786afe1e2ec",
+    "refunds.csv": "0d23d9c7bdc276ced5846cebf699f8ea12fdb8304e12eb1913e5a0636b50bb98",
+    "shipping_lines.csv": "faf242f75256cffc6cb351b0032f29bdd08979a701846ebdcd33507d191bf085",
+    "transactions.csv": "37aa3788ec1cc972456e32b22431dd002f20604545a7a242105bd56ba3e01f37"
+   }
+  },
+  "t029_ship_speed": {
+   "question": "f8437228d06461bf387c7937c54a3e9eb50e9891b727a42b3adf0bad4a3d5853",
+   "key": "56e3038c8c535fac884a068ef93cf47df7fc03df3a3115edd72fab635c419ffd",
+   "pack": {
+    "README.md": "2e2efc6126f7579aa0a80d81a119becaa27ca17c6c0538508c3944c0be351738",
+    "discount_applications.csv": "b91fa8944c63846d3e0e52120998d5e605fe0233c64750e931f36b2add4cde60",
+    "fulfillments.csv": "d31a683a817bc620d3d8bff6a0f01d518cb9303d90e94e884130270242f176ad",
+    "line_discount_allocations.csv": "6613e293c62bf0e7d3bec204f0eaa4db3c12f8103fc9033ceb82812910044a06",
+    "line_items.csv": "15ca10cab04ca1ef5ba154a119bf1e5edac59bc0ec4034dee05e8a7f0221bd30",
+    "line_tax_lines.csv": "bb4ea7088e6a0ec29a1ac38aa29bc1c1886474a823bcf46f17ce1ac253cb2ad6",
+    "order_tax_lines.csv": "eb2414aca714fadc047b209e749c12baeaeca3beeb6e94ffb1feb1cb216e050c",
+    "orders.csv": "308988d9c6cee70ae2391a842a74514a54d0fd84a004db8a3d6cfe6a68447ac0",
+    "refunds.csv": "581e357692423756e9c9b5790fd9ed8ee8a386db2aff8c54b266fd4f05381e24",
+    "shipping_lines.csv": "d276e39bd86a172a6ddcd9e128c990b05c89035d65168f107a50f3ac77cdb3e2",
+    "transactions.csv": "afd3219aa76e020d79d1c6a46be2342c95ce63485c59202b158b829aea72f6a4"
+   }
+  },
+  "t030_refunds_scorecard": {
+   "question": "f4e162677c194f1e525014c8b887cfa03fb8986175e406e95e5981887680aa6e",
+   "key": "3d0612cfdb7075b6d843a68e9a0bd1c068abace08dfcb65f5defd79ae14af82d",
+   "pack": {
+    "README.md": "6e24af4601159a92c9841a30a38815109b669877d8b084b9ab1f11808e4f6c5f",
+    "discount_applications.csv": "609bc8c1eb22f6fe01abb841d3e5cdb5cf919caf286d29d1db2e304e56260784",
+    "fulfillments.csv": "31cdce90821560f0d8125aff54f8a6e23344ebf5e0b2f0fe9443f703c37ca985",
+    "line_discount_allocations.csv": "865d4777df17d632f97270083a52e1fbab7318c1bf7e5a7947f9102b097e95a9",
+    "line_items.csv": "e63c3c9aedcb819d688bf8596f5324f13353f6e4b8be065139c0de0cd4c26ab1",
+    "line_tax_lines.csv": "28011460c872be0c3a9eb8e8b9a40b8a6efd4524bcedb88d3bc95f29b49b6d9f",
+    "order_tax_lines.csv": "8d6b20ac1e35c39d859ccf6342ac0477282ef8792348f69f4b5ad34b7ca9c0b4",
+    "orders.csv": "0bbd2ed599d1ae45673938265bf1543b80f5fa662b7d622acdd8e79bd3447d74",
+    "refunds.csv": "fbd5e86e47536c7cc01cf075bc08ba355ed5c53046f15dbcb332a691e02f3db5",
+    "shipping_lines.csv": "bdc413d04cec36f8f630f563cdb60fe2b80b9fcc6ed3b7722da913aa80525c65",
+    "transactions.csv": "5e50ae6bd781ac021a2313526116535b90846771cb99f1d38ad2a970f5291d6f"
+   }
+  },
+  "t031_monthly_close": {
+   "question": "027145d000554479240e20ad0d6457b8abbbf6847ee517c5fc72ece32d234d05",
+   "key": "1112aab29901a82592a85ab4efc6bdf2e4291f8245b4e9aa21467a9cc6187b5c",
+   "pack": {
+    "README.md": "02b5b24da002cb150fa359454ab802e96b80a6150d563ac13b90c9b93ee5f609",
+    "discount_applications.csv": "4d63eb08ae71698c4cb7311ec1ec1e431260afa729b3cd5097b88afe5f2dd7c9",
+    "fulfillments.csv": "9c1ac0020453ae7f8908e9cde4af74fbda664178c90e3fce5b4b9d2361d9236d",
+    "line_discount_allocations.csv": "5fef48c86d10833640cc3a262bb233c630549ed84c9f548d45491e3eade59c58",
+    "line_items.csv": "28501b53f4571ba3a8c5412bed4b38f4de251f8f97c44a2009f546986dee37c9",
+    "line_tax_lines.csv": "73a4c25c94d56924b09a67928a5648fb2b0f1aff360516837270ee21d744f579",
+    "order_tax_lines.csv": "d7b8df30b4161a8ac19f123d898ad00108434e6732e3e375b206c75f16cdb2e6",
+    "orders.csv": "9805b62a2295c5f7a10f2eb5d9fcda03d05e1dcc01a6e505d7b35237c23c054c",
+    "refunds.csv": "a298838f17a2c937d16eca29ada7a49df890dcdafbc78577c6d9055aefcb86e4",
+    "shipping_lines.csv": "10e05d86a38de6f67adf8edcb071187302597eb1ed645c859bd4780b5adc47e3",
+    "transactions.csv": "e700121135223bf7fe76dba99d9931ce8b3bb6336de6db566016e3da84c7e3d9"
+   }
+  },
+  "t031_sales_tax": {
+   "question": "d334e619e5e0b2761d8c0789231ab282e5eab9d1aeaa659c323e348921fa87ff",
+   "key": "36b25279f03013c542fc9ede09ca23f96984d217adb1147d200748e9f6d0f0b1",
+   "pack": {
+    "README.md": "03a122375ef98291815e4ede6f4f8f9da239eca20eb20dcb3e5607d14d3ea844",
+    "discount_applications.csv": "825abfbf8e3255b0254605460f6cc6a0ef0fdfd9cdd780902c038d603a86c324",
+    "fulfillments.csv": "01fce6aa6f79facdc1e1bad994aae6bec00fb81b2ee92a65d05238fc1940134b",
+    "line_discount_allocations.csv": "eab8a8e0c7f8c22588414b2ae37301642a86f3ac5b51cf1aa9d6a90859314477",
+    "line_items.csv": "fb3adba006a99815b0bbf0547d4a2acb67ce5ac3836546e4215b6757a4243b9e",
+    "line_tax_lines.csv": "12c81c83af0f60e7a54bba44cad2a4e8a35b80f7d20dc4d3292134cdd51ee5b1",
+    "order_tax_lines.csv": "5a4046c151bf0bc1f8635b30b0610f01061a29a0b0c42df9cdfa5b0fa270bfa0",
+    "orders.csv": "24e6d7309659b019693ec41ce379d1910b51050794148f66eb8741ded25c6a68",
+    "refunds.csv": "e8290b93dfe7c0df3025f4ce8b185dc025aa1c652930cbc2286d9a056e33254d",
+    "shipping_lines.csv": "902db7dd0eafde00b414b3edda9d239417e2df08814c26d092572c37ccb744be",
+    "transactions.csv": "fe4e169671258f57cb0573f63ccf875e25dc628a3c09ca058ae9d15862270343"
+   }
+  },
+  "t032_monthly_close": {
+   "question": "887909651fed5ed3b2ab38870d07fece520258eff230ec830b9a39883daa8ca7",
+   "key": "d8c903ac972a8bfbbd9569c6a57bb654ddcd7c6378003f55551269e3052e6c0e",
+   "pack": {
+    "README.md": "2dd1372cdf2b913251083c6861332ddd6daeaff739530abb93788d8d2d72727f",
+    "discount_applications.csv": "193d91f388e3f0a7efc5d92943ab8ac7e88a2ec06c196d8ebf6684eb9ed25757",
+    "fulfillments.csv": "8f4d269c77c44edf71d7002cfededa961c1bd0a45ea6fa0c286687d610045cb1",
+    "line_discount_allocations.csv": "3e780cc9897a232b9860c11606b40f475fb94e3fb1880a0c16731b68f527fee9",
+    "line_items.csv": "6b35ccef747e529c4f9f247d92bc6969ada197c8b3a6c646beefdedb85eeaabf",
+    "line_tax_lines.csv": "0c28ef482ea0bc228264ff88449da4b4626a013d3201a05d084dea32a9bccb27",
+    "order_tax_lines.csv": "e72bb6228c7784f674dfc0d2d216aa64426d9b980771373f4651e780f86e7ec0",
+    "orders.csv": "875be5b84ffd8b2ac02c907bb0cb141b0cf2cef123d88425cef3a97b92d2857f",
+    "refunds.csv": "00ade7f8e55accadbbb2f33a088821c1e3d1772ed1d8af4cfbb7e1e3bbb88961",
+    "shipping_lines.csv": "dc45f45208b8f2ef64293c53abfb96bc089ee182cec6e6f72922b7fb930c0052",
+    "transactions.csv": "200b4fa4102b0e2ba9667faab1befc6ab2889e0705c94ad8892281f4e02482ca"
+   }
+  },
+  "t032_refunds_scorecard": {
+   "question": "e7901417521a1bed72a599719ace05d2b585dac2bc9f9abb06af84eaba7d6e30",
+   "key": "b023523ecfbba9891c0eeb022b2793c440707eb5c4d17f3aff4cb18d8d4c1d1f",
+   "pack": {
+    "README.md": "11d6931f72cd00c51f357cb4347313ddcbc42718ae3a554029d36f6c07780b26",
+    "discount_applications.csv": "be59c5fd69a0a8eec09bddc7d8a05c34c33eb843139f2b61438f29bf20ed73b5",
+    "fulfillments.csv": "609830a92675a1ea01cce600b8f72f1b524a0c045cac02a61e4d4eafede975a6",
+    "line_discount_allocations.csv": "3ac30743a306f9db748d47523e6c39248cd9ce2d193ca26275cee2def61d34ee",
+    "line_items.csv": "1671c4846a7b42981fe959a37f0eb247c38b792b6776b6449d1069218ab5a3c6",
+    "line_tax_lines.csv": "960f6456eeb0e5a2d8b678699882eff8874474b0b5fe307d209ad9dba39cd535",
+    "order_tax_lines.csv": "a3cff65d141bd59d290e48a0f8714f28ef80d40a4c7a6953b6f28122b8b06624",
+    "orders.csv": "29b576670d8cc2e28eed26895acb931c4a3028cbdbf35e375f8accb6523da0bc",
+    "refunds.csv": "b24713a1ef7066aab2928b2760f37bbf60427e29cd4dfecc04b75ccd38e1647d",
+    "shipping_lines.csv": "c5de66319e4787881b8508e6a643294aa8c252275ac60b01ecab9f0c358b5555",
+    "transactions.csv": "882cb948dc309e86768c763cfdb9338bf344d9cd5765bcbbafd505125660d4f9"
+   }
+  },
+  "t032_welcome_codes": {
+   "question": "e25bedb0f0d81311466fb3e1017274fe2d6bc693958305146dc5c1d7dc59ea83",
+   "key": "ac316cbb3eee1ebe9256e65c25e469c36905a706a193ffb1f935efab7a6d0b79",
+   "pack": {
+    "README.md": "0b3efcd684dd3965f65ab8973c72e27a34cf4a16c3b06cc5a53630b193cae980",
+    "discount_applications.csv": "bb78d1157faceffe2808dadbcea2050eab33aa3b62ed8ee314db68fd5d40bdee",
+    "fulfillments.csv": "0d8d66c1f87abe8f1fad6cc6ebed3b7011c77a61192f1a41d85bf9e7f3b03c47",
+    "line_discount_allocations.csv": "7e672fb1e75ff289255ee91716bec3ea2a1bc82c59b1107a4ba6821284cc4d7c",
+    "line_items.csv": "44c0b308fd3364962c94ee75206fae23c98004532c8d0ed6cb29cdcf298031fe",
+    "line_tax_lines.csv": "c87d0821747d7cb393ff4fed10fbb72975343da3be2d5d213ec3f9d563fdbd05",
+    "order_tax_lines.csv": "a6c3729706aa8f0c241c91d672ed7416f3a92982d2f6226b54beca0d59f110cf",
+    "orders.csv": "7e2b0ba6e1c11e22b3b5cc76b42471228c39c5a66a4575ec8f35655cfed2bd4a",
+    "refunds.csv": "dc862ad2c1accb0dc68718d7ffd66309c360c0c3b0c32bbf923fdbe4b0b6efa8",
+    "shipping_lines.csv": "a8e7dad39a57c559c93c3af285fb2d22fa13264639c6852fcd0100ae7f33f7f1",
+    "transactions.csv": "6d07e00b164baa1d9f567c3f9989e8479a6a910254e5b055dd55b12ca67db3a9"
+   }
+  },
+  "t033_refunds_scorecard": {
+   "question": "8799d5c1cb3efaa5d620df574d9698179ce64c209b916ee0c6eb659d8809361c",
+   "key": "007393bfc4ab40be8ede4f95e348f73f9cd304e70464f83b48438297f72986a0",
+   "pack": {
+    "README.md": "d9e4cf4b1bb89e2cc9a956dd02d07cdb4a54baf26162102f83d034a08024c2d6",
+    "discount_applications.csv": "964bc9e02b6783deb941c9976e19c26d3d966f41c5d416c947857e45c8f241a2",
+    "fulfillments.csv": "af1b0e3ada60c1916bb08f92bc49e34d5638afec1e1b340cc4f751b80964f63d",
+    "line_discount_allocations.csv": "381e672ae5314edf0116e789fe7c57e98c3c219b31b2346754d97b7b81206d4b",
+    "line_items.csv": "e7aedda2404ed9a492d47fc4280bd889c1d53700307ee7a7693ed2e9b1384955",
+    "line_tax_lines.csv": "b9a43f946b9fade5478bae202f49b1fd2fa175a2537cebb3a694e1a721cd0e30",
+    "order_tax_lines.csv": "98a0b4b60a65050f326d8ccbdafbe098f1bb2a042c685641b18a2b5d61d09354",
+    "orders.csv": "091c87ab5c0f54104104bbd612fb09d8cfde8aae01e36b0fef6c4a7ab84b625a",
+    "refunds.csv": "bcc8ffb8c8efbc7aa6841dfe264bdb8694cc7dc13b10d35aac13126c42f14ec7",
+    "shipping_lines.csv": "0bc5be263dd4c4c4d5ffe47dc41e9e92b5be2f835a20e5dbd7c0b98dd17f640c",
+    "transactions.csv": "483690262532f0e613e3fbb5b00640842c84a753668ac1a7e0321382a9db5826"
+   }
+  },
+  "t033_ship_speed": {
+   "question": "5c85ae1b71e7bb3ca8ee87d80cee760ef0e0e6a0e3856cee38bac06d53ef2187",
+   "key": "5b070bc997a849f918b425c19e8ea89f343341ef28941fb994001e45fa772938",
+   "pack": {
+    "README.md": "46a5843d42f8788f1531685a234c386362e7bb7c44afd029c958e13ac2f2e297",
+    "discount_applications.csv": "0320df7e3caaac13f300c46128313a25c85fa7b1f3a72117e11c904d881db12b",
+    "fulfillments.csv": "99a5229ac9cfba0dec2c846ade167464fb70a0fcc2e08a3dd44d33fa454e2ae5",
+    "line_discount_allocations.csv": "718ace697e5ffa3ab7d100771e5edd5a8855e4a01a38117b84db39d0bf923308",
+    "line_items.csv": "fbab59e1270a8a4fb47d4436e17185ee9b9b29d09a7210c2ea669d221893c1ab",
+    "line_tax_lines.csv": "2070d75829251fc9ebd39f351639b765352a8a4d0f56e410e098310264a325ba",
+    "order_tax_lines.csv": "1c9dc3b11201e1c2a7c420ac0692ba12a73c669cffc76a9cc7b472f91bf792d2",
+    "orders.csv": "5fb66d21903e7ce50ced9b23f308865d569dd1339642028c7f4626e334686e96",
+    "refunds.csv": "39f24bb80bf3a78d37475d3ca5f32abd1228fa11bf3aba146f23443063c96631",
+    "shipping_lines.csv": "781ceb967db0b1618ca8abfa05f08c728d8b95f861f5c6180a2cefe59c8e2db7",
+    "transactions.csv": "64f3d929535f07aee1027f452038cbce1aa403fe5d642f075b9cdd88be5359ee"
+   }
+  },
+  "t034_monthly_close": {
+   "question": "f2bb1d8c2092d4f3c962a29afa1faeb5a987767df7db64e2be1f1f9b74b90653",
+   "key": "58e83a020f48b1a9d13d8b10ca2ed8880aa1566752e44b4ff21ce4370f652a88",
+   "pack": {
+    "README.md": "92317384071b3d747f5c5db40b415fe7ba63a28007237878d12e32b4c866eb0f",
+    "discount_applications.csv": "bd42970d46fa677c6a0f6e0bbdb88683d84d56cadc1f25f5481a690e15144784",
+    "fulfillments.csv": "f202cea3f778356ee3f73d74b565752eb4fc08f203819684d74fc4614481fbc1",
+    "line_discount_allocations.csv": "e1524d732c24272ef24e43e13989ae9ab2e97cc003e67eca54f995382288486a",
+    "line_items.csv": "eb8890594f84e11812a8c998da79edbd1a0cef13b0b827433d70ce0b17484dea",
+    "line_tax_lines.csv": "0b00c7f96e8624bdc3926414ad623547d646279c440f89d4e3e6c7b4ee78c71a",
+    "order_tax_lines.csv": "c6f04e9bce261e555321d5f89a18d7bdb6ff290c2cd6ff100baecaac2e18f4f9",
+    "orders.csv": "0f2d075fdcfaa3e1bd003dac61de03bab607105f0a5c1b998fe6e29b119a6256",
+    "refunds.csv": "8c65a351a913a5f832304853115974d9265d9d3f0f201ee32711fc93d0e99598",
+    "shipping_lines.csv": "6557f1384b5e721839d3a1bc5c4fa7f174e4e34b32c2ecdd5c6f8abc51fb9892",
+    "transactions.csv": "c3dd3e97109e7868e424121d0d1b778d8c32bf8d5c4dc8f0cc85ba2030dbecde"
+   }
+  },
+  "t034_sales_tax": {
+   "question": "419ae2f602b144c52cc1e2566a80517704fd711851b08b2f9de57dbd932327c6",
+   "key": "026e48ba01303fe99ffcb4610b0fabdf15553a5f609859f9bdc156b6b256ac31",
+   "pack": {
+    "README.md": "9fb0bd08c4137f424c95783820ada5bb38580e16c83550521bf30bab75656120",
+    "discount_applications.csv": "8205ee6bf1611eb74a6487cb1c10c6abe27b5a575277bb2f3514817b2f628f35",
+    "fulfillments.csv": "8972fffd25e2aeb7e9aa6c5d75c5b903fd043183c17946d5113948beb0715a30",
+    "line_discount_allocations.csv": "859660df7569b5e57c83c2ff610bc2fc2eaa0cfda819e98cebeb2be66ff429ab",
+    "line_items.csv": "87ace0dbbb750591a2a0d18423c87b941b1d8d431b0718e329761cea5c6100ec",
+    "line_tax_lines.csv": "3ce4fa3a6bab749b28142b6eeb70a1204319a75945e65f970ba2dfa82f20dd44",
+    "order_tax_lines.csv": "758e7a7290c987f0d916547afa433d9a5a2f76aecf3bf376fac493cf852f20a6",
+    "orders.csv": "b29d0df6f92fcee7d562c54b7f782924783be963a209daaf5b33b06b8e30def3",
+    "refunds.csv": "46b3aec7a92d8028f8670c3e0966822f14f28ab227d0f0291df4a332364fafa5",
+    "shipping_lines.csv": "6d4d90f226d20aff221d7a67f011a58551173c9bf1e494f15da94e8280d84041",
+    "transactions.csv": "79868056f4175fa3da4dd1fe4b1d7da60d542aabff5f72dbc0c2d89ffa5b126f"
+   }
+  },
+  "t036_sales_tax": {
+   "question": "183fd0f2d41601cba906f5aa23340506f74a72ba3d6f076318bb0bb1e16cb712",
+   "key": "3f471f807510aaf3845535dc08d0ece6c8025e1f0e11e735e25a2594c9c6a6b4",
+   "pack": {
+    "README.md": "bfca5face6d6ee5711419d188563866cedaab4eb90a185abd79eec26dd5f3fbd",
+    "discount_applications.csv": "88f1ec0d162e118e2dc24f77f39f427434d89ea6bb93a69853d4aa7a4ee08f6a",
+    "fulfillments.csv": "2da340fb78993c4963d3fdfc8b6621d84b660d3bcd1be8f42ab0390d84b8a98a",
+    "line_discount_allocations.csv": "e42d98e6712dd49a863f8258119c1cf6b0332d477b88a8bc10cb2c2b5950bfbe",
+    "line_items.csv": "600290bfd0e2b524a2213d564a1f92976fa0993e47fe5fd69e35a7f6578b5d29",
+    "line_tax_lines.csv": "491b8259fb902f47a0d98675a206fc39e7b23ad6438c640690f4f9cf97c6e4bf",
+    "order_tax_lines.csv": "e177c5135d228796b61cfc44bcbc6eec9fa9de5d9d41a4c8c313a2e4b6b25672",
+    "orders.csv": "2a43bcbb3454c5f5c756a8bc932bf2e3a9505d2844ece44090914cc129247d62",
+    "refunds.csv": "6eb89d0e10208d0c60a20ff797278a2aeadba28669d96caad8a6b711f80600aa",
+    "shipping_lines.csv": "3f8a2ebbb0768914874f4caba9552f47046871580e7e18553058c463cc730efa",
+    "transactions.csv": "067d879f64eeeaea4e543ed78015cb0bbd2420b270a454b785ea64a8cfb9f9ad"
+   }
+  },
+  "t036_ship_speed": {
+   "question": "a9bd4c4d678384696489a7070709346a03875ed88f07ee72737ecaf230ddc84b",
+   "key": "05c4658ba229a4e6d9abd819692f7cd644547a627e7b7f9fbb5ebf5c7b7f2b16",
+   "pack": {
+    "README.md": "6bd1d6a8128c8f03435bcac24d9c3f294b46f7a0b941613f7b6bc43e0ad2e8f4",
+    "discount_applications.csv": "4019ff82732a4a9bb0c73ffad22f2dc9c66fb3b86e85bc428b0291388f0d3c60",
+    "fulfillments.csv": "d42dcfdda710a39cb61f7fec472ab1e8ec43d64c608805f30457a7e95f1e29ea",
+    "line_discount_allocations.csv": "fd20f543f91b80cff3adfa3f575b822d786accbfdecfa4e77f04230077ebd8ee",
+    "line_items.csv": "d0185d6ff7538c7c9bdf53a40d4ef8a3de1ad8c02f36f4c5cf95f55748544eb5",
+    "line_tax_lines.csv": "c6a29655f16589afa3a35b74b9b29944e2916ad234c798b212f938176dd1a9e2",
+    "order_tax_lines.csv": "7ef9ea4d7ff851b92869b4e071a23e198bd07374d647044b2a294d611eb3cfc8",
+    "orders.csv": "06d85fcd1b44b0a29924740a0950bc2909169ae85aa70f3f7231edd2ad1836cf",
+    "refunds.csv": "b3f06a95166dcff605bced674bd91a82c8798f8d5e0b4f7223f47dc1c87701d4",
+    "shipping_lines.csv": "9687469706372a846eacc950021fa6a2c23e5a447eff7cc9f90685981daaba43",
+    "transactions.csv": "3493e5e11dee6e516c0098297a1346412f2b3a6a5edf7590390da901db2ea7cc"
+   }
+  },
+  "t036_welcome_codes": {
+   "question": "fde6fe75518f96e2c06115f1b8d3d74860d3826b96154fa0863c0b766f09a660",
+   "key": "267269100482c9a868d18dd6df4f4d29307801f759b1594bfde0dd5ed023aefa",
+   "pack": {
+    "README.md": "91d53699d6227c9060d637070b2000d5dcc5f78c6673272dba643febf694445e",
+    "discount_applications.csv": "405a3b3dd9ba1063c1849e598b33fd7038a7973053ab971497187290c683c8c4",
+    "fulfillments.csv": "6ba5092554be4950ccf91ff0b721c78f5ae2fa2b41e1af0468ed1949c457cfa2",
+    "line_discount_allocations.csv": "3485a14b72830f29768843d6770a1c4fe49b2a3de9935176cbc3eb663eada5a2",
+    "line_items.csv": "dc6e3f6e03d323224f0c9590e836e9028ecf393d0a1956739fedfa2401a27a18",
+    "line_tax_lines.csv": "aade0af40aac23238ba7e09e92632e22e28cdafccb7c37d0fcf32d2f3ed8a327",
+    "order_tax_lines.csv": "f5e2d5d294de5b5fd0017537e52c6fe02ef6eb244e2a64c971eedb8c9f288f42",
+    "orders.csv": "5eb0ae13295d8d3294c8c27cb1f99e3f98e75bcf0142f179b5022a4089875285",
+    "refunds.csv": "10b14ccf2d78cf61e621303cd49c0cbba830d4076a30471708a92d5fee8231cd",
+    "shipping_lines.csv": "6e556142aaa711d181baf04d4ff28521b961d0aed00b15ddec61d121ed9ae027",
+    "transactions.csv": "5e804da3212efe4ba5cadd12e0659f94bdbd21d1933cc220c6fb44a318944c58"
+   }
+  },
+  "t037_monthly_close": {
+   "question": "bd7f4798e513aba1d1664b3f13b5b7bb5775c0573fae1e45523b698e7a21aa36",
+   "key": "a2cb184a69fe242420664d5d388edec633893d2360529de7545af3ba3100df17",
+   "pack": {
+    "README.md": "35a4720a016873cb0f4973b51352f29eddad8631566969799fa58137ff03ced0",
+    "discount_applications.csv": "f88f8769320b7d23719fe2e9575f8e3a7fab03a2f6af75d3e74ed7226a180f61",
+    "fulfillments.csv": "a9120f779365e56bac16c75e0fedc8f7a8c61ad8e24d5b63b8c134a55b646543",
+    "line_discount_allocations.csv": "8508663dea78d1c00c3e8bbe0026210bfd5e21360f38cb0863a2183143bddd3d",
+    "line_items.csv": "2cb1ef9247d671c466920e4385e364c621a8f2f2686188f298becd5302c7af96",
+    "line_tax_lines.csv": "48188ccb21876080e602da9902881eb3cc245864fa1babbcfbfa56f5c1507dae",
+    "order_tax_lines.csv": "049036deecc68565a8dd897117a72f64bc97b46dcf2d6f5928ac66f55c56dd30",
+    "orders.csv": "c47267aed4860daaa7c2a51a3cc80e7040dee5bd6a4903d96e03846bdc91c261",
+    "refunds.csv": "a719816e5a8b013853dabb93573ef074855968098980531e68f3825b14e950a0",
+    "shipping_lines.csv": "08c72abf7b41516aaf6d5f794460cdc1d1b5d6eab4b35fc94c9ddb69dae18ca6",
+    "transactions.csv": "9886d9ccd57d641b202908294c6177786fdc5fc185bdb9014e96170aa2b6be4a"
+   }
+  },
+  "t037_new_vs_returning": {
+   "question": "e841a9b79eca69801064b8eda407b2b15ec3e79034abce06addc2ac0b6e1ec2f",
+   "key": "67f7c15992518f3c13256dfbbad0b31dc5a0b58fdbc8fe7a50676e986551e8c0",
+   "pack": {
+    "README.md": "278a1cae34e5d9c5cabe4d709ae3b7d06b97a858633c43ebbc0917dee8b7e24c",
+    "discount_applications.csv": "2c2cc14798bca39c12251e8c4173efa3b9c7fc206c60a9aee7e7a4eb2b67dea6",
+    "fulfillments.csv": "278a5ec29be0f43112b3d9b3ebb58a877131aae064e77b935606dc877a05a728",
+    "line_discount_allocations.csv": "2c1558d4b7295b2ab59dfa4078a0cadfbbeb8f8c08032ace7726c359ba982b03",
+    "line_items.csv": "1985a3703b08723ca49480eb827a1c37fe45c1b039f8fd69780098d0d44a50a4",
+    "line_tax_lines.csv": "319513aa22740e915b2f426c3ca62fe781742d569e7f3161cdd510b2a72f3ef2",
+    "order_tax_lines.csv": "86bd7b63548ff970b8e464293d9ad0e29ac5fbc3bbe720de1b24c0b155a9166e",
+    "orders.csv": "b4b3b4f5c3e6fc6038bd991fa37f0eb42e8af64551bfa2c2e7b73cf29f0084e8",
+    "refunds.csv": "8264b029d379f59e697266cd8c1951edf4ac64a35128eb7f18440995feb1e41d",
+    "shipping_lines.csv": "e9f69a937e4662b9eb87880eec4cdd46c37122d56264eb66c8365f6c7c7773ea",
+    "transactions.csv": "29ab3660aef8d15e603c6c187904668a0a857245a99a3040d0b29997346a6285"
+   }
+  },
+  "t037_sales_tax": {
+   "question": "e11e518a62abd14cd35a3043de2ee117857d8e4cb9d1ae43a259bec36f604788",
+   "key": "0131f0cf977305cd101fed9cd97a8b484ad29754151697915f654e167e30a74d",
+   "pack": {
+    "README.md": "ceb14a03bbb6d5379a18f03b22033c03ab05c1991f87961a9ecaa1aaf4144af8",
+    "discount_applications.csv": "58224143addb0c4b74976554d08274cc7163d974951bf86b99e50320e96b649c",
+    "fulfillments.csv": "8d53006cb4d823d8b617c6ecc272f2306ba0c755c18c9e3a1ccf4e28dfd8b24f",
+    "line_discount_allocations.csv": "1fcefab269c0d7261073c34198fa3119d76a8e840662f9c0a3dd740a84849558",
+    "line_items.csv": "8cfc99e282107c3e210fc25245f3eaa4315e1d243d0f72b4a34c6aeff6ce13ef",
+    "line_tax_lines.csv": "2babc8af6c8f2fe95db7eaf9ef37b69e61fed4cd33cdeacaaaaba09aac253a0a",
+    "order_tax_lines.csv": "a3725cc909aef9677f7b3d6377159b39267f322ff6e77a25637af3aa6447d028",
+    "orders.csv": "30019e440730bbcc1ba8727099ac9e09acd44df1a6358e9c0888d94236ad0972",
+    "refunds.csv": "d7db2ca0e3bf0e6f014377309361f64c074c111eef4ba430420d9a032d03248e",
+    "shipping_lines.csv": "0301ac955b2512edcf683ce1ea789aeba349c19ad1029477ca9b249cb4fccef9",
+    "transactions.csv": "a1855368f4a6d4bf68022cb3031383d2cc2663efac30e1df7e27663055e0fa69"
+   }
+  },
+  "t038_new_vs_returning": {
+   "question": "e583808bafd5d19be9509ad66f392a1d2ca55a8287bcd60346a666037ea22610",
+   "key": "bb9b1c9a8cdbfd0d3df022a2598fcb59f31f28d2ee8bfd20f5d49798b235de25",
+   "pack": {
+    "README.md": "4650da802e861154ded91fd564049259fe8135892d71ddc7fa2542a7826ff58c",
+    "discount_applications.csv": "8e0a95eee507153e4a69e0169e55899262b347c3b0e84be19bcd310103710d01",
+    "fulfillments.csv": "60a9a64bfa18ec6667803078c0c0ef09cdf8c8d0b5e3592e6ba7340db660692a",
+    "line_discount_allocations.csv": "be705ac2ee76aa3472fae38784050e4100cb2cdbe00e179d0a65491b3cba3816",
+    "line_items.csv": "9c86e7dae03ab0d94a08bf9f08fbf7c8138e93803255f1cebfca8cfcf6970129",
+    "line_tax_lines.csv": "6a05b6a41d10c46adbce7f3116ea058c34cc37c63bc9bbe3d05fcff8bc07afa6",
+    "order_tax_lines.csv": "7e4ee0f0ab13882e8937a956a1cddf1d81c08ee3a4cf5614a0c929572171ce50",
+    "orders.csv": "d46e58c4e1c5eb9cc46be476cc41b04b94d8ded50132c9333d3f2b5b7c85d45c",
+    "refunds.csv": "9cd87a9cac0040618f08485bc5bd96de401502283babf7a02dc8145f9e87430a",
+    "shipping_lines.csv": "fca662631cdfe8b1a4f21bc704f64245721c50dde74a03b46f430fdba7cc9f9c",
+    "transactions.csv": "23da14f4c2615bb90aeada84d1ebf7c647c18fd93dd44aac2d12c13041da82ed"
+   }
+  },
+  "t038_welcome_codes": {
+   "question": "33e0f51a5a2db8ea98893f83c81e6e194044f88e5bf9428550a4010fa9ef10ac",
+   "key": "214d9e8285ed53e60730c7e160c69bce68e742dcde78d2b133ca0a41309b0ba1",
+   "pack": {
+    "README.md": "0f038bc5cc7aee15a34ed49b40a4345acdf070dd135bea7ce520d6c07383b832",
+    "discount_applications.csv": "46455628e8478d419ba8dcdf1abbc94a555cbfe1fe91c943a400e15ce1f4add9",
+    "fulfillments.csv": "e7021aa8f53c4745a0370277905e1d352300f3b6ae9728a31976354d8f943b07",
+    "line_discount_allocations.csv": "9a27a95b9360430bf4530bbd21e10a5c49329ae3d7f000f8cfb3f93f025ead0f",
+    "line_items.csv": "93796627c3fc873ebad99ac99a2a50ca4c63ce6f4a64f24596fe744a92200740",
+    "line_tax_lines.csv": "569a43d5fa9a4272a004c2c1252bf699b62bdee1b88eb9289c393e77ae54d240",
+    "order_tax_lines.csv": "f0b71b6814b388b0e3172071c0bb2980c0bc8910281d8759d9db778530fdf61d",
+    "orders.csv": "a2622a03acf9db6bbc3fd011ea25aee2180dd274d8741fcedd2133745633e8fc",
+    "refunds.csv": "84914d29918e42ad8b66ca8ef5be66df46f51ccb75d03405d54c561f7bc4569e",
+    "shipping_lines.csv": "c412ac277738dbb6cb1fe3c40ae7817a3d942a2185f75a19406d64c1fbd81e80",
+    "transactions.csv": "1cb781ce62db02beb77b1e033f0f2f1db2fdfa5dc9cfe1a95346093ac7cca6f8"
+   }
+  },
+  "t039_monthly_close": {
+   "question": "8c2f2131250b8b83655b56e15f660b9af7f6df7fd9af53bec8a80b03e1b9be53",
+   "key": "5625a057b2007a161897e240c801c32e3506e4a3bdf66c98afa6fc1609190432",
+   "pack": {
+    "README.md": "44ff40a3f780f893c34a722abd01c63bb7ca805f4d03d62370ffaba853214964",
+    "discount_applications.csv": "cd4c798a492dbf740b8e2d5e46dd4c418aa49a74a293086a28cf141af563d34d",
+    "fulfillments.csv": "2584096c7d2982afe8611b23b8c46ea98c768666732cc44e5b69245d0d97b3b0",
+    "line_discount_allocations.csv": "27a2f40d5e307ec6094bf827b6d4e4150f497946bddf90757f379365cf1550a5",
+    "line_items.csv": "206d99ae332f6390fecd2555a5ce41203d1073db06a64233ccf2cb383d09f3bb",
+    "line_tax_lines.csv": "9d25cbede2ab9d7bbc76ae319d3e186033f28d6db3ad8a2c6e6083e48f8674d5",
+    "order_tax_lines.csv": "9c58d0e7687b715553c0dc783d52e29c6c93c7438eb0d5daeb21bb02e144ecd8",
+    "orders.csv": "9e248af0d7c44e7169d6dbf3aaf114c054b368baca38727abcbeb8d98e8b10cf",
+    "refunds.csv": "0237e5288d1b60a83610edd90f5e61212a6ccfed4f46f902e4f01e4291342c08",
+    "shipping_lines.csv": "f93cbfb18d364166e717ddc9ab441f4aeaffd5b54557b54b3e291a6c14f1acd2",
+    "transactions.csv": "d3a13bcb9a7d186bde9924098cfb1b1de11e2dd92021e79fea31949fe44b5c73"
+   }
+  },
+  "t039_new_vs_returning": {
+   "question": "883fd75703e8fca24f34e92e92414d063c21774976a1e0d7ccb615a14ba66be8",
+   "key": "1be3b2cce79eab74b14cf39ae0b02bb2743c8a5d3568c255a80c3869f9e97282",
+   "pack": {
+    "README.md": "36bdc1c03320db71924846188cf3c9a8b641a39f005f14ca81635025c7b03293",
+    "discount_applications.csv": "06033413349dacec7d33efd99379d5d4ba72a4c17c40f1a6f6c5b40f98953a7c",
+    "fulfillments.csv": "8f1a874b2efe699dfea1816599345fb0a18c7fd25aedd09b12c469e2a99ef1e7",
+    "line_discount_allocations.csv": "500c818a7fb4bbf20c98174c9e161ac2080d9dff6144b4c4de3cc98e73224abd",
+    "line_items.csv": "f0002ac3fa9a53ea54a52400316d37b139fb7e6b3c6347bf98d2a9fc9af97bb4",
+    "line_tax_lines.csv": "79245667b6a0a035896cdb5fda467a092f1bba286b0c7f1b7d4a056d43c58d1d",
+    "order_tax_lines.csv": "259b6d48e9248da4615f51cc2744fa6cfab55dc500bcc8d9a526a891709aa03b",
+    "orders.csv": "51f7290ed89a8cafe1e960b01cf48cc9114e83e243aa5ee407785fb26e4dc9b1",
+    "refunds.csv": "0d95765dd8ee22050427b6456f48a6e7b499e08abe8f24efcee832770905c7e7",
+    "shipping_lines.csv": "7775e5c9f7aec59ec1f076cf9305d326436935751384e196ffb8f352794b4225",
+    "transactions.csv": "7292a7897be77fee095c29c965be9e9c18f537fd58744e0f2feb4dae1af772c4"
+   }
+  },
+  "t040_refunds_scorecard": {
+   "question": "e05f08eda05a8b9f86fe101212de9f30477d8153869a2db4bf1b54151486694d",
+   "key": "d74e3befd6eee741836d0116ef97194cb212b40cae11ec8f827e07a7e04d4318",
+   "pack": {
+    "README.md": "ffb7f8c402d0b0c2ac62a134a05aaffb7f9b071c029744aac3b90a6167c5a379",
+    "discount_applications.csv": "58c86abaa31b9ef71e30e2ff5d8aae56bea75842ea8cab928c097830d57a5cc4",
+    "fulfillments.csv": "7eeda6931c1b12be035691e7d4a1f0e87083fe6ef59a9ac29e4fb39439653cb9",
+    "line_discount_allocations.csv": "d7ea24ec8c1b0767cbf68b85e590e9b56fb648dc584f3fb3cba392f008697886",
+    "line_items.csv": "318d949df540bb1b0a0701278fbb058067a14ad0dae3512a68a044283a82630d",
+    "line_tax_lines.csv": "b0186ede5b837a9c2190e9236921073a166479a88a2950408f808ec7e3090198",
+    "order_tax_lines.csv": "bf46e28f11ab1b2f497ff3cf82001bf42140571e2e3a595606538162687412cd",
+    "orders.csv": "70cdf90be718560ad4ae7ec460ff401222734199cb8378069a5d3ed4fa001260",
+    "refunds.csv": "30ff66067ff3fefb5a4b09c20e32ae8b13687a2810a1a41cd480ceb32e38e79b",
+    "shipping_lines.csv": "456d276378cd1b5c7d15f7a5ae41df85fc452e0038f587399c0d58d395bbda6e",
+    "transactions.csv": "ffa9204092d48623b1e7a9d0624f39511f75da37440c3bb637290e3f92a08243"
+   }
+  },
+  "t041_new_vs_returning": {
+   "question": "8da8118faa556e38ec39bf498b32a494398e4593db683e9e908d79b493fcdf70",
+   "key": "6e84ecccc054c47b00b36178b375206062eaf4775948bb0a71b64e3053a56617",
+   "pack": {
+    "README.md": "0e7f53419867c7504366909f2712b7e3c6c1bdd8f57355c2743375380c00584d",
+    "discount_applications.csv": "391f41ac968d304da8dbee6a8b7afea94fa8fb26ef7aae284cc5a643ac6ca4c8",
+    "fulfillments.csv": "a06ae7401b2ce3aa4181a3ae9b5e5466714b84ea9b1b6eef002eb375b263cd4b",
+    "line_discount_allocations.csv": "6a3407b7b94a307debf2bb8174cbf9a07356f7ffa736dbae1541cb9bc82fe55a",
+    "line_items.csv": "5a3e4ef64fed486906ab0bc9b3d91bc6604bd8a852dae173a35aebdfb31d320a",
+    "line_tax_lines.csv": "1308c5cb95de49b95592d1a036095204fb992ee94465361039da389dd8db27f6",
+    "order_tax_lines.csv": "c8d4038d55cb1f962fd289ffea086838fb94d8d786eca8e7bad8e242bb3cc27c",
+    "orders.csv": "3cb49d8ee686befb85197641d0c9ebe23e3175f5b79dc65e107690f2fd9d63b1",
+    "refunds.csv": "80946aae203ea5d1470f563ca83c1fe939323247ceeeb8ad42bb9d35467da7ae",
+    "shipping_lines.csv": "11375bd6d0e5bed49b315ec5cbca58a667f5c1970bca816fd455eaf698332905",
+    "transactions.csv": "87502baedede4923a6aaf8b4158086459e2a73bd2501a89dd8f9cb8bae285b10"
+   }
+  }
+ }
+}

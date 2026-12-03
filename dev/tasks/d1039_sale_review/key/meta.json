@@ -1,0 +1,35 @@
+{
+ "id": "d1039_sale_review",
+ "world": 1039,
+ "split": "dev",
+ "family": "sale_review",
+ "title": "Memorial Day Sale review by product type",
+ "tests": "Sets recorded as component pieces; unpaid add-ons; replacements typed in by hand.",
+ "track": "operations",
+ "store": "Synthetic store: Skincare brand in the US, on Eastern time, selling in USD.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "skincare",
+ "export_at": "2026-12-01T03:46:00+00:00",
+ "orders": 22224,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "units_serums": 280,
+  "units_moisturizers": 112,
+  "units_cleansers": 138,
+  "units_sun_care": 101,
+  "units_kits": 57,
+  "sales_serums": 13296.31,
+  "sales_moisturizers": 4398.72,
+  "sales_cleansers": 3212.04,
+  "sales_sun_care": 2839.47,
+  "sales_kits": 1653.0
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "set_pieces",
+  "store_time",
+  "paid_status"
+ ]
+}

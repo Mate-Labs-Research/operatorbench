@@ -1,0 +1,30 @@
+{
+ "id": "d1012_disputes_quarter",
+ "world": 1012,
+ "split": "dev",
+ "family": "disputes_quarter",
+ "title": "Disputes opened in this quarter so far (October 1, 2026 through now)",
+ "tests": "Dispute fees are kept even on won disputes; open disputes in two statuses; refunds that failed or were swaps do not make an order refunded; the store can lose twice.",
+ "track": "finance",
+ "store": "Synthetic store: Home fitness brand in the US, on Pacific time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "fitness",
+ "export_at": "2026-12-01T11:58:00+00:00",
+ "orders": 25618,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "disputes_opened": 18,
+  "disputes_lost": 6,
+  "lost_cost": 2000.79,
+  "disputes_still_open": 11,
+  "still_open_amount": 2104.28,
+  "refunded_before_dispute": 1,
+  "refunded_before_dispute_cost": 719.7
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "dispute_fee"
+ ]
+}

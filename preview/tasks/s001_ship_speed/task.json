@@ -1,0 +1,27 @@
+{
+ "id": "s001_ship_speed",
+ "split": "preview",
+ "world": 1,
+ "store": "w001",
+ "store_zip": "preview/stores/w001.zip",
+ "store_orders": 9198,
+ "track": "operations",
+ "family": "ship_speed",
+ "title": "How fast October 2026's orders went out",
+ "fields": [
+  {
+   "name": "orders",
+   "type": "int"
+  },
+  {
+   "name": "first_parcel_within_3_business_days_pct",
+   "type": "percent"
+  },
+  {
+   "name": "not_fully_sent_by_cutoff",
+   "type": "int"
+  }
+ ],
+ "matched": true,
+ "key": "preview/tasks/s001_ship_speed/key/answer_key.json"
+}

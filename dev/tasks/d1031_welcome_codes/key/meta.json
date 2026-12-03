@@ -1,0 +1,35 @@
+{
+ "id": "d1031_welcome_codes",
+ "world": 1031,
+ "split": "dev",
+ "family": "welcome_codes",
+ "title": "Which welcome code brings in better customers",
+ "tests": "Checkout basket without add-ons accepted after payment; first paid order across all history.",
+ "track": "customers",
+ "store": "Synthetic store: Footwear brand in the US, on Pacific time, selling in USD.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "footwear",
+ "export_at": "2026-12-01T01:16:00+00:00",
+ "orders": 21442,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "start10_new_customers": 1573,
+  "start10_avg_basket": 288.48,
+  "start10_discount_total": 106105.97,
+  "start10_repeat_60d_pct": 16.4,
+  "welcome10_new_customers": 1422,
+  "welcome10_avg_basket": 361.68,
+  "welcome10_discount_total": 69052.18,
+  "welcome10_repeat_60d_pct": 16.74
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "addon",
+  "store_time",
+  "cancel_refund",
+  "no_feed",
+  "paid_status"
+ ]
+}

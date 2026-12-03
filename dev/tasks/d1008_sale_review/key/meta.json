@@ -1,0 +1,33 @@
+{
+ "id": "d1008_sale_review",
+ "world": 1008,
+ "split": "dev",
+ "family": "sale_review",
+ "title": "Labor Day Sale review by product type",
+ "tests": "Sets recorded as component pieces; unpaid add-ons; replacements typed in by hand.",
+ "track": "operations",
+ "store": "Synthetic store: Women's apparel brand in the US, on Eastern time, selling in USD.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "apparel",
+ "export_at": "2026-12-01T20:59:00+00:00",
+ "orders": 20601,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "units_pants": 715,
+  "units_tops": 525,
+  "units_no_product_type": 289,
+  "units_dresses": 166,
+  "sales_pants": 55617.67,
+  "sales_tops": 29944.06,
+  "sales_no_product_type": 11647.8,
+  "sales_dresses": 9363.75
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "imported",
+  "store_time",
+  "paid_status"
+ ]
+}

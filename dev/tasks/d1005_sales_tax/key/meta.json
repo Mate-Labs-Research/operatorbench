@@ -1,0 +1,37 @@
+{
+ "id": "d1005_sales_tax",
+ "world": 1005,
+ "split": "dev",
+ "family": "sales_tax",
+ "title": "Sales tax by state for the third quarter of 2026",
+ "tests": "Tax customers really paid, by shipping state, less tax really given back.",
+ "track": "finance",
+ "store": "Synthetic store: Wellness supplements brand in the US, on Mountain time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "supplements",
+ "export_at": "2026-12-01T15:46:00+00:00",
+ "orders": 22798,
+ "draw": "natural",
+ "trap_blind_answer": {
+  "sales_tax_ca": 12636.53,
+  "sales_tax_fl": 5945.59,
+  "sales_tax_tx": 5691.26,
+  "sales_tax_ny": 3512.08,
+  "sales_tax_il": 3340.87,
+  "sales_tax_nj": 2575.02,
+  "sales_tax_az": 2266.97,
+  "sales_tax_nc": 2244.76,
+  "sales_tax_pa": 2239.12,
+  "sales_tax_va": 2190.79,
+  "sales_tax_other_states": 19894.24,
+  "sales_tax_total": 62537.23
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "swap",
+  "addon",
+  "store_time"
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "d1032_disputes_quarter",
+ "split": "dev",
+ "world": 1032,
+ "store": "w1032",
+ "store_zip": "dev/stores/w1032_payments.zip",
+ "store_orders": 23498,
+ "track": "finance",
+ "family": "disputes_quarter",
+ "title": "Disputes opened in this quarter so far (October 1, 2026 through now)",
+ "fields": [
+  {
+   "name": "disputes_opened",
+   "type": "int"
+  },
+  {
+   "name": "disputes_lost",
+   "type": "int"
+  },
+  {
+   "name": "lost_cost",
+   "type": "money"
+  },
+  {
+   "name": "disputes_still_open",
+   "type": "int"
+  },
+  {
+   "name": "still_open_amount",
+   "type": "money"
+  },
+  {
+   "name": "refunded_before_dispute",
+   "type": "int"
+  },
+  {
+   "name": "refunded_before_dispute_cost",
+   "type": "money"
+  }
+ ],
+ "draw": "adversarial",
+ "control": false,
+ "key": "dev/tasks/d1032_disputes_quarter/key/answer_key.json",
+ "solution": "dev/tasks/d1032_disputes_quarter/SOLUTION.md"
+}

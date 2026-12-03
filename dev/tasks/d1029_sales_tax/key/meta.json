@@ -1,0 +1,30 @@
+{
+ "id": "d1029_sales_tax",
+ "world": 1029,
+ "split": "dev",
+ "family": "sales_tax",
+ "title": "Sales tax by state for the third quarter of 2026",
+ "tests": "Tax customers really paid, by shipping state, less tax really given back.",
+ "track": "finance",
+ "store": "Synthetic store: Specialty coffee roaster in the US, on Mountain time, selling in USD; runs returns through a portal; authorizes cards at checkout and captures them when orders ship.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "coffee",
+ "export_at": "2026-12-02T08:58:00+00:00",
+ "orders": 13484,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "sales_tax_fl": 1912.61,
+  "sales_tax_pa": 1309.77,
+  "sales_tax_il": 1133.05,
+  "sales_tax_mi": 874.87,
+  "sales_tax_va": 651.49,
+  "sales_tax_other_states": 0.0,
+  "sales_tax_total": 5881.79
+ },
+ "trap_blind_passes": true,
+ "control": true,
+ "mechanisms_moving_answer": [
+  "store_time"
+ ]
+}

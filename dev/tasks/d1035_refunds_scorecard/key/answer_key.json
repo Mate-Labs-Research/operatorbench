@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "name": "paid_orders",
+   "type": "int",
+   "truth": 2129
+  },
+  {
+   "name": "collected",
+   "type": "money",
+   "truth": 3034352.22
+  },
+  {
+   "name": "refunded_to_payment",
+   "type": "money",
+   "truth": 231017.48
+  },
+  {
+   "name": "store_credit_issued",
+   "type": "money",
+   "truth": 49332.11
+  },
+  {
+   "name": "refund_rate_pct",
+   "type": "percent",
+   "truth": 9.24
+  },
+  {
+   "name": "store_credit_share_pct",
+   "type": "percent",
+   "truth": 17.6
+  }
+ ]
+}

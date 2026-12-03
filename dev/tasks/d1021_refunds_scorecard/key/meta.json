@@ -1,0 +1,32 @@
+{
+ "id": "d1021_refunds_scorecard",
+ "world": 1021,
+ "split": "dev",
+ "family": "refunds_scorecard",
+ "title": "Refund scorecard for the third quarter of 2026",
+ "tests": "Money really collected and really paid back; hand-typed payments and failed refunds.",
+ "track": "finance",
+ "store": "Synthetic store: Skincare brand in the US, on Central time, selling in USD; runs returns through a portal that keeps a $5.00 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "skincare",
+ "export_at": "2026-12-02T14:52:00+00:00",
+ "orders": 22634,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "paid_orders": 8934,
+  "collected": 805681.66,
+  "refunded_to_payment": 2052.31,
+  "store_credit_issued": 0.0,
+  "refund_rate_pct": 0.25,
+  "store_credit_share_pct": 0.0
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "cancel_refund",
+  "no_feed",
+  "paid_status"
+ ]
+}

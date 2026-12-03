@@ -1,0 +1,33 @@
+{
+ "id": "d1013_payout_reconciliation",
+ "world": 1013,
+ "split": "dev",
+ "family": "payout_reconciliation",
+ "title": "Card payouts that landed in August 2026",
+ "tests": "Payouts by the day they landed; a rejected payout's sales reach the bank inside a later payout; payouts carry the previous month's sales; dispute fees sit apart from disputed amounts.",
+ "track": "finance",
+ "store": "Synthetic store: Footwear brand in the US, on Mountain time, selling in USD; runs returns through a portal; authorizes cards at checkout and captures them when orders ship.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "footwear",
+ "export_at": "2026-12-01T09:44:00+00:00",
+ "orders": 5839,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "deposited": 79430.01,
+  "card_sales_from_month_orders": 83705.34,
+  "card_sales_from_earlier_orders": 0.0,
+  "processing_fees": 2574.56,
+  "refunds": 6256.94,
+  "chargebacks": 210.76
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "failed_payout",
+  "payout_sent",
+  "payout_month",
+  "dispute_fee"
+ ]
+}

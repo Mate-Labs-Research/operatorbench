@@ -1,0 +1,30 @@
+{
+ "id": "d1034_disputes_quarter",
+ "world": 1034,
+ "split": "dev",
+ "family": "disputes_quarter",
+ "title": "Disputes opened in this quarter so far (October 1, 2026 through now)",
+ "tests": "Dispute fees are kept even on won disputes; open disputes in two statuses; refunds that failed or were swaps do not make an order refunded; the store can lose twice.",
+ "track": "finance",
+ "store": "Synthetic store: Home textiles brand selling bedding and bath in the US, on Central time, selling in USD.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "home_textiles",
+ "export_at": "2026-12-01T11:20:00+00:00",
+ "orders": 25107,
+ "draw": "natural",
+ "trap_blind_answer": {
+  "disputes_opened": 18,
+  "disputes_lost": 7,
+  "lost_cost": 1056.85,
+  "disputes_still_open": 7,
+  "still_open_amount": 1128.47,
+  "refunded_before_dispute": 2,
+  "refunded_before_dispute_cost": 229.52
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "dispute_fee"
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "id": "d1007_new_vs_returning",
+ "world": 1007,
+ "split": "dev",
+ "family": "new_vs_returning",
+ "title": "New versus returning customers in November 2026",
+ "tests": "First paid order across the store's whole history; paid orders only.",
+ "track": "customers",
+ "store": "Synthetic store: Toys and games brand in the US, on Central time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "toys",
+ "export_at": "2026-12-02T13:29:00+00:00",
+ "orders": 23705,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "new_customers": 3654,
+  "returning_customers": 1007,
+  "new_customer_orders": 3863,
+  "new_customer_product_sales": 267704.06,
+  "returning_customer_product_sales": 69243.1
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "addon",
+  "store_time",
+  "cancel_refund",
+  "kept_refund",
+  "return_status",
+  "no_feed",
+  "paid_status",
+  "order_count"
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "id": "d1038_sale_review",
+ "world": 1038,
+ "split": "dev",
+ "family": "sale_review",
+ "title": "Memorial Day Sale review by product type",
+ "tests": "Sets recorded as component pieces; unpaid add-ons; replacements typed in by hand.",
+ "track": "operations",
+ "store": "Synthetic store: Pet supplies brand in the US, on Pacific time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "pet",
+ "export_at": "2026-11-30T16:27:00+00:00",
+ "orders": 25735,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "units_beds": 154,
+  "units_food": 216,
+  "units_no_product_type": 220,
+  "units_bundles": 90,
+  "units_toys": 142,
+  "units_treats": 134,
+  "sales_beds": 9848.8,
+  "sales_food": 6649.74,
+  "sales_no_product_type": 5105.93,
+  "sales_bundles": 2070.0,
+  "sales_toys": 1337.44,
+  "sales_treats": 1258.67
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "set_pieces",
+  "store_time",
+  "no_feed",
+  "paid_status"
+ ]
+}

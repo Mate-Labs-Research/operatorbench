@@ -1,0 +1,36 @@
+{
+ "id": "d1012_monthly_close",
+ "world": 1012,
+ "split": "dev",
+ "family": "monthly_close",
+ "title": "Sales summary for November 2026",
+ "tests": "Paid sales, products only, returns by the date money really went back.",
+ "track": "finance",
+ "store": "Synthetic store: Home fitness brand in the US, on Pacific time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "fitness",
+ "export_at": "2026-12-01T11:58:00+00:00",
+ "orders": 25618,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "orders": 6305,
+  "gross_sales": 1292336.76,
+  "discounts": 287930.65,
+  "returns": 6765.31,
+  "net_sales": 997640.8,
+  "shipping": 50700.03,
+  "gift_card_sales": 1975.0
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "addon",
+  "store_time",
+  "cancel_refund",
+  "kept_refund",
+  "return_status",
+  "no_feed",
+  "paid_status"
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "name": "units_necklaces",
+   "type": "int",
+   "truth": 603
+  },
+  {
+   "name": "units_rings",
+   "type": "int",
+   "truth": 605
+  },
+  {
+   "name": "units_earrings",
+   "type": "int",
+   "truth": 691
+  },
+  {
+   "name": "units_no_product_type",
+   "type": "int",
+   "truth": 7
+  },
+  {
+   "name": "sales_necklaces",
+   "type": "money",
+   "truth": 234113.03
+  },
+  {
+   "name": "sales_rings",
+   "type": "money",
+   "truth": 151761.06
+  },
+  {
+   "name": "sales_earrings",
+   "type": "money",
+   "truth": 131831.28
+  },
+  {
+   "name": "sales_no_product_type",
+   "type": "money",
+   "truth": 909.95
+  }
+ ]
+}

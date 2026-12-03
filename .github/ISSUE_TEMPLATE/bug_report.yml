@@ -1,0 +1,45 @@
+name: Bug
+description: The harness, grader, generator, checks or docs do something wrong.
+title: "[bug] <what happens>"
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: part
+    attributes:
+      label: Part
+      options:
+        - harness (run.py, batch.py, agent.py, sandbox.py)
+        - grader (grade.py)
+        - generator (generator/)
+        - checks and scripts (scripts/, tests/, SHA256SUMS)
+        - docs
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens, and what you expected
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: The exact commands. Remove API keys and anything private first.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Output or traceback
+      render: text
+    validations:
+      required: false
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: "kit 1.0.0, Python 3.14, macOS 27 (or Linux with CB_SANDBOX=none)"
+    validations:
+      required: true

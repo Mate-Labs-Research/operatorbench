@@ -1,0 +1,34 @@
+{
+ "id": "d1038_new_vs_returning",
+ "world": 1038,
+ "split": "dev",
+ "family": "new_vs_returning",
+ "title": "New versus returning customers in July 2026",
+ "tests": "First paid order across the store's whole history; paid orders only.",
+ "track": "customers",
+ "store": "Synthetic store: Pet supplies brand in the US, on Pacific time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "pet",
+ "export_at": "2026-11-30T16:27:00+00:00",
+ "orders": 25735,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "new_customers": 1019,
+  "returning_customers": 1146,
+  "new_customer_orders": 1126,
+  "new_customer_product_sales": 36831.2,
+  "returning_customer_product_sales": 60264.26
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "cancel_refund",
+  "kept_refund",
+  "return_status",
+  "no_feed",
+  "paid_status",
+  "order_count"
+ ]
+}

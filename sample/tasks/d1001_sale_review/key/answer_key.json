@@ -1,0 +1,64 @@
+{
+ "fields": [
+  {
+   "name": "units_bags",
+   "type": "int",
+   "truth": 374
+  },
+  {
+   "name": "units_backpacks",
+   "type": "int",
+   "truth": 174
+  },
+  {
+   "name": "units_no_product_type",
+   "type": "int",
+   "truth": 311
+  },
+  {
+   "name": "units_apparel",
+   "type": "int",
+   "truth": 415
+  },
+  {
+   "name": "units_travel_kits",
+   "type": "int",
+   "truth": 64
+  },
+  {
+   "name": "units_accessories",
+   "type": "int",
+   "truth": 158
+  },
+  {
+   "name": "sales_bags",
+   "type": "money",
+   "truth": 32161.74
+  },
+  {
+   "name": "sales_backpacks",
+   "type": "money",
+   "truth": 22585.95
+  },
+  {
+   "name": "sales_no_product_type",
+   "type": "money",
+   "truth": 22578.6
+  },
+  {
+   "name": "sales_apparel",
+   "type": "money",
+   "truth": 21964.86
+  },
+  {
+   "name": "sales_travel_kits",
+   "type": "money",
+   "truth": 6016.0
+  },
+  {
+   "name": "sales_accessories",
+   "type": "money",
+   "truth": 4957.8
+  }
+ ]
+}

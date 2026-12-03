@@ -1,0 +1,1728 @@
+{
+ "overall": {
+  "v1|naive": {
+   "solved": 34,
+   "tasks": 378,
+   "rate": 0.08994708994708994,
+   "lo": 0.06508018457261819,
+   "hi": 0.12306484729399875,
+   "field_acc": 0.5943847072879331
+  },
+  "v1|scan_only": {
+   "solved": 41,
+   "tasks": 378,
+   "rate": 0.10846560846560846,
+   "lo": 0.08096595655698183,
+   "hi": 0.14384349322533627,
+   "field_acc": 0.6158900836320191
+  },
+  "v1|tells_gen": {
+   "solved": 72,
+   "tasks": 378,
+   "rate": 0.19047619047619047,
+   "lo": 0.15408060957344352,
+   "hi": 0.2330998338355512,
+   "field_acc": 0.6397849462365591
+  },
+  "v1|tells_v20": {
+   "solved": 43,
+   "tasks": 378,
+   "rate": 0.11375661375661375,
+   "lo": 0.08555851932647696,
+   "hi": 0.14972647843175577,
+   "field_acc": 0.6245519713261649
+  },
+  "v20|naive": {
+   "solved": 15,
+   "tasks": 150,
+   "rate": 0.1,
+   "lo": 0.06154083683597323,
+   "hi": 0.15843607448060176,
+   "field_acc": 0.5636503067484663
+  },
+  "v20|scan_only": {
+   "solved": 15,
+   "tasks": 150,
+   "rate": 0.1,
+   "lo": 0.06154083683597323,
+   "hi": 0.15843607448060176,
+   "field_acc": 0.5728527607361963
+  },
+  "v20|tells_gen": {
+   "solved": 20,
+   "tasks": 150,
+   "rate": 0.13333333333333333,
+   "lo": 0.08799732892586415,
+   "hi": 0.19698150644766288,
+   "field_acc": 0.5245398773006135
+  },
+  "v20|tells_v20": {
+   "solved": 69,
+   "tasks": 150,
+   "rate": 0.46,
+   "lo": 0.38223445858630034,
+   "hi": 0.5397632325453572,
+   "field_acc": 0.8404907975460123
+  }
+ },
+ "by_family": {
+  "v1|card_approvals|naive": {
+   "solved": 9,
+   "tasks": 9,
+   "rate": 1.0,
+   "lo": 0.7008472464490407,
+   "hi": 1.0,
+   "field_acc": 1.0
+  },
+  "v1|card_approvals|scan_only": {
+   "solved": 9,
+   "tasks": 9,
+   "rate": 1.0,
+   "lo": 0.7008472464490407,
+   "hi": 1.0,
+   "field_acc": 1.0
+  },
+  "v1|card_approvals|tells_gen": {
+   "solved": 9,
+   "tasks": 9,
+   "rate": 1.0,
+   "lo": 0.7008472464490407,
+   "hi": 1.0,
+   "field_acc": 1.0
+  },
+  "v1|card_approvals|tells_v20": {
+   "solved": 9,
+   "tasks": 9,
+   "rate": 1.0,
+   "lo": 0.7008472464490407,
+   "hi": 1.0,
+   "field_acc": 1.0
+  },
+  "v1|monthly_close|naive": {
+   "solved": 0,
+   "tasks": 41,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.08567044886890744,
+   "field_acc": 0.25435540069686413
+  },
+  "v1|monthly_close|scan_only": {
+   "solved": 0,
+   "tasks": 41,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.08567044886890744,
+   "field_acc": 0.25435540069686413
+  },
+  "v1|monthly_close|tells_gen": {
+   "solved": 0,
+   "tasks": 41,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.08567044886890744,
+   "field_acc": 0.24390243902439024
+  },
+  "v1|monthly_close|tells_v20": {
+   "solved": 0,
+   "tasks": 41,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.08567044886890744,
+   "field_acc": 0.24041811846689895
+  },
+  "v1|new_vs_returning|naive": {
+   "solved": 1,
+   "tasks": 41,
+   "rate": 0.024390243902439025,
+   "lo": 0.00431842027071648,
+   "hi": 0.12595347011678087,
+   "field_acc": 0.08780487804878048
+  },
+  "v1|new_vs_returning|scan_only": {
+   "solved": 1,
+   "tasks": 41,
+   "rate": 0.024390243902439025,
+   "lo": 0.00431842027071648,
+   "hi": 0.12595347011678087,
+   "field_acc": 0.08780487804878048
+  },
+  "v1|new_vs_returning|tells_gen": {
+   "solved": 3,
+   "tasks": 41,
+   "rate": 0.07317073170731707,
+   "lo": 0.025197373252564145,
+   "hi": 0.19427740017211292,
+   "field_acc": 0.1951219512195122
+  },
+  "v1|new_vs_returning|tells_v20": {
+   "solved": 0,
+   "tasks": 41,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.08567044886890744,
+   "field_acc": 0.08780487804878048
+  },
+  "v1|refunds_scorecard|naive": {
+   "solved": 0,
+   "tasks": 41,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.08567044886890744,
+   "field_acc": 0.4024390243902439
+  },
+  "v1|refunds_scorecard|scan_only": {
+   "solved": 0,
+   "tasks": 41,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.08567044886890744,
+   "field_acc": 0.4024390243902439
+  },
+  "v1|refunds_scorecard|tells_gen": {
+   "solved": 2,
+   "tasks": 41,
+   "rate": 0.04878048780487805,
+   "lo": 0.013480662282573552,
+   "hi": 0.16139266962351367,
+   "field_acc": 0.42276422764227645
+  },
+  "v1|refunds_scorecard|tells_v20": {
+   "solved": 0,
+   "tasks": 41,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.08567044886890744,
+   "field_acc": 0.3943089430894309
+  },
+  "v1|sale_review|naive": {
+   "solved": 0,
+   "tasks": 41,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.08567044886890744,
+   "field_acc": 0.5418994413407822
+  },
+  "v1|sale_review|scan_only": {
+   "solved": 0,
+   "tasks": 41,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.08567044886890744,
+   "field_acc": 0.5418994413407822
+  },
+  "v1|sale_review|tells_gen": {
+   "solved": 13,
+   "tasks": 41,
+   "rate": 0.3170731707317073,
+   "lo": 0.19564433205311735,
+   "hi": 0.46984485655745856,
+   "field_acc": 0.6368715083798883
+  },
+  "v1|sale_review|tells_v20": {
+   "solved": 2,
+   "tasks": 41,
+   "rate": 0.04878048780487805,
+   "lo": 0.013480662282573552,
+   "hi": 0.16139266962351367,
+   "field_acc": 0.6145251396648045
+  },
+  "v1|sales_tax|naive": {
+   "solved": 14,
+   "tasks": 41,
+   "rate": 0.34146341463414637,
+   "lo": 0.2155861736664346,
+   "hi": 0.4945044564627312,
+   "field_acc": 0.720873786407767
+  },
+  "v1|sales_tax|scan_only": {
+   "solved": 14,
+   "tasks": 41,
+   "rate": 0.34146341463414637,
+   "lo": 0.2155861736664346,
+   "hi": 0.4945044564627312,
+   "field_acc": 0.720873786407767
+  },
+  "v1|sales_tax|tells_gen": {
+   "solved": 7,
+   "tasks": 41,
+   "rate": 0.17073170731707318,
+   "lo": 0.08525143995273898,
+   "hi": 0.31262909954629764,
+   "field_acc": 0.6043689320388349
+  },
+  "v1|sales_tax|tells_v20": {
+   "solved": 9,
+   "tasks": 41,
+   "rate": 0.21951219512195122,
+   "lo": 0.12003040155386346,
+   "hi": 0.36705302098235293,
+   "field_acc": 0.6723300970873787
+  },
+  "v1|ship_speed|naive": {
+   "solved": 0,
+   "tasks": 41,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.08567044886890744,
+   "field_acc": 0.08130081300813008
+  },
+  "v1|ship_speed|scan_only": {
+   "solved": 1,
+   "tasks": 41,
+   "rate": 0.024390243902439025,
+   "lo": 0.00431842027071648,
+   "hi": 0.12595347011678087,
+   "field_acc": 0.2926829268292683
+  },
+  "v1|ship_speed|tells_gen": {
+   "solved": 9,
+   "tasks": 41,
+   "rate": 0.21951219512195122,
+   "lo": 0.12003040155386346,
+   "hi": 0.36705302098235293,
+   "field_acc": 0.4715447154471545
+  },
+  "v1|ship_speed|tells_v20": {
+   "solved": 1,
+   "tasks": 41,
+   "rate": 0.024390243902439025,
+   "lo": 0.00431842027071648,
+   "hi": 0.12595347011678087,
+   "field_acc": 0.23577235772357724
+  },
+  "v1|support_a|naive": {
+   "solved": 2,
+   "tasks": 41,
+   "rate": 0.04878048780487805,
+   "lo": 0.013480662282573552,
+   "hi": 0.16139266962351367,
+   "field_acc": 0.837037037037037
+  },
+  "v1|support_a|scan_only": {
+   "solved": 5,
+   "tasks": 41,
+   "rate": 0.12195121951219512,
+   "lo": 0.053232579973408245,
+   "hi": 0.25544507648844866,
+   "field_acc": 0.8696296296296296
+  },
+  "v1|support_a|tells_gen": {
+   "solved": 11,
+   "tasks": 41,
+   "rate": 0.2682926829268293,
+   "lo": 0.15694805281336685,
+   "hi": 0.41933825276002934,
+   "field_acc": 0.8977777777777778
+  },
+  "v1|support_a|tells_v20": {
+   "solved": 8,
+   "tasks": 41,
+   "rate": 0.1951219512195122,
+   "lo": 0.10234315749205929,
+   "hi": 0.34013882352556724,
+   "field_acc": 0.8903703703703704
+  },
+  "v1|support_b|naive": {
+   "solved": 7,
+   "tasks": 41,
+   "rate": 0.17073170731707318,
+   "lo": 0.08525143995273898,
+   "hi": 0.31262909954629764,
+   "field_acc": 0.8510324483775811
+  },
+  "v1|support_b|scan_only": {
+   "solved": 10,
+   "tasks": 41,
+   "rate": 0.24390243902439024,
+   "lo": 0.13824855751022433,
+   "hi": 0.39343630654458195,
+   "field_acc": 0.8864306784660767
+  },
+  "v1|support_b|tells_gen": {
+   "solved": 14,
+   "tasks": 41,
+   "rate": 0.34146341463414637,
+   "lo": 0.2155861736664346,
+   "hi": 0.4945044564627312,
+   "field_acc": 0.9056047197640118
+  },
+  "v1|support_b|tells_v20": {
+   "solved": 13,
+   "tasks": 41,
+   "rate": 0.3170731707317073,
+   "lo": 0.19564433205311735,
+   "hi": 0.46984485655745856,
+   "field_acc": 0.9011799410029498
+  },
+  "v1|welcome_codes|naive": {
+   "solved": 1,
+   "tasks": 41,
+   "rate": 0.024390243902439025,
+   "lo": 0.00431842027071648,
+   "hi": 0.12595347011678087,
+   "field_acc": 0.36890243902439024
+  },
+  "v1|welcome_codes|scan_only": {
+   "solved": 1,
+   "tasks": 41,
+   "rate": 0.024390243902439025,
+   "lo": 0.00431842027071648,
+   "hi": 0.12595347011678087,
+   "field_acc": 0.36890243902439024
+  },
+  "v1|welcome_codes|tells_gen": {
+   "solved": 4,
+   "tasks": 41,
+   "rate": 0.0975609756097561,
+   "lo": 0.0385964597529614,
+   "hi": 0.22547975519030555,
+   "field_acc": 0.4176829268292683
+  },
+  "v1|welcome_codes|tells_v20": {
+   "solved": 1,
+   "tasks": 41,
+   "rate": 0.024390243902439025,
+   "lo": 0.00431842027071648,
+   "hi": 0.12595347011678087,
+   "field_acc": 0.4054878048780488
+  },
+  "v20|card_approvals|naive": {
+   "solved": 6,
+   "tasks": 6,
+   "rate": 1.0,
+   "lo": 0.6096569663469354,
+   "hi": 0.9999999999999999,
+   "field_acc": 1.0
+  },
+  "v20|card_approvals|scan_only": {
+   "solved": 6,
+   "tasks": 6,
+   "rate": 1.0,
+   "lo": 0.6096569663469354,
+   "hi": 0.9999999999999999,
+   "field_acc": 1.0
+  },
+  "v20|card_approvals|tells_gen": {
+   "solved": 6,
+   "tasks": 6,
+   "rate": 1.0,
+   "lo": 0.6096569663469354,
+   "hi": 0.9999999999999999,
+   "field_acc": 1.0
+  },
+  "v20|card_approvals|tells_v20": {
+   "solved": 6,
+   "tasks": 6,
+   "rate": 1.0,
+   "lo": 0.6096569663469354,
+   "hi": 0.9999999999999999,
+   "field_acc": 1.0
+  },
+  "v20|monthly_close|naive": {
+   "solved": 0,
+   "tasks": 16,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.19361341827271994,
+   "field_acc": 0.2857142857142857
+  },
+  "v20|monthly_close|scan_only": {
+   "solved": 0,
+   "tasks": 16,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.19361341827271994,
+   "field_acc": 0.2857142857142857
+  },
+  "v20|monthly_close|tells_gen": {
+   "solved": 0,
+   "tasks": 16,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.19361341827271994,
+   "field_acc": 0.16964285714285715
+  },
+  "v20|monthly_close|tells_v20": {
+   "solved": 4,
+   "tasks": 16,
+   "rate": 0.25,
+   "lo": 0.10181901984237346,
+   "hi": 0.49498768929398645,
+   "field_acc": 0.6964285714285714
+  },
+  "v20|new_vs_returning|naive": {
+   "solved": 0,
+   "tasks": 16,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.19361341827271994,
+   "field_acc": 0.225
+  },
+  "v20|new_vs_returning|scan_only": {
+   "solved": 0,
+   "tasks": 16,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.19361341827271994,
+   "field_acc": 0.225
+  },
+  "v20|new_vs_returning|tells_gen": {
+   "solved": 0,
+   "tasks": 16,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.19361341827271994,
+   "field_acc": 0.0625
+  },
+  "v20|new_vs_returning|tells_v20": {
+   "solved": 3,
+   "tasks": 16,
+   "rate": 0.1875,
+   "lo": 0.06591478773586765,
+   "hi": 0.4300935986845823,
+   "field_acc": 0.725
+  },
+  "v20|refunds_scorecard|naive": {
+   "solved": 0,
+   "tasks": 16,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.19361341827271994,
+   "field_acc": 0.6041666666666666
+  },
+  "v20|refunds_scorecard|scan_only": {
+   "solved": 0,
+   "tasks": 16,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.19361341827271994,
+   "field_acc": 0.6041666666666666
+  },
+  "v20|refunds_scorecard|tells_gen": {
+   "solved": 0,
+   "tasks": 16,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.19361341827271994,
+   "field_acc": 0.3125
+  },
+  "v20|refunds_scorecard|tells_v20": {
+   "solved": 16,
+   "tasks": 16,
+   "rate": 1.0,
+   "lo": 0.8063865817272802,
+   "hi": 1.0,
+   "field_acc": 1.0
+  },
+  "v20|sale_review|naive": {
+   "solved": 0,
+   "tasks": 16,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.19361341827271994,
+   "field_acc": 0.5373134328358209
+  },
+  "v20|sale_review|scan_only": {
+   "solved": 0,
+   "tasks": 16,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.19361341827271994,
+   "field_acc": 0.5373134328358209
+  },
+  "v20|sale_review|tells_gen": {
+   "solved": 1,
+   "tasks": 16,
+   "rate": 0.0625,
+   "lo": 0.01111905730833121,
+   "hi": 0.2832926836802987,
+   "field_acc": 0.44776119402985076
+  },
+  "v20|sale_review|tells_v20": {
+   "solved": 13,
+   "tasks": 16,
+   "rate": 0.8125,
+   "lo": 0.5699064013154177,
+   "hi": 0.9340852122641324,
+   "field_acc": 0.9253731343283582
+  },
+  "v20|sales_tax|naive": {
+   "solved": 0,
+   "tasks": 16,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.19361341827271994,
+   "field_acc": 0.12337662337662338
+  },
+  "v20|sales_tax|scan_only": {
+   "solved": 0,
+   "tasks": 16,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.19361341827271994,
+   "field_acc": 0.12337662337662338
+  },
+  "v20|sales_tax|tells_gen": {
+   "solved": 0,
+   "tasks": 16,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.19361341827271994,
+   "field_acc": 0.2597402597402597
+  },
+  "v20|sales_tax|tells_v20": {
+   "solved": 1,
+   "tasks": 16,
+   "rate": 0.0625,
+   "lo": 0.01111905730833121,
+   "hi": 0.2832926836802987,
+   "field_acc": 0.5194805194805194
+  },
+  "v20|ship_speed|naive": {
+   "solved": 0,
+   "tasks": 16,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.19361341827271994,
+   "field_acc": 0.16666666666666666
+  },
+  "v20|ship_speed|scan_only": {
+   "solved": 0,
+   "tasks": 16,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.19361341827271994,
+   "field_acc": 0.22916666666666666
+  },
+  "v20|ship_speed|tells_gen": {
+   "solved": 0,
+   "tasks": 16,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.19361341827271994,
+   "field_acc": 0.2708333333333333
+  },
+  "v20|ship_speed|tells_v20": {
+   "solved": 12,
+   "tasks": 16,
+   "rate": 0.75,
+   "lo": 0.5050123107060135,
+   "hi": 0.8981809801576265,
+   "field_acc": 0.9166666666666666
+  },
+  "v20|support_a|naive": {
+   "solved": 4,
+   "tasks": 16,
+   "rate": 0.25,
+   "lo": 0.10181901984237346,
+   "hi": 0.49498768929398645,
+   "field_acc": 0.8522727272727273
+  },
+  "v20|support_a|scan_only": {
+   "solved": 4,
+   "tasks": 16,
+   "rate": 0.25,
+   "lo": 0.10181901984237346,
+   "hi": 0.49498768929398645,
+   "field_acc": 0.8712121212121212
+  },
+  "v20|support_a|tells_gen": {
+   "solved": 6,
+   "tasks": 16,
+   "rate": 0.375,
+   "lo": 0.18480982554752806,
+   "hi": 0.613593529020652,
+   "field_acc": 0.9128787878787878
+  },
+  "v20|support_a|tells_v20": {
+   "solved": 6,
+   "tasks": 16,
+   "rate": 0.375,
+   "lo": 0.18480982554752806,
+   "hi": 0.613593529020652,
+   "field_acc": 0.9128787878787878
+  },
+  "v20|support_b|naive": {
+   "solved": 5,
+   "tasks": 16,
+   "rate": 0.3125,
+   "lo": 0.14164435051961052,
+   "hi": 0.5559606813326594,
+   "field_acc": 0.8825757575757576
+  },
+  "v20|support_b|scan_only": {
+   "solved": 5,
+   "tasks": 16,
+   "rate": 0.3125,
+   "lo": 0.14164435051961052,
+   "hi": 0.5559606813326594,
+   "field_acc": 0.8977272727272727
+  },
+  "v20|support_b|tells_gen": {
+   "solved": 7,
+   "tasks": 16,
+   "rate": 0.4375,
+   "lo": 0.2309836333518552,
+   "hi": 0.6682180439322347,
+   "field_acc": 0.9356060606060606
+  },
+  "v20|support_b|tells_v20": {
+   "solved": 7,
+   "tasks": 16,
+   "rate": 0.4375,
+   "lo": 0.2309836333518552,
+   "hi": 0.6682180439322347,
+   "field_acc": 0.9356060606060606
+  },
+  "v20|welcome_codes|naive": {
+   "solved": 0,
+   "tasks": 16,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.19361341827271994,
+   "field_acc": 0.359375
+  },
+  "v20|welcome_codes|scan_only": {
+   "solved": 0,
+   "tasks": 16,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.19361341827271994,
+   "field_acc": 0.359375
+  },
+  "v20|welcome_codes|tells_gen": {
+   "solved": 0,
+   "tasks": 16,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.19361341827271994,
+   "field_acc": 0.0390625
+  },
+  "v20|welcome_codes|tells_v20": {
+   "solved": 1,
+   "tasks": 16,
+   "rate": 0.0625,
+   "lo": 0.01111905730833121,
+   "hi": 0.2832926836802987,
+   "field_acc": 0.8125
+  }
+ },
+ "by_draw": {
+  "v1|adversarial|naive": {
+   "solved": 18,
+   "tasks": 232,
+   "rate": 0.07758620689655173,
+   "lo": 0.04963750226425734,
+   "hi": 0.11929622274439255,
+   "field_acc": 0.4274661508704062
+  },
+  "v1|adversarial|scan_only": {
+   "solved": 19,
+   "tasks": 232,
+   "rate": 0.08189655172413793,
+   "lo": 0.053053996181888705,
+   "hi": 0.12435999693891779,
+   "field_acc": 0.44165054803352677
+  },
+  "v1|adversarial|tells_gen": {
+   "solved": 37,
+   "tasks": 232,
+   "rate": 0.15948275862068967,
+   "lo": 0.11797348747578082,
+   "hi": 0.21208533166384516,
+   "field_acc": 0.4558349451966473
+  },
+  "v1|adversarial|tells_v20": {
+   "solved": 15,
+   "tasks": 232,
+   "rate": 0.06465517241379311,
+   "lo": 0.03956951837514469,
+   "hi": 0.10392340229703528,
+   "field_acc": 0.437137330754352
+  },
+  "v1|natural|naive": {
+   "solved": 16,
+   "tasks": 146,
+   "rate": 0.1095890410958904,
+   "lo": 0.06858949770917319,
+   "hi": 0.17060709389155718,
+   "field_acc": 0.7384529771841959
+  },
+  "v1|natural|scan_only": {
+   "solved": 22,
+   "tasks": 146,
+   "rate": 0.1506849315068493,
+   "lo": 0.1016638993381026,
+   "hi": 0.21761726156781408,
+   "field_acc": 0.7662771285475793
+  },
+  "v1|natural|tells_gen": {
+   "solved": 35,
+   "tasks": 146,
+   "rate": 0.23972602739726026,
+   "lo": 0.1777170167737743,
+   "hi": 0.315080710960046,
+   "field_acc": 0.798553144129104
+  },
+  "v1|natural|tells_v20": {
+   "solved": 28,
+   "tasks": 146,
+   "rate": 0.1917808219178082,
+   "lo": 0.13615085695136858,
+   "hi": 0.26321487325973436,
+   "field_acc": 0.7863105175292153
+  },
+  "v20|adversarial|naive": {
+   "solved": 15,
+   "tasks": 150,
+   "rate": 0.1,
+   "lo": 0.06154083683597323,
+   "hi": 0.15843607448060176,
+   "field_acc": 0.5636503067484663
+  },
+  "v20|adversarial|scan_only": {
+   "solved": 15,
+   "tasks": 150,
+   "rate": 0.1,
+   "lo": 0.06154083683597323,
+   "hi": 0.15843607448060176,
+   "field_acc": 0.5728527607361963
+  },
+  "v20|adversarial|tells_gen": {
+   "solved": 20,
+   "tasks": 150,
+   "rate": 0.13333333333333333,
+   "lo": 0.08799732892586415,
+   "hi": 0.19698150644766288,
+   "field_acc": 0.5245398773006135
+  },
+  "v20|adversarial|tells_v20": {
+   "solved": 69,
+   "tasks": 150,
+   "rate": 0.46,
+   "lo": 0.38223445858630034,
+   "hi": 0.5397632325453572,
+   "field_acc": 0.8404907975460123
+  }
+ },
+ "by_mechanism": {
+  "v1|addon|naive": {
+   "solved": 7,
+   "tasks": 58,
+   "rate": 0.1206896551724138,
+   "lo": 0.059708902448596696,
+   "hi": 0.22879592278231584,
+   "field_acc": 0.4065934065934066
+  },
+  "v1|addon|scan_only": {
+   "solved": 7,
+   "tasks": 58,
+   "rate": 0.1206896551724138,
+   "lo": 0.059708902448596696,
+   "hi": 0.22879592278231584,
+   "field_acc": 0.4065934065934066
+  },
+  "v1|addon|tells_v20": {
+   "solved": 2,
+   "tasks": 58,
+   "rate": 0.034482758620689655,
+   "lo": 0.009507728866485675,
+   "hi": 0.11729364755327057,
+   "field_acc": 0.3978021978021978
+  },
+  "v1|addon|tells_gen": {
+   "solved": 0,
+   "tasks": 58,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.062119996895293766,
+   "field_acc": 0.3516483516483517
+  },
+  "v1|approval_status|naive": {
+   "solved": 9,
+   "tasks": 9,
+   "rate": 1.0,
+   "lo": 0.7008472464490407,
+   "hi": 1.0,
+   "field_acc": 1.0
+  },
+  "v1|approval_status|scan_only": {
+   "solved": 9,
+   "tasks": 9,
+   "rate": 1.0,
+   "lo": 0.7008472464490407,
+   "hi": 1.0,
+   "field_acc": 1.0
+  },
+  "v1|approval_status|tells_v20": {
+   "solved": 9,
+   "tasks": 9,
+   "rate": 1.0,
+   "lo": 0.7008472464490407,
+   "hi": 1.0,
+   "field_acc": 1.0
+  },
+  "v1|approval_status|tells_gen": {
+   "solved": 9,
+   "tasks": 9,
+   "rate": 1.0,
+   "lo": 0.7008472464490407,
+   "hi": 1.0,
+   "field_acc": 1.0
+  },
+  "v1|cancel_refund|naive": {
+   "solved": 0,
+   "tasks": 96,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.03847694748481595,
+   "field_acc": 0.20186335403726707
+  },
+  "v1|cancel_refund|scan_only": {
+   "solved": 0,
+   "tasks": 96,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.03847694748481595,
+   "field_acc": 0.20186335403726707
+  },
+  "v1|cancel_refund|tells_v20": {
+   "solved": 0,
+   "tasks": 96,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.03847694748481595,
+   "field_acc": 0.2236024844720497
+  },
+  "v1|cancel_refund|tells_gen": {
+   "solved": 1,
+   "tasks": 96,
+   "rate": 0.010416666666666666,
+   "lo": 0.001841122818436635,
+   "hi": 0.056667554927112326,
+   "field_acc": 0.265527950310559
+  },
+  "v1|failed_refund|naive": {
+   "solved": 0,
+   "tasks": 20,
+   "rate": 0.0,
+   "lo": -1.3877787807814457e-17,
+   "hi": 0.16113012549493322,
+   "field_acc": 0.35526315789473684
+  },
+  "v1|failed_refund|scan_only": {
+   "solved": 0,
+   "tasks": 20,
+   "rate": 0.0,
+   "lo": -1.3877787807814457e-17,
+   "hi": 0.16113012549493322,
+   "field_acc": 0.35526315789473684
+  },
+  "v1|failed_refund|tells_v20": {
+   "solved": 0,
+   "tasks": 20,
+   "rate": 0.0,
+   "lo": -1.3877787807814457e-17,
+   "hi": 0.16113012549493322,
+   "field_acc": 0.3355263157894737
+  },
+  "v1|failed_refund|tells_gen": {
+   "solved": 0,
+   "tasks": 20,
+   "rate": 0.0,
+   "lo": -1.3877787807814457e-17,
+   "hi": 0.16113012549493322,
+   "field_acc": 0.3223684210526316
+  },
+  "v1|false_fulfillment|naive": {
+   "solved": 0,
+   "tasks": 4,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.48990002040399916,
+   "field_acc": 0.0
+  },
+  "v1|false_fulfillment|scan_only": {
+   "solved": 0,
+   "tasks": 4,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.48990002040399916,
+   "field_acc": 0.08333333333333333
+  },
+  "v1|false_fulfillment|tells_v20": {
+   "solved": 0,
+   "tasks": 4,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.48990002040399916,
+   "field_acc": 0.08333333333333333
+  },
+  "v1|false_fulfillment|tells_gen": {
+   "solved": 0,
+   "tasks": 4,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.48990002040399916,
+   "field_acc": 0.08333333333333333
+  },
+  "v1|imported|naive": {
+   "solved": 0,
+   "tasks": 4,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.48990002040399916,
+   "field_acc": 0.2857142857142857
+  },
+  "v1|imported|scan_only": {
+   "solved": 0,
+   "tasks": 4,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.48990002040399916,
+   "field_acc": 0.2857142857142857
+  },
+  "v1|imported|tells_v20": {
+   "solved": 0,
+   "tasks": 4,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.48990002040399916,
+   "field_acc": 0.32142857142857145
+  },
+  "v1|imported|tells_gen": {
+   "solved": 0,
+   "tasks": 4,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.48990002040399916,
+   "field_acc": 0.32142857142857145
+  },
+  "v1|kept_refund|naive": {
+   "solved": 0,
+   "tasks": 48,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.0741026511527422,
+   "field_acc": 0.13732394366197184
+  },
+  "v1|kept_refund|scan_only": {
+   "solved": 0,
+   "tasks": 48,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.0741026511527422,
+   "field_acc": 0.13732394366197184
+  },
+  "v1|kept_refund|tells_v20": {
+   "solved": 0,
+   "tasks": 48,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.0741026511527422,
+   "field_acc": 0.13732394366197184
+  },
+  "v1|kept_refund|tells_gen": {
+   "solved": 1,
+   "tasks": 48,
+   "rate": 0.020833333333333332,
+   "lo": 0.003687015979399688,
+   "hi": 0.10899469137531158,
+   "field_acc": 0.18309859154929578
+  },
+  "v1|no_feed|naive": {
+   "solved": 0,
+   "tasks": 2,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.6576280471103807,
+   "field_acc": 0.16666666666666666
+  },
+  "v1|no_feed|scan_only": {
+   "solved": 1,
+   "tasks": 2,
+   "rate": 0.5,
+   "lo": 0.09452865480086614,
+   "hi": 0.9054713451991339,
+   "field_acc": 0.5
+  },
+  "v1|no_feed|tells_v20": {
+   "solved": 1,
+   "tasks": 2,
+   "rate": 0.5,
+   "lo": 0.09452865480086614,
+   "hi": 0.9054713451991339,
+   "field_acc": 0.5
+  },
+  "v1|no_feed|tells_gen": {
+   "solved": 1,
+   "tasks": 2,
+   "rate": 0.5,
+   "lo": 0.09452865480086614,
+   "hi": 0.9054713451991339,
+   "field_acc": 0.5
+  },
+  "v1|order_count|naive": {
+   "solved": 1,
+   "tasks": 41,
+   "rate": 0.024390243902439025,
+   "lo": 0.00431842027071648,
+   "hi": 0.12595347011678087,
+   "field_acc": 0.08780487804878048
+  },
+  "v1|order_count|scan_only": {
+   "solved": 1,
+   "tasks": 41,
+   "rate": 0.024390243902439025,
+   "lo": 0.00431842027071648,
+   "hi": 0.12595347011678087,
+   "field_acc": 0.08780487804878048
+  },
+  "v1|order_count|tells_v20": {
+   "solved": 0,
+   "tasks": 41,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.08567044886890744,
+   "field_acc": 0.08780487804878048
+  },
+  "v1|order_count|tells_gen": {
+   "solved": 3,
+   "tasks": 41,
+   "rate": 0.07317073170731707,
+   "lo": 0.025197373252564145,
+   "hi": 0.19427740017211292,
+   "field_acc": 0.1951219512195122
+  },
+  "v1|paid_status|naive": {
+   "solved": 0,
+   "tasks": 222,
+   "rate": 0.0,
+   "lo": -1.734723475976807e-18,
+   "hi": 0.017010152248301463,
+   "field_acc": 0.3115942028985507
+  },
+  "v1|paid_status|scan_only": {
+   "solved": 0,
+   "tasks": 222,
+   "rate": 0.0,
+   "lo": -1.734723475976807e-18,
+   "hi": 0.017010152248301463,
+   "field_acc": 0.3289855072463768
+  },
+  "v1|paid_status|tells_v20": {
+   "solved": 0,
+   "tasks": 222,
+   "rate": 0.0,
+   "lo": -1.734723475976807e-18,
+   "hi": 0.017010152248301463,
+   "field_acc": 0.34492753623188405
+  },
+  "v1|paid_status|tells_gen": {
+   "solved": 25,
+   "tasks": 222,
+   "rate": 0.11261261261261261,
+   "lo": 0.07744972413509293,
+   "hi": 0.16095453796719467,
+   "field_acc": 0.3963768115942029
+  },
+  "v1|return_status|naive": {
+   "solved": 1,
+   "tasks": 73,
+   "rate": 0.0136986301369863,
+   "lo": 0.0024221890927605197,
+   "hi": 0.0735991326912731,
+   "field_acc": 0.17391304347826086
+  },
+  "v1|return_status|scan_only": {
+   "solved": 1,
+   "tasks": 73,
+   "rate": 0.0136986301369863,
+   "lo": 0.0024221890927605197,
+   "hi": 0.0735991326912731,
+   "field_acc": 0.17391304347826086
+  },
+  "v1|return_status|tells_v20": {
+   "solved": 0,
+   "tasks": 73,
+   "rate": 0.0,
+   "lo": -3.469446951953614e-18,
+   "hi": 0.04999375338358389,
+   "field_acc": 0.16475972540045766
+  },
+  "v1|return_status|tells_gen": {
+   "solved": 2,
+   "tasks": 73,
+   "rate": 0.0273972602739726,
+   "lo": 0.007545600452515573,
+   "hi": 0.09450328973196781,
+   "field_acc": 0.20594965675057209
+  },
+  "v1|set_pieces|naive": {
+   "solved": 0,
+   "tasks": 28,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.12064720365810762,
+   "field_acc": 0.5538461538461539
+  },
+  "v1|set_pieces|scan_only": {
+   "solved": 0,
+   "tasks": 28,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.12064720365810762,
+   "field_acc": 0.5538461538461539
+  },
+  "v1|set_pieces|tells_v20": {
+   "solved": 2,
+   "tasks": 28,
+   "rate": 0.07142857142857142,
+   "lo": 0.019811647447770794,
+   "hi": 0.2264573842591786,
+   "field_acc": 0.65
+  },
+  "v1|set_pieces|tells_gen": {
+   "solved": 9,
+   "tasks": 28,
+   "rate": 0.32142857142857145,
+   "lo": 0.1793304754342074,
+   "hi": 0.5066149544436882,
+   "field_acc": 0.6692307692307692
+  },
+  "v1|shipping_basis|naive": {
+   "solved": 0,
+   "tasks": 41,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.08567044886890744,
+   "field_acc": 0.25435540069686413
+  },
+  "v1|shipping_basis|scan_only": {
+   "solved": 0,
+   "tasks": 41,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.08567044886890744,
+   "field_acc": 0.25435540069686413
+  },
+  "v1|shipping_basis|tells_v20": {
+   "solved": 0,
+   "tasks": 41,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.08567044886890744,
+   "field_acc": 0.24041811846689895
+  },
+  "v1|shipping_basis|tells_gen": {
+   "solved": 0,
+   "tasks": 41,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.08567044886890744,
+   "field_acc": 0.24390243902439024
+  },
+  "v1|shop_cash|naive": {
+   "solved": 0,
+   "tasks": 9,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.2991527535509594,
+   "field_acc": 0.46296296296296297
+  },
+  "v1|shop_cash|scan_only": {
+   "solved": 0,
+   "tasks": 9,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.2991527535509594,
+   "field_acc": 0.46296296296296297
+  },
+  "v1|shop_cash|tells_v20": {
+   "solved": 0,
+   "tasks": 9,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.2991527535509594,
+   "field_acc": 0.46296296296296297
+  },
+  "v1|shop_cash|tells_gen": {
+   "solved": 0,
+   "tasks": 9,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.2991527535509594,
+   "field_acc": 0.48148148148148145
+  },
+  "v1|store_time|naive": {
+   "solved": 15,
+   "tasks": 283,
+   "rate": 0.053003533568904596,
+   "lo": 0.03238034073727175,
+   "hi": 0.08559975698913894,
+   "field_acc": 0.4114906832298137
+  },
+  "v1|store_time|scan_only": {
+   "solved": 16,
+   "tasks": 283,
+   "rate": 0.05653710247349823,
+   "lo": 0.03509651090731028,
+   "hi": 0.08985607616513669,
+   "field_acc": 0.4249482401656315
+  },
+  "v1|store_time|tells_v20": {
+   "solved": 12,
+   "tasks": 283,
+   "rate": 0.04240282685512368,
+   "lo": 0.024419720754023287,
+   "hi": 0.07264290893427858,
+   "field_acc": 0.427536231884058
+  },
+  "v1|store_time|tells_gen": {
+   "solved": 36,
+   "tasks": 283,
+   "rate": 0.127208480565371,
+   "lo": 0.09331831306870968,
+   "hi": 0.17108406092446282,
+   "field_acc": 0.4492753623188406
+  },
+  "v1|swap|naive": {
+   "solved": 0,
+   "tasks": 18,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.1758845505823749,
+   "field_acc": 0.5054347826086957
+  },
+  "v1|swap|scan_only": {
+   "solved": 0,
+   "tasks": 18,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.1758845505823749,
+   "field_acc": 0.5054347826086957
+  },
+  "v1|swap|tells_v20": {
+   "solved": 0,
+   "tasks": 18,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.1758845505823749,
+   "field_acc": 0.4945652173913043
+  },
+  "v1|swap|tells_gen": {
+   "solved": 0,
+   "tasks": 18,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.1758845505823749,
+   "field_acc": 0.483695652173913
+  },
+  "v1|test_flag|naive": {
+   "solved": 0,
+   "tasks": 24,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.13798057582897535,
+   "field_acc": 0.36538461538461536
+  },
+  "v1|test_flag|scan_only": {
+   "solved": 0,
+   "tasks": 24,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.13798057582897535,
+   "field_acc": 0.36538461538461536
+  },
+  "v1|test_flag|tells_v20": {
+   "solved": 0,
+   "tasks": 24,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.13798057582897535,
+   "field_acc": 0.36538461538461536
+  },
+  "v1|test_flag|tells_gen": {
+   "solved": 4,
+   "tasks": 24,
+   "rate": 0.16666666666666666,
+   "lo": 0.06678568000728924,
+   "hi": 0.3585347038786943,
+   "field_acc": 0.532051282051282
+  },
+  "v1|typed_payment|naive": {
+   "solved": 0,
+   "tasks": 6,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.3903430336530645,
+   "field_acc": 0.20588235294117646
+  },
+  "v1|typed_payment|scan_only": {
+   "solved": 0,
+   "tasks": 6,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.3903430336530645,
+   "field_acc": 0.23529411764705882
+  },
+  "v1|typed_payment|tells_v20": {
+   "solved": 0,
+   "tasks": 6,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.3903430336530645,
+   "field_acc": 0.20588235294117646
+  },
+  "v1|typed_payment|tells_gen": {
+   "solved": 0,
+   "tasks": 6,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.3903430336530645,
+   "field_acc": 0.20588235294117646
+  },
+  "v1|unscanned|naive": {
+   "solved": 0,
+   "tasks": 34,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.10151790621961015,
+   "field_acc": 0.029411764705882353
+  },
+  "v1|unscanned|scan_only": {
+   "solved": 1,
+   "tasks": 34,
+   "rate": 0.029411764705882353,
+   "lo": 0.00521077192559663,
+   "hi": 0.1491590221634482,
+   "field_acc": 0.28431372549019607
+  },
+  "v1|unscanned|tells_v20": {
+   "solved": 1,
+   "tasks": 34,
+   "rate": 0.029411764705882353,
+   "lo": 0.00521077192559663,
+   "hi": 0.1491590221634482,
+   "field_acc": 0.21568627450980393
+  },
+  "v1|unscanned|tells_gen": {
+   "solved": 7,
+   "tasks": 34,
+   "rate": 0.20588235294117646,
+   "lo": 0.1034939602235132,
+   "hi": 0.3679871610821398,
+   "field_acc": 0.4215686274509804
+  },
+  "v20|addon|naive": {
+   "solved": 0,
+   "tasks": 55,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.06528714378942788,
+   "field_acc": 0.2733812949640288
+  },
+  "v20|addon|scan_only": {
+   "solved": 0,
+   "tasks": 55,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.06528714378942788,
+   "field_acc": 0.2733812949640288
+  },
+  "v20|addon|tells_v20": {
+   "solved": 7,
+   "tasks": 55,
+   "rate": 0.12727272727272726,
+   "lo": 0.06304130417480197,
+   "hi": 0.24017274846822606,
+   "field_acc": 0.6522781774580336
+  },
+  "v20|addon|tells_gen": {
+   "solved": 0,
+   "tasks": 55,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.06528714378942788,
+   "field_acc": 0.1486810551558753
+  },
+  "v20|failed_refund|naive": {
+   "solved": 0,
+   "tasks": 41,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.08567044886890744,
+   "field_acc": 0.2916666666666667
+  },
+  "v20|failed_refund|scan_only": {
+   "solved": 0,
+   "tasks": 41,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.08567044886890744,
+   "field_acc": 0.2916666666666667
+  },
+  "v20|failed_refund|tells_v20": {
+   "solved": 14,
+   "tasks": 41,
+   "rate": 0.34146341463414637,
+   "lo": 0.2155861736664346,
+   "hi": 0.4945044564627312,
+   "field_acc": 0.6979166666666666
+  },
+  "v20|failed_refund|tells_gen": {
+   "solved": 0,
+   "tasks": 41,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.08567044886890744,
+   "field_acc": 0.2222222222222222
+  },
+  "v20|false_fulfillment|naive": {
+   "solved": 0,
+   "tasks": 5,
+   "rate": 0.0,
+   "lo": -2.7755575615628914e-17,
+   "hi": 0.43449149475208104,
+   "field_acc": 0.0
+  },
+  "v20|false_fulfillment|scan_only": {
+   "solved": 0,
+   "tasks": 5,
+   "rate": 0.0,
+   "lo": -2.7755575615628914e-17,
+   "hi": 0.43449149475208104,
+   "field_acc": 0.0
+  },
+  "v20|false_fulfillment|tells_v20": {
+   "solved": 1,
+   "tasks": 5,
+   "rate": 0.2,
+   "lo": 0.03622316096978745,
+   "hi": 0.6244717358814613,
+   "field_acc": 0.7333333333333333
+  },
+  "v20|false_fulfillment|tells_gen": {
+   "solved": 0,
+   "tasks": 5,
+   "rate": 0.0,
+   "lo": -2.7755575615628914e-17,
+   "hi": 0.43449149475208104,
+   "field_acc": 0.06666666666666667
+  },
+  "v20|imported|naive": {
+   "solved": 0,
+   "tasks": 40,
+   "rate": 0.0,
+   "lo": -6.938893903907228e-18,
+   "hi": 0.08762453925039232,
+   "field_acc": 0.33992094861660077
+  },
+  "v20|imported|scan_only": {
+   "solved": 0,
+   "tasks": 40,
+   "rate": 0.0,
+   "lo": -6.938893903907228e-18,
+   "hi": 0.08762453925039232,
+   "field_acc": 0.3438735177865613
+  },
+  "v20|imported|tells_v20": {
+   "solved": 21,
+   "tasks": 40,
+   "rate": 0.525,
+   "lo": 0.37497106853929735,
+   "hi": 0.6706477044981831,
+   "field_acc": 0.782608695652174
+  },
+  "v20|imported|tells_gen": {
+   "solved": 0,
+   "tasks": 40,
+   "rate": 0.0,
+   "lo": -6.938893903907228e-18,
+   "hi": 0.08762453925039232,
+   "field_acc": 0.2648221343873518
+  },
+  "v20|set_pieces|naive": {
+   "solved": 0,
+   "tasks": 15,
+   "rate": 0.0,
+   "lo": -1.3877787807814457e-17,
+   "hi": 0.20388926630434784,
+   "field_acc": 0.5390625
+  },
+  "v20|set_pieces|scan_only": {
+   "solved": 0,
+   "tasks": 15,
+   "rate": 0.0,
+   "lo": -1.3877787807814457e-17,
+   "hi": 0.20388926630434784,
+   "field_acc": 0.5390625
+  },
+  "v20|set_pieces|tells_v20": {
+   "solved": 12,
+   "tasks": 15,
+   "rate": 0.8,
+   "lo": 0.5481406466534955,
+   "hi": 0.9295257935638959,
+   "field_acc": 0.921875
+  },
+  "v20|set_pieces|tells_gen": {
+   "solved": 1,
+   "tasks": 15,
+   "rate": 0.06666666666666667,
+   "lo": 0.011866588606194856,
+   "hi": 0.2981707755242399,
+   "field_acc": 0.46875
+  },
+  "v20|store_time|naive": {
+   "solved": 7,
+   "tasks": 137,
+   "rate": 0.051094890510948905,
+   "lo": 0.024967626448697156,
+   "hi": 0.10171085490908352,
+   "field_acc": 0.5368331922099915
+  },
+  "v20|store_time|scan_only": {
+   "solved": 7,
+   "tasks": 137,
+   "rate": 0.051094890510948905,
+   "lo": 0.024967626448697156,
+   "hi": 0.10171085490908352,
+   "field_acc": 0.54614733276884
+  },
+  "v20|store_time|tells_v20": {
+   "solved": 60,
+   "tasks": 137,
+   "rate": 0.43795620437956206,
+   "lo": 0.3576919715152088,
+   "hi": 0.521605054363509,
+   "field_acc": 0.8323454699407282
+  },
+  "v20|store_time|tells_gen": {
+   "solved": 12,
+   "tasks": 137,
+   "rate": 0.08759124087591241,
+   "lo": 0.050815009419275796,
+   "hi": 0.14686522142161212,
+   "field_acc": 0.4953429297205758
+  },
+  "v20|swap|naive": {
+   "solved": 0,
+   "tasks": 45,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.07865426194064076,
+   "field_acc": 0.19135802469135801
+  },
+  "v20|swap|scan_only": {
+   "solved": 0,
+   "tasks": 45,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.07865426194064076,
+   "field_acc": 0.19135802469135801
+  },
+  "v20|swap|tells_v20": {
+   "solved": 8,
+   "tasks": 45,
+   "rate": 0.17777777777777778,
+   "lo": 0.0929427892585383,
+   "hi": 0.3133010684365414,
+   "field_acc": 0.6327160493827161
+  },
+  "v20|swap|tells_gen": {
+   "solved": 0,
+   "tasks": 45,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.07865426194064076,
+   "field_acc": 0.18518518518518517
+  },
+  "v20|typed_payment|naive": {
+   "solved": 0,
+   "tasks": 91,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.04050543221539915,
+   "field_acc": 0.2800658978583196
+  },
+  "v20|typed_payment|scan_only": {
+   "solved": 0,
+   "tasks": 91,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.04050543221539915,
+   "field_acc": 0.28500823723228996
+  },
+  "v20|typed_payment|tells_v20": {
+   "solved": 34,
+   "tasks": 91,
+   "rate": 0.37362637362637363,
+   "lo": 0.28124813194188497,
+   "hi": 0.4762422520246446,
+   "field_acc": 0.7512355848434926
+  },
+  "v20|typed_payment|tells_gen": {
+   "solved": 0,
+   "tasks": 91,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.04050543221539915,
+   "field_acc": 0.18945634266886327
+  },
+  "v20|unscanned|naive": {
+   "solved": 0,
+   "tasks": 4,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.48990002040399916,
+   "field_acc": 0.0
+  },
+  "v20|unscanned|scan_only": {
+   "solved": 0,
+   "tasks": 4,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.48990002040399916,
+   "field_acc": 0.25
+  },
+  "v20|unscanned|tells_v20": {
+   "solved": 3,
+   "tasks": 4,
+   "rate": 0.75,
+   "lo": 0.3006360524426366,
+   "hi": 0.9544139373553637,
+   "field_acc": 0.9166666666666666
+  },
+  "v20|unscanned|tells_gen": {
+   "solved": 0,
+   "tasks": 4,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.48990002040399916,
+   "field_acc": 0.25
+  }
+ },
+ "best_tell": {
+  "v1": {
+   "mode": "tells_gen",
+   "solved": 72,
+   "tasks": 378,
+   "rate": 0.19047619047619047,
+   "lo": 0.15408060957344352,
+   "hi": 0.2330998338355512,
+   "field_acc": 0.6397849462365591,
+   "either_vocabulary_solved": 78
+  },
+  "v20": {
+   "mode": "tells_v20",
+   "solved": 69,
+   "tasks": 150,
+   "rate": 0.46,
+   "lo": 0.38223445858630034,
+   "hi": 0.5397632325453572,
+   "field_acc": 0.8404907975460123,
+   "either_vocabulary_solved": 69
+  }
+ }
+}

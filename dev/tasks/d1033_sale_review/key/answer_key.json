@@ -1,0 +1,54 @@
+{
+ "fields": [
+  {
+   "name": "units_tools",
+   "type": "int",
+   "truth": 469
+  },
+  {
+   "name": "units_conditioner",
+   "type": "int",
+   "truth": 784
+  },
+  {
+   "name": "units_shampoo",
+   "type": "int",
+   "truth": 362
+  },
+  {
+   "name": "units_styling",
+   "type": "int",
+   "truth": 244
+  },
+  {
+   "name": "units_kits",
+   "type": "int",
+   "truth": 54
+  },
+  {
+   "name": "sales_tools",
+   "type": "money",
+   "truth": 44026.57
+  },
+  {
+   "name": "sales_conditioner",
+   "type": "money",
+   "truth": 19960.73
+  },
+  {
+   "name": "sales_shampoo",
+   "type": "money",
+   "truth": 8699.51
+  },
+  {
+   "name": "sales_styling",
+   "type": "money",
+   "truth": 5539.42
+  },
+  {
+   "name": "sales_kits",
+   "type": "money",
+   "truth": 2803.88
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "id": "d1012_sale_review",
+ "world": 1012,
+ "split": "dev",
+ "family": "sale_review",
+ "title": "Memorial Day Sale review by product type",
+ "tests": "Sets recorded as component pieces; unpaid add-ons; replacements typed in by hand.",
+ "track": "operations",
+ "store": "Synthetic store: Home fitness brand in the US, on Pacific time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "fitness",
+ "export_at": "2026-12-01T11:58:00+00:00",
+ "orders": 25618,
+ "draw": "natural",
+ "trap_blind_answer": {
+  "units_no_product_type": 613,
+  "units_equipment": 244,
+  "units_mats": 450,
+  "units_recovery": 145,
+  "units_apparel": 120,
+  "units_kits": 92,
+  "sales_no_product_type": 37685.91,
+  "sales_equipment": 33368.72,
+  "sales_mats": 28197.58,
+  "sales_recovery": 12299.18,
+  "sales_apparel": 4620.48,
+  "sales_kits": 1411.64
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "addon",
+  "set_pieces",
+  "store_time",
+  "cancel_refund",
+  "no_feed",
+  "paid_status"
+ ]
+}

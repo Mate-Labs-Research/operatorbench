@@ -1,0 +1,32 @@
+{
+ "id": "d1014_refunds_scorecard",
+ "world": 1014,
+ "split": "dev",
+ "family": "refunds_scorecard",
+ "title": "Refund scorecard for September 2026",
+ "tests": "Money really collected and really paid back; hand-typed payments and failed refunds.",
+ "track": "finance",
+ "store": "Synthetic store: Home and garden retailer in the US, on Mountain time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "garden",
+ "export_at": "2026-12-01T02:33:00+00:00",
+ "orders": 21023,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "paid_orders": 3185,
+  "collected": 464219.28,
+  "refunded_to_payment": 18323.36,
+  "store_credit_issued": 97.08,
+  "refund_rate_pct": 3.97,
+  "store_credit_share_pct": 0.53
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "cancel_refund",
+  "no_feed",
+  "paid_status"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "d1037_effective_fee_rate",
+ "world": 1037,
+ "split": "dev",
+ "family": "effective_fee_rate",
+ "title": "What card payments cost us in October 2026",
+ "tests": "Card charges by the day the card was charged; card processor only; cross-border and in-person rates; fees are not returned on refunds.",
+ "track": "finance",
+ "store": "Synthetic store: Outdoor bags and gear brand in the US, on Arizona time, selling in USD; runs returns through a portal that keeps a $10.00 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "outdoor",
+ "export_at": "2026-11-30T11:01:00+00:00",
+ "orders": 23592,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "card_charges": 505692.49,
+  "processing_fees": 15459.81,
+  "effective_rate_pct": 3.06,
+  "card_charges_shipped_abroad": 1118.85
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "payout_sent"
+ ]
+}

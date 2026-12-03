@@ -1,0 +1,20 @@
+{
+ "id": "d1005_support_b",
+ "world": 1005,
+ "split": "dev",
+ "family": "support_b",
+ "title": "Support queue B",
+ "tests": "Tickets answered from what really happened: parcels never taken, failed refunds, lines marked sent, add-on charges, delivery dates per parcel.",
+ "track": "support",
+ "store": "Synthetic store: Wellness supplements brand in the US, on Mountain time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "supplements",
+ "export_at": "2026-12-01T15:46:00+00:00",
+ "orders": 22798,
+ "draw": "natural",
+ "trap_blind_answer": {},
+ "trap_blind_passes": null,
+ "control": false,
+ "mechanisms_moving_answer": []
+}

@@ -1,0 +1,49 @@
+{
+ "id": "d1029_sale_review",
+ "split": "dev",
+ "world": 1029,
+ "store": "w1029",
+ "store_zip": "dev/stores/w1029.zip",
+ "store_orders": 13484,
+ "track": "operations",
+ "family": "sale_review",
+ "title": "Memorial Day Sale review by product type",
+ "fields": [
+  {
+   "name": "units_equipment",
+   "type": "int"
+  },
+  {
+   "name": "units_merch",
+   "type": "int"
+  },
+  {
+   "name": "units_coffee",
+   "type": "int"
+  },
+  {
+   "name": "units_tasting_sets",
+   "type": "int"
+  },
+  {
+   "name": "sales_equipment",
+   "type": "money"
+  },
+  {
+   "name": "sales_merch",
+   "type": "money"
+  },
+  {
+   "name": "sales_coffee",
+   "type": "money"
+  },
+  {
+   "name": "sales_tasting_sets",
+   "type": "money"
+  }
+ ],
+ "draw": "adversarial",
+ "control": false,
+ "key": "dev/tasks/d1029_sale_review/key/answer_key.json",
+ "solution": "dev/tasks/d1029_sale_review/SOLUTION.md"
+}

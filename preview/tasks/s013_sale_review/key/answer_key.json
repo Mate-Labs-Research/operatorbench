@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "name": "units_rings",
+   "type": "int",
+   "truth": 232
+  },
+  {
+   "name": "units_earrings",
+   "type": "int",
+   "truth": 116
+  },
+  {
+   "name": "units_necklaces",
+   "type": "int",
+   "truth": 119
+  },
+  {
+   "name": "sales_rings",
+   "type": "money",
+   "truth": 62409.5
+  },
+  {
+   "name": "sales_earrings",
+   "type": "money",
+   "truth": 31471.11
+  },
+  {
+   "name": "sales_necklaces",
+   "type": "money",
+   "truth": 29072.13
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "id": "d1035_sale_review",
+ "world": 1035,
+ "split": "dev",
+ "family": "sale_review",
+ "title": "Memorial Day Sale review by product type",
+ "tests": "Sets recorded as component pieces; unpaid add-ons; replacements typed in by hand.",
+ "track": "operations",
+ "store": "Synthetic store: Fine jewelry brand in the US, on Eastern time, selling in USD; runs returns through a portal; authorizes cards at checkout and captures them when orders ship.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "jewelry",
+ "export_at": "2026-12-01T06:40:00+00:00",
+ "orders": 21559,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "units_necklaces": 739,
+  "units_earrings": 755,
+  "units_rings": 807,
+  "sales_necklaces": 304162.11,
+  "sales_earrings": 287874.08,
+  "sales_rings": 284240.03
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "no_feed",
+  "paid_status"
+ ]
+}

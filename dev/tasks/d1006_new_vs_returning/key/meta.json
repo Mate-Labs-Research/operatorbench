@@ -1,0 +1,34 @@
+{
+ "id": "d1006_new_vs_returning",
+ "world": 1006,
+ "split": "dev",
+ "family": "new_vs_returning",
+ "title": "New versus returning customers in October 2026",
+ "tests": "First paid order across the store's whole history; paid orders only.",
+ "track": "customers",
+ "store": "Synthetic store: Loose-leaf tea brand in the US, on Pacific time, selling in USD; runs returns through a portal that keeps a $10.00 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "tea",
+ "export_at": "2026-12-01T05:03:00+00:00",
+ "orders": 22567,
+ "draw": "natural",
+ "trap_blind_answer": {
+  "new_customers": 2354,
+  "returning_customers": 790,
+  "new_customer_orders": 2455,
+  "new_customer_product_sales": 214343.9,
+  "returning_customer_product_sales": 71410.2
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "cancel_refund",
+  "kept_refund",
+  "return_status",
+  "no_feed",
+  "paid_status",
+  "order_count"
+ ]
+}

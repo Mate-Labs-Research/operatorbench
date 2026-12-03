@@ -1,0 +1,34 @@
+{
+ "id": "d1010_welcome_codes",
+ "world": 1010,
+ "split": "dev",
+ "family": "welcome_codes",
+ "title": "Which welcome code brings in better customers",
+ "tests": "Checkout basket without add-ons accepted after payment; first paid order across all history.",
+ "track": "customers",
+ "store": "Synthetic store: Candles and home fragrance brand in the US, on Mountain time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "candles",
+ "export_at": "2026-12-01T23:45:00+00:00",
+ "orders": 22849,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "first10_new_customers": 435,
+  "first10_avg_basket": 70.52,
+  "first10_discount_total": 4302.73,
+  "first10_repeat_60d_pct": 17.01,
+  "hello15_new_customers": 195,
+  "hello15_avg_basket": 95.26,
+  "hello15_discount_total": 3229.76,
+  "hello15_repeat_60d_pct": 13.33
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "cancel_refund",
+  "no_feed",
+  "paid_status"
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "id": "d1030_sales_tax",
+ "split": "dev",
+ "world": 1030,
+ "store": "w1030",
+ "store_zip": "dev/stores/w1030.zip",
+ "store_orders": 22678,
+ "track": "finance",
+ "family": "sales_tax",
+ "title": "Sales tax by state for the third quarter of 2026",
+ "fields": [
+  {
+   "name": "sales_tax_on",
+   "type": "money"
+  },
+  {
+   "name": "sales_tax_qc",
+   "type": "money"
+  },
+  {
+   "name": "sales_tax_bc",
+   "type": "money"
+  },
+  {
+   "name": "sales_tax_ab",
+   "type": "money"
+  },
+  {
+   "name": "sales_tax_nb",
+   "type": "money"
+  },
+  {
+   "name": "sales_tax_sk",
+   "type": "money"
+  },
+  {
+   "name": "sales_tax_other_provinces",
+   "type": "money"
+  },
+  {
+   "name": "sales_tax_total",
+   "type": "money"
+  }
+ ],
+ "draw": "adversarial",
+ "control": false,
+ "key": "dev/tasks/d1030_sales_tax/key/answer_key.json",
+ "solution": "dev/tasks/d1030_sales_tax/SOLUTION.md"
+}

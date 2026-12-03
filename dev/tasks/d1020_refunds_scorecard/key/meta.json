@@ -1,0 +1,32 @@
+{
+ "id": "d1020_refunds_scorecard",
+ "world": 1020,
+ "split": "dev",
+ "family": "refunds_scorecard",
+ "title": "Refund scorecard for the third quarter of 2026",
+ "tests": "Money really collected and really paid back; hand-typed payments and failed refunds.",
+ "track": "finance",
+ "store": "Synthetic store: Pet supplies brand in the US, on Eastern time, selling in USD; runs returns through a portal that keeps a $5.00 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "pet",
+ "export_at": "2026-11-30T14:28:00+00:00",
+ "orders": 22537,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "paid_orders": 8368,
+  "collected": 1042627.91,
+  "refunded_to_payment": 8815.89,
+  "store_credit_issued": 0.0,
+  "refund_rate_pct": 0.85,
+  "store_credit_share_pct": 0.0
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "failed_refund",
+  "store_time",
+  "cancel_refund",
+  "paid_status"
+ ]
+}

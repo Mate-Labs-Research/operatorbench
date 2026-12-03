@@ -1,0 +1,31 @@
+{
+ "id": "d1016_sales_tax",
+ "world": 1016,
+ "split": "dev",
+ "family": "sales_tax",
+ "title": "Sales tax by state for October 2026",
+ "tests": "Tax customers really paid, by shipping state, less tax really given back.",
+ "track": "finance",
+ "store": "Synthetic store: Home textiles brand selling bedding and bath in the US, on Pacific time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "home_textiles",
+ "export_at": "2026-11-30T16:13:00+00:00",
+ "orders": 20199,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "sales_tax_ca": 9554.13,
+  "sales_tax_fl": 3545.8,
+  "sales_tax_mi": 1136.37,
+  "sales_tax_az": 1038.88,
+  "sales_tax_mn": 799.23,
+  "sales_tax_al": 614.14,
+  "sales_tax_other_states": 0.0,
+  "sales_tax_total": 16688.55
+ },
+ "trap_blind_passes": true,
+ "control": true,
+ "mechanisms_moving_answer": [
+  "store_time"
+ ]
+}

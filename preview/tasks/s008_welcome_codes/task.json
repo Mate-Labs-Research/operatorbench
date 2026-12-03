@@ -1,0 +1,47 @@
+{
+ "id": "s008_welcome_codes",
+ "split": "preview",
+ "world": 8,
+ "store": "w008",
+ "store_zip": "preview/stores/w008.zip",
+ "store_orders": 7092,
+ "track": "customers",
+ "family": "welcome_codes",
+ "title": "Which welcome code brings in better customers",
+ "fields": [
+  {
+   "name": "hi10_new_customers",
+   "type": "int"
+  },
+  {
+   "name": "hi10_avg_basket",
+   "type": "money"
+  },
+  {
+   "name": "hi10_discount_total",
+   "type": "money"
+  },
+  {
+   "name": "hi10_repeat_60d_pct",
+   "type": "percent"
+  },
+  {
+   "name": "join10_new_customers",
+   "type": "int"
+  },
+  {
+   "name": "join10_avg_basket",
+   "type": "money"
+  },
+  {
+   "name": "join10_discount_total",
+   "type": "money"
+  },
+  {
+   "name": "join10_repeat_60d_pct",
+   "type": "percent"
+  }
+ ],
+ "matched": true,
+ "key": "preview/tasks/s008_welcome_codes/key/answer_key.json"
+}

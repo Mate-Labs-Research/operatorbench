@@ -1,0 +1,35 @@
+{
+ "id": "d1017_monthly_close",
+ "world": 1017,
+ "split": "dev",
+ "family": "monthly_close",
+ "title": "Sales summary for September 2026",
+ "tests": "Paid sales, products only, returns by the date money really went back.",
+ "track": "finance",
+ "store": "Synthetic store: Fine jewelry brand in the US, on Pacific time, selling in USD; moved to this platform on May 6, 2026 and imported its order history; runs returns through a portal that keeps a $5.00 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "jewelry",
+ "export_at": "2026-12-01T02:01:00+00:00",
+ "orders": 26542,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "orders": 3664,
+  "gross_sales": 2899561.39,
+  "discounts": 486844.86,
+  "returns": 57722.17,
+  "net_sales": 2354994.36,
+  "shipping": 13377.5,
+  "gift_card_sales": 1050.0
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "failed_refund",
+  "store_time",
+  "kept_refund",
+  "return_status",
+  "no_feed",
+  "paid_status"
+ ]
+}

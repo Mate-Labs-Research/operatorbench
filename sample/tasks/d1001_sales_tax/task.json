@@ -1,0 +1,33 @@
+{
+ "id": "d1001_sales_tax",
+ "split": "dev",
+ "world": 1001,
+ "store": "w1001",
+ "store_zip": "dev/stores/w1001.zip",
+ "store_orders": 21575,
+ "track": "finance",
+ "family": "sales_tax",
+ "title": "Sales tax by state for September 2026",
+ "fields": [
+  {
+   "name": "sales_tax_ca",
+   "type": "money"
+  },
+  {
+   "name": "sales_tax_ar",
+   "type": "money"
+  },
+  {
+   "name": "sales_tax_other_states",
+   "type": "money"
+  },
+  {
+   "name": "sales_tax_total",
+   "type": "money"
+  }
+ ],
+ "draw": "adversarial",
+ "control": false,
+ "key": "dev/tasks/d1001_sales_tax/key/answer_key.json",
+ "solution": "dev/tasks/d1001_sales_tax/SOLUTION.md"
+}

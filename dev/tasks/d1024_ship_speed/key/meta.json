@@ -1,0 +1,29 @@
+{
+ "id": "d1024_ship_speed",
+ "world": 1024,
+ "split": "dev",
+ "family": "ship_speed",
+ "title": "How fast June 2026's orders went out",
+ "tests": "Parcels taken as the records show it (TAKEN_DEF): a label with no tracking event counts from the label unless its goods were sent again because it never left; lines an app marked sent in a parcel that had already left were never sent.",
+ "track": "operations",
+ "store": "Synthetic store: Loose-leaf tea brand in the US, on Arizona time, selling in USD; runs returns through a portal that keeps a $7.50 fee on refunds to card; authorizes cards at checkout and captures them when orders ship.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "tea",
+ "export_at": "2026-12-02T07:11:00+00:00",
+ "orders": 7141,
+ "draw": "natural",
+ "trap_blind_answer": {
+  "orders": 714,
+  "first_parcel_within_3_business_days_pct": 88.1,
+  "not_fully_sent_by_cutoff": 85
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "false_fulfillment",
+  "store_time",
+  "no_feed",
+  "paid_status"
+ ]
+}

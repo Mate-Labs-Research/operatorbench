@@ -1,0 +1,7 @@
+# The harness and the Python that runs model-written code, at the versions behind the paper's runs.
+# The generator, the grader and the checks need only the standard library.
+anthropic==2.16.0
+duckdb==2.0.1
+numpy==2.5.5
+pandas==3.1.2
+tzdata==2026.6

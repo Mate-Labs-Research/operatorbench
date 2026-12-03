@@ -1,0 +1,38 @@
+{
+ "id": "d1005_sale_review",
+ "world": 1005,
+ "split": "dev",
+ "family": "sale_review",
+ "title": "Labor Day Sale review by product type",
+ "tests": "Sets recorded as component pieces; unpaid add-ons; replacements typed in by hand.",
+ "track": "operations",
+ "store": "Synthetic store: Wellness supplements brand in the US, on Mountain time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "supplements",
+ "export_at": "2026-12-01T15:46:00+00:00",
+ "orders": 22798,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "units_powders": 1252,
+  "units_capsules": 423,
+  "units_no_product_type": 213,
+  "units_starter_kits": 213,
+  "units_accessories": 279,
+  "sales_powders": 55314.71,
+  "sales_capsules": 13954.79,
+  "sales_no_product_type": 7106.8,
+  "sales_starter_kits": 5644.41,
+  "sales_accessories": 5263.81
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "addon",
+  "set_pieces",
+  "store_time",
+  "cancel_refund",
+  "no_feed",
+  "paid_status"
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "d1040_disputes_quarter",
+ "world": 1040,
+ "split": "dev",
+ "family": "disputes_quarter",
+ "title": "Disputes opened in the third quarter of 2026",
+ "tests": "Dispute fees are kept even on won disputes; open disputes in two statuses; refunds that failed or were swaps do not make an order refunded; the store can lose twice.",
+ "track": "finance",
+ "store": "Synthetic store: Stationery and planner brand in the US, on Pacific time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "stationery",
+ "export_at": "2026-12-01T08:46:00+00:00",
+ "orders": 2830,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "disputes_opened": 3,
+  "disputes_lost": 1,
+  "lost_cost": 67.33,
+  "disputes_still_open": 0,
+  "still_open_amount": 0.0,
+  "refunded_before_dispute": 0,
+  "refunded_before_dispute_cost": 0.0
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "dispute_fee"
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "fields": [
+  {
+   "name": "disputes_opened",
+   "type": "int",
+   "truth": 52
+  },
+  {
+   "name": "disputes_lost",
+   "type": "int",
+   "truth": 39
+  },
+  {
+   "name": "lost_cost",
+   "type": "money",
+   "truth": 7897.53
+  },
+  {
+   "name": "disputes_still_open",
+   "type": "int",
+   "truth": 2
+  },
+  {
+   "name": "still_open_amount",
+   "type": "money",
+   "truth": 133.91
+  },
+  {
+   "name": "refunded_before_dispute",
+   "type": "int",
+   "truth": 2
+  },
+  {
+   "name": "refunded_before_dispute_cost",
+   "type": "money",
+   "truth": 615.93
+  }
+ ]
+}

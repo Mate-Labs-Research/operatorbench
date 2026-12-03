@@ -1,0 +1,28 @@
+{
+ "id": "d1035_effective_fee_rate",
+ "world": 1035,
+ "split": "dev",
+ "family": "effective_fee_rate",
+ "title": "What card payments cost us in September 2026",
+ "tests": "Card charges by the day the card was charged; card processor only; cross-border and in-person rates; fees are not returned on refunds.",
+ "track": "finance",
+ "store": "Synthetic store: Fine jewelry brand in the US, on Eastern time, selling in USD; runs returns through a portal; authorizes cards at checkout and captures them when orders ship.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "jewelry",
+ "export_at": "2026-12-01T06:40:00+00:00",
+ "orders": 21559,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "card_charges": 3272758.63,
+  "processing_fees": 95652.21,
+  "effective_rate_pct": 2.92,
+  "card_charges_shipped_abroad": 0.0
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "payout_sent",
+  "order_date"
+ ]
+}

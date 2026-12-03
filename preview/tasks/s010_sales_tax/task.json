@@ -1,0 +1,47 @@
+{
+ "id": "s010_sales_tax",
+ "split": "preview",
+ "world": 10,
+ "store": "w010",
+ "store_zip": "preview/stores/w010.zip",
+ "store_orders": 7488,
+ "track": "finance",
+ "family": "sales_tax",
+ "title": "Sales tax by state for September 2026",
+ "fields": [
+  {
+   "name": "sales_tax_ca",
+   "type": "money"
+  },
+  {
+   "name": "sales_tax_tx",
+   "type": "money"
+  },
+  {
+   "name": "sales_tax_fl",
+   "type": "money"
+  },
+  {
+   "name": "sales_tax_oh",
+   "type": "money"
+  },
+  {
+   "name": "sales_tax_ny",
+   "type": "money"
+  },
+  {
+   "name": "sales_tax_mo",
+   "type": "money"
+  },
+  {
+   "name": "sales_tax_other_states",
+   "type": "money"
+  },
+  {
+   "name": "sales_tax_total",
+   "type": "money"
+  }
+ ],
+ "matched": true,
+ "key": "preview/tasks/s010_sales_tax/key/answer_key.json"
+}

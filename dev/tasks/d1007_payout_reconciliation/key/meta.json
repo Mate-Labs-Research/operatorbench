@@ -1,0 +1,33 @@
+{
+ "id": "d1007_payout_reconciliation",
+ "world": 1007,
+ "split": "dev",
+ "family": "payout_reconciliation",
+ "title": "Card payouts that landed in September 2026",
+ "tests": "Payouts by the day they landed; a rejected payout's sales reach the bank inside a later payout; payouts carry the previous month's sales; dispute fees sit apart from disputed amounts.",
+ "track": "finance",
+ "store": "Synthetic store: Toys and games brand in the US, on Central time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "toys",
+ "export_at": "2026-12-02T13:29:00+00:00",
+ "orders": 23705,
+ "draw": "natural",
+ "trap_blind_answer": {
+  "deposited": 125515.09,
+  "card_sales_from_month_orders": 141984.12,
+  "card_sales_from_earlier_orders": 0.0,
+  "processing_fees": 4653.08,
+  "refunds": 15217.21,
+  "chargebacks": 1053.92
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "failed_payout",
+  "payout_sent",
+  "payout_month",
+  "dispute_fee"
+ ]
+}

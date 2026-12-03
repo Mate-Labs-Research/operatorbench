@@ -1,0 +1,32 @@
+{
+ "id": "d1030_new_vs_returning",
+ "world": 1030,
+ "split": "dev",
+ "family": "new_vs_returning",
+ "title": "New versus returning customers in November 2026",
+ "tests": "First paid order across the store's whole history; paid orders only.",
+ "track": "customers",
+ "store": "Synthetic store: Home fitness brand in Canada, on Atlantic time, selling in CAD; runs returns through a portal.",
+ "country": "CA",
+ "currency": "CAD",
+ "vertical": "fitness",
+ "export_at": "2026-12-01T20:05:00+00:00",
+ "orders": 22678,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "new_customers": 3706,
+  "returning_customers": 1171,
+  "new_customer_orders": 3901,
+  "new_customer_product_sales": 1651996.09,
+  "returning_customer_product_sales": 497005.97
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "cancel_refund",
+  "no_feed",
+  "paid_status",
+  "order_count"
+ ]
+}

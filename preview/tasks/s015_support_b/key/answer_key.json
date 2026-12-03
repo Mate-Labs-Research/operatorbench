@@ -1,0 +1,89 @@
+{
+ "fields": [
+  {
+   "name": "t1_carrier_took_parcel",
+   "type": "string",
+   "truth": "yes"
+  },
+  {
+   "name": "t1_resent_on",
+   "type": "string",
+   "truth": "none"
+  },
+  {
+   "name": "t2_can_return",
+   "type": "string",
+   "truth": "yes"
+  },
+  {
+   "name": "t2_refund_to_payment",
+   "type": "money",
+   "truth": 59.23
+  },
+  {
+   "name": "t2_store_credit_option",
+   "type": "money",
+   "truth": 69.23
+  },
+  {
+   "name": "t3_paid_back_last_60_days",
+   "type": "money",
+   "truth": 0.0
+  },
+  {
+   "name": "t3_store_credit_last_60_days",
+   "type": "money",
+   "truth": 0.0
+  },
+  {
+   "name": "t3_still_owed",
+   "type": "money",
+   "truth": 0.0
+  },
+  {
+   "name": "t4_paid_back_to_payment",
+   "type": "money",
+   "truth": 0.0
+  },
+  {
+   "name": "t4_store_credit_issued",
+   "type": "money",
+   "truth": 137.97
+  },
+  {
+   "name": "t4_still_owed",
+   "type": "money",
+   "truth": 0.0
+  },
+  {
+   "name": "t5_successful_charges",
+   "type": "int",
+   "truth": 2
+  },
+  {
+   "name": "t5_total_charged",
+   "type": "money",
+   "truth": 176.71
+  },
+  {
+   "name": "t5_second_charge_paid_for",
+   "type": "string",
+   "truth": "Terracotta Planter"
+  },
+  {
+   "name": "t6_item_left_warehouse",
+   "type": "string",
+   "truth": "yes"
+  },
+  {
+   "name": "t6_already_refunded",
+   "type": "money",
+   "truth": 0.0
+  },
+  {
+   "name": "t6_refund_due_now",
+   "type": "money",
+   "truth": 0.0
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "id": "d1026_sale_review",
+ "world": 1026,
+ "split": "dev",
+ "family": "sale_review",
+ "title": "Memorial Day Sale review by product type",
+ "tests": "Sets recorded as component pieces; unpaid add-ons; replacements typed in by hand.",
+ "track": "operations",
+ "store": "Synthetic store: Women's apparel brand in the US, on Arizona time, selling in USD; moved to this platform on May 5, 2026 and imported its order history; runs returns through a portal that keeps a $10.00 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "apparel",
+ "export_at": "2026-12-02T00:47:00+00:00",
+ "orders": 18555,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "units_outerwear": 239,
+  "units_accessories": 909,
+  "units_pants": 246,
+  "units_no_product_type": 116,
+  "units_tops": 398,
+  "units_dresses": 149,
+  "sales_outerwear": 42609.12,
+  "sales_accessories": 38715.07,
+  "sales_pants": 25031.85,
+  "sales_no_product_type": 19530.0,
+  "sales_tops": 19410.98,
+  "sales_dresses": 14882.86
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "addon",
+  "store_time",
+  "paid_status"
+ ]
+}

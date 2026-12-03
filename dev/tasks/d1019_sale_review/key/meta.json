@@ -1,0 +1,37 @@
+{
+ "id": "d1019_sale_review",
+ "world": 1019,
+ "split": "dev",
+ "family": "sale_review",
+ "title": "Memorial Day Sale review by product type",
+ "tests": "Sets recorded as component pieces; unpaid add-ons; replacements typed in by hand.",
+ "track": "operations",
+ "store": "Synthetic store: Outdoor bags and gear brand in the US, on Arizona time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "outdoor",
+ "export_at": "2026-12-02T16:32:00+00:00",
+ "orders": 2786,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "units_backpacks": 71,
+  "units_apparel": 78,
+  "units_bags": 56,
+  "units_accessories": 78,
+  "units_travel_kits": 48,
+  "units_no_product_type": 8,
+  "sales_backpacks": 9245.09,
+  "sales_apparel": 4160.74,
+  "sales_bags": 2907.9,
+  "sales_accessories": 1776.64,
+  "sales_travel_kits": 1360.0,
+  "sales_no_product_type": 753.52
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "set_pieces",
+  "store_time",
+  "paid_status"
+ ]
+}

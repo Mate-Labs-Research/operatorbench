@@ -1,0 +1,57 @@
+{
+ "id": "d1025_sale_review",
+ "split": "dev",
+ "world": 1025,
+ "store": "w1025",
+ "store_zip": "dev/stores/w1025.zip",
+ "store_orders": 24074,
+ "track": "operations",
+ "family": "sale_review",
+ "title": "Memorial Day Sale review by product type",
+ "fields": [
+  {
+   "name": "units_board_games",
+   "type": "int"
+  },
+  {
+   "name": "units_no_product_type",
+   "type": "int"
+  },
+  {
+   "name": "units_building_sets",
+   "type": "int"
+  },
+  {
+   "name": "units_puzzles",
+   "type": "int"
+  },
+  {
+   "name": "units_plush",
+   "type": "int"
+  },
+  {
+   "name": "sales_board_games",
+   "type": "money"
+  },
+  {
+   "name": "sales_no_product_type",
+   "type": "money"
+  },
+  {
+   "name": "sales_building_sets",
+   "type": "money"
+  },
+  {
+   "name": "sales_puzzles",
+   "type": "money"
+  },
+  {
+   "name": "sales_plush",
+   "type": "money"
+  }
+ ],
+ "draw": "adversarial",
+ "control": false,
+ "key": "dev/tasks/d1025_sale_review/key/answer_key.json",
+ "solution": "dev/tasks/d1025_sale_review/SOLUTION.md"
+}

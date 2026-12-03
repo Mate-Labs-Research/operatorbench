@@ -1,0 +1,27 @@
+{
+ "task": "m3_09",
+ "how": "adjudicators agree",
+ "final": {
+  "task": "m3_09",
+  "fields": [
+   {
+    "field": "shoppers_clicked",
+    "verdict": "key_right",
+    "key_value": "[redacted]",
+    "checker_value": "[redacted]",
+    "true_value": "[redacted]",
+    "cause": "Gemini 4 Carbon counted only Mate's main SparkPost click log ([redacted] people October). The question counts every click not flagged as machine-made, and clicks exist in a second file the main log leaves out: sparkpost_preference_clicks, Mate's raw store of clicks on the email-preferences link ([redacted] people October, enumerated in the key derivation section [redacted]). Customer.io's clicks on the same page's link are counted through cio_clicked, so the SparkPost-side clicks on it count too; clicking the link opts no one out. [redacted] + [redacted] + [redacted] (Customer.io, machine-flagged clicks left out), deduplicated by address, gives [redacted]. The solver reproduces the key from the pack; the key stands."
+   }
+  ]
+ },
+ "rebuttal": {
+  "model": "gemini-4-carbon (pre-freeze check)",
+  "answer": {
+   "fields": {
+    "shoppers_clicked": {
+     "agree_with_reference": true
+    }
+   }
+  }
+ }
+}

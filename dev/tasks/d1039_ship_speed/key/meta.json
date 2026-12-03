@@ -1,0 +1,29 @@
+{
+ "id": "d1039_ship_speed",
+ "world": 1039,
+ "split": "dev",
+ "family": "ship_speed",
+ "title": "How fast June 2026's orders went out",
+ "tests": "Parcels taken as the records show it (TAKEN_DEF): a label with no tracking event counts from the label unless its goods were sent again because it never left; lines an app marked sent in a parcel that had already left were never sent.",
+ "track": "operations",
+ "store": "Synthetic store: Skincare brand in the US, on Eastern time, selling in USD.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "skincare",
+ "export_at": "2026-12-01T03:46:00+00:00",
+ "orders": 22224,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "orders": 1592,
+  "first_parcel_within_3_business_days_pct": 94.72,
+  "not_fully_sent_by_cutoff": 38
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "unscanned",
+  "store_time",
+  "no_feed",
+  "paid_status"
+ ]
+}

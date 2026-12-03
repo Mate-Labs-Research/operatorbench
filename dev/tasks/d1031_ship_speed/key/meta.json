@@ -1,0 +1,28 @@
+{
+ "id": "d1031_ship_speed",
+ "world": 1031,
+ "split": "dev",
+ "family": "ship_speed",
+ "title": "How fast October 2026's orders went out",
+ "tests": "Parcels taken as the records show it (TAKEN_DEF): a label with no tracking event counts from the label unless its goods were sent again because it never left; lines an app marked sent in a parcel that had already left were never sent.",
+ "track": "operations",
+ "store": "Synthetic store: Footwear brand in the US, on Pacific time, selling in USD.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "footwear",
+ "export_at": "2026-12-01T01:16:00+00:00",
+ "orders": 21442,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "orders": 2458,
+  "first_parcel_within_3_business_days_pct": 82.02,
+  "not_fully_sent_by_cutoff": 392
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "no_feed",
+  "paid_status"
+ ]
+}

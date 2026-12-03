@@ -1,0 +1,29 @@
+tell,metric,v20,v1,real
+'import' tag = unscanned label,packs with an import tag,11,2,2
+'import' tag = unscanned label,share of import-tagged orders with a no-scan label,1.0,0.013386396526772794,0.6874324810947066
+'import' tag = unscanned label,share of no-scan orders that carry the import tag,0.9850804215196894,0.0033140164984280813,0.009158510842448666
+'import' tag = unscanned label,share of imported orders (truth) with a no-scan label,1.0,0.3212016175621028,
+one exchange app id (580111),packs with source 580111,15,0,0
+one exchange app id (580111),"distinct numeric app-id sources, pooled",2,35,123
+11 refund-note strings,"distinct refund-note strings, pooled",10,4163,26424
+11 refund-note strings,"noted refunds, pooled",2972,19641,54773
+11 refund-note strings,"distinct refund notes per 100 noted refunds, pooled",0.3364737550471063,21.19545847971081,48.2427473390174
+11 refund-note strings,median share of a pack's refund notes naming a mechanism,0.7433081674673987,0.4909090909090909,0.6296296296296297
+customer-note sentences,"distinct order notes per 100 noted orders, pooled",2.0526044352759154,40.96590760200204,58.58585858585859
+customer-note sentences,"share of noted orders carrying one of the 12 most common notes, pooled",0.6223826714801444,0.24755640575456617,0.2935455028756464
+gateway names that name the mechanism,packs with a gateway named like a replacement,13,0,0
+gapless order numbers,packs with no gap in order numbers,16,16,36
+gapless order numbers,median share of consecutive order numbers with a gap,0.0,0.0008613938919342208,0.0016600689567105094
+only USD and US stores,packs whose shop currency is not USD,0,1,1
+only USD and US stores,packs with any order shipped abroad,0,26,70
+only USD and US stores,median share of orders shipped abroad,0.0,0.0033018026057469213,0.0015880800579182138
+only USD and US stores,median share of orders shown in another currency,0.0,0.0,0.0
+7 reused catalogues,catalogue clusters (title-set Jaccard >= 0.3) / packs,7 / 16,41 / 41,105 / 105
+7 reused catalogues,median of each pack's highest title overlap with another pack (Jaccard),1.0,0.011494252873563218,0.002570694087403599
+30 states,distinct shipping regions over all packs,30,72,276
+30 states,median distinct shipping regions per pack,30.0,59.0,60.0
+identical export timestamps,largest group of packs whose last order has the same timestamp,6,1,2
+identical export timestamps,packs whose last order is stamped on a whole minute (:00 s),6,3,1
+7 support texts,"distinct ticket texts after replacing ids, items, dates and amounts",9.0,340.0,n/a
+7 support texts,tickets,192.0,492.0,n/a
+7 support texts,share of tickets in the 5 commonest texts,0.8229166666666666,0.3048780487804878,n/a

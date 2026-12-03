@@ -1,0 +1,33 @@
+{
+ "id": "d1040_sales_tax",
+ "world": 1040,
+ "split": "dev",
+ "family": "sales_tax",
+ "title": "Sales tax by state for the third quarter of 2026",
+ "tests": "Tax customers really paid, by shipping state, less tax really given back.",
+ "track": "finance",
+ "store": "Synthetic store: Stationery and planner brand in the US, on Pacific time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "stationery",
+ "export_at": "2026-12-01T08:46:00+00:00",
+ "orders": 2830,
+ "draw": "natural",
+ "trap_blind_answer": {
+  "sales_tax_ca": 666.46,
+  "sales_tax_tx": 644.19,
+  "sales_tax_fl": 358.4,
+  "sales_tax_ny": 322.72,
+  "sales_tax_pa": 166.65,
+  "sales_tax_nj": 107.98,
+  "sales_tax_nc": 90.86,
+  "sales_tax_mn": 77.35,
+  "sales_tax_other_states": 171.2,
+  "sales_tax_total": 2605.81
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time"
+ ]
+}

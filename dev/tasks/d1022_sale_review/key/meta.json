@@ -1,0 +1,33 @@
+{
+ "id": "d1022_sale_review",
+ "world": 1022,
+ "split": "dev",
+ "family": "sale_review",
+ "title": "Labor Day Sale review by product type",
+ "tests": "Sets recorded as component pieces; unpaid add-ons; replacements typed in by hand.",
+ "track": "operations",
+ "store": "Synthetic store: Stationery and planner brand in the US, on Central time, selling in USD; authorizes cards at checkout and captures them when orders ship.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "stationery",
+ "export_at": "2026-12-01T17:02:00+00:00",
+ "orders": 23283,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "units_notebooks": 576,
+  "units_pens": 285,
+  "units_accessories": 191,
+  "units_planners": 136,
+  "sales_notebooks": 9830.4,
+  "sales_pens": 6120.89,
+  "sales_accessories": 4320.3,
+  "sales_planners": 4016.8
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "no_feed",
+  "paid_status"
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "id": "d1036_monthly_close",
+ "world": 1036,
+ "split": "dev",
+ "family": "monthly_close",
+ "title": "Sales summary for August 2026",
+ "tests": "Paid sales, products only, returns by the date money really went back.",
+ "track": "finance",
+ "store": "Synthetic store: Cookware brand in the US, on Eastern time, selling in USD; runs returns through a portal; authorizes cards at checkout and captures them when orders ship.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "kitchen",
+ "export_at": "2026-11-30T07:38:00+00:00",
+ "orders": 24344,
+ "draw": "natural",
+ "trap_blind_answer": {
+  "orders": 2857,
+  "gross_sales": 424130.58,
+  "discounts": 69863.8,
+  "returns": 6901.74,
+  "net_sales": 347365.04,
+  "shipping": 15482.35,
+  "gift_card_sales": 1700.0
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "test_flag",
+  "kept_refund",
+  "return_status",
+  "no_feed",
+  "paid_status"
+ ]
+}

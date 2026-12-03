@@ -1,0 +1,7468 @@
+[
+ {
+  "id": "s001_monthly_close",
+  "split": "preview",
+  "world": 1,
+  "store": "w001",
+  "store_zip": "preview/stores/w001.zip",
+  "store_orders": 9198,
+  "track": "finance",
+  "family": "monthly_close",
+  "title": "Sales summary for June 2026",
+  "fields": [
+   {
+    "name": "orders",
+    "type": "int"
+   },
+   {
+    "name": "gross_sales",
+    "type": "money"
+   },
+   {
+    "name": "discounts",
+    "type": "money"
+   },
+   {
+    "name": "returns",
+    "type": "money"
+   },
+   {
+    "name": "net_sales",
+    "type": "money"
+   },
+   {
+    "name": "shipping",
+    "type": "money"
+   },
+   {
+    "name": "gift_card_sales",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s001_monthly_close/key/answer_key.json"
+ },
+ {
+  "id": "s001_new_vs_returning",
+  "split": "preview",
+  "world": 1,
+  "store": "w001",
+  "store_zip": "preview/stores/w001.zip",
+  "store_orders": 9198,
+  "track": "customers",
+  "family": "new_vs_returning",
+  "title": "New versus returning customers in September 2026",
+  "fields": [
+   {
+    "name": "new_customers",
+    "type": "int"
+   },
+   {
+    "name": "returning_customers",
+    "type": "int"
+   },
+   {
+    "name": "new_customer_orders",
+    "type": "int"
+   },
+   {
+    "name": "new_customer_product_sales",
+    "type": "money"
+   },
+   {
+    "name": "returning_customer_product_sales",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s001_new_vs_returning/key/answer_key.json"
+ },
+ {
+  "id": "s001_refunds_scorecard",
+  "split": "preview",
+  "world": 1,
+  "store": "w001",
+  "store_zip": "preview/stores/w001.zip",
+  "store_orders": 9198,
+  "track": "finance",
+  "family": "refunds_scorecard",
+  "title": "Refund scorecard for the third quarter of 2026",
+  "fields": [
+   {
+    "name": "paid_orders",
+    "type": "int"
+   },
+   {
+    "name": "collected",
+    "type": "money"
+   },
+   {
+    "name": "refunded_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "refund_rate_pct",
+    "type": "percent"
+   },
+   {
+    "name": "store_credit_share_pct",
+    "type": "percent"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s001_refunds_scorecard/key/answer_key.json"
+ },
+ {
+  "id": "s001_sale_review",
+  "split": "preview",
+  "world": 1,
+  "store": "w001",
+  "store_zip": "preview/stores/w001.zip",
+  "store_orders": 9198,
+  "track": "operations",
+  "family": "sale_review",
+  "title": "Memorial Day Sale review by product type",
+  "fields": [
+   {
+    "name": "units_blankets",
+    "type": "int"
+   },
+   {
+    "name": "units_sheets",
+    "type": "int"
+   },
+   {
+    "name": "units_pillows",
+    "type": "int"
+   },
+   {
+    "name": "units_towels",
+    "type": "int"
+   },
+   {
+    "name": "units_bath_sets",
+    "type": "int"
+   },
+   {
+    "name": "sales_blankets",
+    "type": "money"
+   },
+   {
+    "name": "sales_sheets",
+    "type": "money"
+   },
+   {
+    "name": "sales_pillows",
+    "type": "money"
+   },
+   {
+    "name": "sales_towels",
+    "type": "money"
+   },
+   {
+    "name": "sales_bath_sets",
+    "type": "money"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s001_sale_review/key/answer_key.json"
+ },
+ {
+  "id": "s001_sales_tax",
+  "split": "preview",
+  "world": 1,
+  "store": "w001",
+  "store_zip": "preview/stores/w001.zip",
+  "store_orders": 9198,
+  "track": "finance",
+  "family": "sales_tax",
+  "title": "Sales tax by state for July 2026",
+  "fields": [
+   {
+    "name": "sales_tax_fl",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_ca",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_ny",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_ga",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_pa",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_tx",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_oh",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_il",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_other_states",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_total",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s001_sales_tax/key/answer_key.json"
+ },
+ {
+  "id": "s001_ship_speed",
+  "split": "preview",
+  "world": 1,
+  "store": "w001",
+  "store_zip": "preview/stores/w001.zip",
+  "store_orders": 9198,
+  "track": "operations",
+  "family": "ship_speed",
+  "title": "How fast October 2026's orders went out",
+  "fields": [
+   {
+    "name": "orders",
+    "type": "int"
+   },
+   {
+    "name": "first_parcel_within_3_business_days_pct",
+    "type": "percent"
+   },
+   {
+    "name": "not_fully_sent_by_cutoff",
+    "type": "int"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s001_ship_speed/key/answer_key.json"
+ },
+ {
+  "id": "s001_support_a",
+  "split": "preview",
+  "world": 1,
+  "store": "w001",
+  "store_zip": "preview/stores/w001.zip",
+  "store_orders": 9198,
+  "track": "support",
+  "family": "support_a",
+  "title": "Support queue A",
+  "fields": [
+   {
+    "name": "t1_successful_charges",
+    "type": "int"
+   },
+   {
+    "name": "t1_total_charged",
+    "type": "money"
+   },
+   {
+    "name": "t1_second_charge_paid_for",
+    "type": "string"
+   },
+   {
+    "name": "t2_can_return",
+    "type": "string"
+   },
+   {
+    "name": "t2_refund_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t2_store_credit_option",
+    "type": "money"
+   },
+   {
+    "name": "t3_paid_back_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t3_store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "t3_still_owed",
+    "type": "money"
+   },
+   {
+    "name": "t4_item_left_warehouse",
+    "type": "string"
+   },
+   {
+    "name": "t4_already_refunded",
+    "type": "money"
+   },
+   {
+    "name": "t4_refund_due_now",
+    "type": "money"
+   },
+   {
+    "name": "t5_carrier_took_parcel",
+    "type": "string"
+   },
+   {
+    "name": "t5_resent_on",
+    "type": "string"
+   },
+   {
+    "name": "t6_paid_back_last_60_days",
+    "type": "money"
+   },
+   {
+    "name": "t6_store_credit_last_60_days",
+    "type": "money"
+   },
+   {
+    "name": "t6_still_owed",
+    "type": "money"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s001_support_a/key/answer_key.json"
+ },
+ {
+  "id": "s001_support_b",
+  "split": "preview",
+  "world": 1,
+  "store": "w001",
+  "store_zip": "preview/stores/w001.zip",
+  "store_orders": 9198,
+  "track": "support",
+  "family": "support_b",
+  "title": "Support queue B",
+  "fields": [
+   {
+    "name": "t1_paid_back_last_60_days",
+    "type": "money"
+   },
+   {
+    "name": "t1_store_credit_last_60_days",
+    "type": "money"
+   },
+   {
+    "name": "t1_still_owed",
+    "type": "money"
+   },
+   {
+    "name": "t2_can_return",
+    "type": "string"
+   },
+   {
+    "name": "t2_refund_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t2_store_credit_option",
+    "type": "money"
+   },
+   {
+    "name": "t3_successful_charges",
+    "type": "int"
+   },
+   {
+    "name": "t3_total_charged",
+    "type": "money"
+   },
+   {
+    "name": "t3_second_charge_paid_for",
+    "type": "string"
+   },
+   {
+    "name": "t4_carrier_took_parcel",
+    "type": "string"
+   },
+   {
+    "name": "t4_resent_on",
+    "type": "string"
+   },
+   {
+    "name": "t5_item_left_warehouse",
+    "type": "string"
+   },
+   {
+    "name": "t5_already_refunded",
+    "type": "money"
+   },
+   {
+    "name": "t5_refund_due_now",
+    "type": "money"
+   },
+   {
+    "name": "t6_paid_back_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t6_store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "t6_still_owed",
+    "type": "money"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s001_support_b/key/answer_key.json"
+ },
+ {
+  "id": "s001_welcome_codes",
+  "split": "preview",
+  "world": 1,
+  "store": "w001",
+  "store_zip": "preview/stores/w001.zip",
+  "store_orders": 9198,
+  "track": "customers",
+  "family": "welcome_codes",
+  "title": "Which welcome code brings in better customers",
+  "fields": [
+   {
+    "name": "hi10_new_customers",
+    "type": "int"
+   },
+   {
+    "name": "hi10_avg_basket",
+    "type": "money"
+   },
+   {
+    "name": "hi10_discount_total",
+    "type": "money"
+   },
+   {
+    "name": "hi10_repeat_60d_pct",
+    "type": "percent"
+   },
+   {
+    "name": "start25_new_customers",
+    "type": "int"
+   },
+   {
+    "name": "start25_avg_basket",
+    "type": "money"
+   },
+   {
+    "name": "start25_discount_total",
+    "type": "money"
+   },
+   {
+    "name": "start25_repeat_60d_pct",
+    "type": "percent"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s001_welcome_codes/key/answer_key.json"
+ },
+ {
+  "id": "s002_card_approvals",
+  "split": "preview",
+  "world": 2,
+  "store": "w002",
+  "store_zip": "preview/stores/w002.zip",
+  "store_orders": 8842,
+  "track": "finance",
+  "family": "card_approvals",
+  "title": "Card approvals we can still collect",
+  "fields": [
+   {
+    "name": "orders_awaiting_capture",
+    "type": "int"
+   },
+   {
+    "name": "amount_capturable",
+    "type": "money"
+   },
+   {
+    "name": "orders_lost",
+    "type": "int"
+   },
+   {
+    "name": "amount_lost",
+    "type": "money"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s002_card_approvals/key/answer_key.json"
+ },
+ {
+  "id": "s002_monthly_close",
+  "split": "preview",
+  "world": 2,
+  "store": "w002",
+  "store_zip": "preview/stores/w002.zip",
+  "store_orders": 8842,
+  "track": "finance",
+  "family": "monthly_close",
+  "title": "Sales summary for October 2026",
+  "fields": [
+   {
+    "name": "orders",
+    "type": "int"
+   },
+   {
+    "name": "gross_sales",
+    "type": "money"
+   },
+   {
+    "name": "discounts",
+    "type": "money"
+   },
+   {
+    "name": "returns",
+    "type": "money"
+   },
+   {
+    "name": "net_sales",
+    "type": "money"
+   },
+   {
+    "name": "shipping",
+    "type": "money"
+   },
+   {
+    "name": "gift_card_sales",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s002_monthly_close/key/answer_key.json"
+ },
+ {
+  "id": "s002_new_vs_returning",
+  "split": "preview",
+  "world": 2,
+  "store": "w002",
+  "store_zip": "preview/stores/w002.zip",
+  "store_orders": 8842,
+  "track": "customers",
+  "family": "new_vs_returning",
+  "title": "New versus returning customers in June 2026",
+  "fields": [
+   {
+    "name": "new_customers",
+    "type": "int"
+   },
+   {
+    "name": "returning_customers",
+    "type": "int"
+   },
+   {
+    "name": "new_customer_orders",
+    "type": "int"
+   },
+   {
+    "name": "new_customer_product_sales",
+    "type": "money"
+   },
+   {
+    "name": "returning_customer_product_sales",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s002_new_vs_returning/key/answer_key.json"
+ },
+ {
+  "id": "s002_refunds_scorecard",
+  "split": "preview",
+  "world": 2,
+  "store": "w002",
+  "store_zip": "preview/stores/w002.zip",
+  "store_orders": 8842,
+  "track": "finance",
+  "family": "refunds_scorecard",
+  "title": "Refund scorecard for the third quarter of 2026",
+  "fields": [
+   {
+    "name": "paid_orders",
+    "type": "int"
+   },
+   {
+    "name": "collected",
+    "type": "money"
+   },
+   {
+    "name": "refunded_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "refund_rate_pct",
+    "type": "percent"
+   },
+   {
+    "name": "store_credit_share_pct",
+    "type": "percent"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s002_refunds_scorecard/key/answer_key.json"
+ },
+ {
+  "id": "s002_sale_review",
+  "split": "preview",
+  "world": 2,
+  "store": "w002",
+  "store_zip": "preview/stores/w002.zip",
+  "store_orders": 8842,
+  "track": "operations",
+  "family": "sale_review",
+  "title": "Memorial Day Sale review by product type",
+  "fields": [
+   {
+    "name": "units_serums",
+    "type": "int"
+   },
+   {
+    "name": "units_cleansers",
+    "type": "int"
+   },
+   {
+    "name": "units_moisturizers",
+    "type": "int"
+   },
+   {
+    "name": "units_sun_care",
+    "type": "int"
+   },
+   {
+    "name": "units_kits",
+    "type": "int"
+   },
+   {
+    "name": "sales_serums",
+    "type": "money"
+   },
+   {
+    "name": "sales_cleansers",
+    "type": "money"
+   },
+   {
+    "name": "sales_moisturizers",
+    "type": "money"
+   },
+   {
+    "name": "sales_sun_care",
+    "type": "money"
+   },
+   {
+    "name": "sales_kits",
+    "type": "money"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s002_sale_review/key/answer_key.json"
+ },
+ {
+  "id": "s002_sales_tax",
+  "split": "preview",
+  "world": 2,
+  "store": "w002",
+  "store_zip": "preview/stores/w002.zip",
+  "store_orders": 8842,
+  "track": "finance",
+  "family": "sales_tax",
+  "title": "Sales tax by state for the third quarter of 2026",
+  "fields": [
+   {
+    "name": "sales_tax_ca",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_tx",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_fl",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_ny",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_il",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_oh",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_nj",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_pa",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_other_states",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_total",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s002_sales_tax/key/answer_key.json"
+ },
+ {
+  "id": "s002_ship_speed",
+  "split": "preview",
+  "world": 2,
+  "store": "w002",
+  "store_zip": "preview/stores/w002.zip",
+  "store_orders": 8842,
+  "track": "operations",
+  "family": "ship_speed",
+  "title": "How fast June 2026's orders went out",
+  "fields": [
+   {
+    "name": "orders",
+    "type": "int"
+   },
+   {
+    "name": "first_parcel_within_3_business_days_pct",
+    "type": "percent"
+   },
+   {
+    "name": "not_fully_sent_by_cutoff",
+    "type": "int"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s002_ship_speed/key/answer_key.json"
+ },
+ {
+  "id": "s002_support_a",
+  "split": "preview",
+  "world": 2,
+  "store": "w002",
+  "store_zip": "preview/stores/w002.zip",
+  "store_orders": 8842,
+  "track": "support",
+  "family": "support_a",
+  "title": "Support queue A",
+  "fields": [
+   {
+    "name": "t1_carrier_took_parcel",
+    "type": "string"
+   },
+   {
+    "name": "t1_resent_on",
+    "type": "string"
+   },
+   {
+    "name": "t2_paid_back_last_60_days",
+    "type": "money"
+   },
+   {
+    "name": "t2_store_credit_last_60_days",
+    "type": "money"
+   },
+   {
+    "name": "t2_still_owed",
+    "type": "money"
+   },
+   {
+    "name": "t3_item_left_warehouse",
+    "type": "string"
+   },
+   {
+    "name": "t3_already_refunded",
+    "type": "money"
+   },
+   {
+    "name": "t3_refund_due_now",
+    "type": "money"
+   },
+   {
+    "name": "t4_can_return",
+    "type": "string"
+   },
+   {
+    "name": "t4_refund_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t4_store_credit_option",
+    "type": "money"
+   },
+   {
+    "name": "t5_paid_back_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t5_store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "t5_still_owed",
+    "type": "money"
+   },
+   {
+    "name": "t6_successful_charges",
+    "type": "int"
+   },
+   {
+    "name": "t6_total_charged",
+    "type": "money"
+   },
+   {
+    "name": "t6_second_charge_paid_for",
+    "type": "string"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s002_support_a/key/answer_key.json"
+ },
+ {
+  "id": "s002_support_b",
+  "split": "preview",
+  "world": 2,
+  "store": "w002",
+  "store_zip": "preview/stores/w002.zip",
+  "store_orders": 8842,
+  "track": "support",
+  "family": "support_b",
+  "title": "Support queue B",
+  "fields": [
+   {
+    "name": "t1_can_return",
+    "type": "string"
+   },
+   {
+    "name": "t1_refund_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t1_store_credit_option",
+    "type": "money"
+   },
+   {
+    "name": "t2_successful_charges",
+    "type": "int"
+   },
+   {
+    "name": "t2_total_charged",
+    "type": "money"
+   },
+   {
+    "name": "t2_second_charge_paid_for",
+    "type": "string"
+   },
+   {
+    "name": "t3_item_left_warehouse",
+    "type": "string"
+   },
+   {
+    "name": "t3_already_refunded",
+    "type": "money"
+   },
+   {
+    "name": "t3_refund_due_now",
+    "type": "money"
+   },
+   {
+    "name": "t4_carrier_took_parcel",
+    "type": "string"
+   },
+   {
+    "name": "t4_resent_on",
+    "type": "string"
+   },
+   {
+    "name": "t5_net_spend_12m",
+    "type": "money"
+   },
+   {
+    "name": "t5_qualifies_for_vip",
+    "type": "string"
+   },
+   {
+    "name": "t6_paid_back_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t6_store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "t6_still_owed",
+    "type": "money"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s002_support_b/key/answer_key.json"
+ },
+ {
+  "id": "s002_welcome_codes",
+  "split": "preview",
+  "world": 2,
+  "store": "w002",
+  "store_zip": "preview/stores/w002.zip",
+  "store_orders": 8842,
+  "track": "customers",
+  "family": "welcome_codes",
+  "title": "Which welcome code brings in better customers",
+  "fields": [
+   {
+    "name": "join20_new_customers",
+    "type": "int"
+   },
+   {
+    "name": "join20_avg_basket",
+    "type": "money"
+   },
+   {
+    "name": "join20_discount_total",
+    "type": "money"
+   },
+   {
+    "name": "join20_repeat_60d_pct",
+    "type": "percent"
+   },
+   {
+    "name": "welcome10_new_customers",
+    "type": "int"
+   },
+   {
+    "name": "welcome10_avg_basket",
+    "type": "money"
+   },
+   {
+    "name": "welcome10_discount_total",
+    "type": "money"
+   },
+   {
+    "name": "welcome10_repeat_60d_pct",
+    "type": "percent"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s002_welcome_codes/key/answer_key.json"
+ },
+ {
+  "id": "s003_card_approvals",
+  "split": "preview",
+  "world": 3,
+  "store": "w003",
+  "store_zip": "preview/stores/w003.zip",
+  "store_orders": 13966,
+  "track": "finance",
+  "family": "card_approvals",
+  "title": "Card approvals we can still collect",
+  "fields": [
+   {
+    "name": "orders_awaiting_capture",
+    "type": "int"
+   },
+   {
+    "name": "amount_capturable",
+    "type": "money"
+   },
+   {
+    "name": "orders_lost",
+    "type": "int"
+   },
+   {
+    "name": "amount_lost",
+    "type": "money"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s003_card_approvals/key/answer_key.json"
+ },
+ {
+  "id": "s003_monthly_close",
+  "split": "preview",
+  "world": 3,
+  "store": "w003",
+  "store_zip": "preview/stores/w003.zip",
+  "store_orders": 13966,
+  "track": "finance",
+  "family": "monthly_close",
+  "title": "Sales summary for August 2026",
+  "fields": [
+   {
+    "name": "orders",
+    "type": "int"
+   },
+   {
+    "name": "gross_sales",
+    "type": "money"
+   },
+   {
+    "name": "discounts",
+    "type": "money"
+   },
+   {
+    "name": "returns",
+    "type": "money"
+   },
+   {
+    "name": "net_sales",
+    "type": "money"
+   },
+   {
+    "name": "shipping",
+    "type": "money"
+   },
+   {
+    "name": "gift_card_sales",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s003_monthly_close/key/answer_key.json"
+ },
+ {
+  "id": "s003_new_vs_returning",
+  "split": "preview",
+  "world": 3,
+  "store": "w003",
+  "store_zip": "preview/stores/w003.zip",
+  "store_orders": 13966,
+  "track": "customers",
+  "family": "new_vs_returning",
+  "title": "New versus returning customers in October 2026",
+  "fields": [
+   {
+    "name": "new_customers",
+    "type": "int"
+   },
+   {
+    "name": "returning_customers",
+    "type": "int"
+   },
+   {
+    "name": "new_customer_orders",
+    "type": "int"
+   },
+   {
+    "name": "new_customer_product_sales",
+    "type": "money"
+   },
+   {
+    "name": "returning_customer_product_sales",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s003_new_vs_returning/key/answer_key.json"
+ },
+ {
+  "id": "s003_refunds_scorecard",
+  "split": "preview",
+  "world": 3,
+  "store": "w003",
+  "store_zip": "preview/stores/w003.zip",
+  "store_orders": 13966,
+  "track": "finance",
+  "family": "refunds_scorecard",
+  "title": "Refund scorecard for September 2026",
+  "fields": [
+   {
+    "name": "paid_orders",
+    "type": "int"
+   },
+   {
+    "name": "collected",
+    "type": "money"
+   },
+   {
+    "name": "refunded_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "refund_rate_pct",
+    "type": "percent"
+   },
+   {
+    "name": "store_credit_share_pct",
+    "type": "percent"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s003_refunds_scorecard/key/answer_key.json"
+ },
+ {
+  "id": "s003_sale_review",
+  "split": "preview",
+  "world": 3,
+  "store": "w003",
+  "store_zip": "preview/stores/w003.zip",
+  "store_orders": 13966,
+  "track": "operations",
+  "family": "sale_review",
+  "title": "Labor Day Sale review by product type",
+  "fields": [
+   {
+    "name": "units_equipment",
+    "type": "int"
+   },
+   {
+    "name": "units_coffee",
+    "type": "int"
+   },
+   {
+    "name": "units_merch",
+    "type": "int"
+   },
+   {
+    "name": "units_tasting_sets",
+    "type": "int"
+   },
+   {
+    "name": "sales_equipment",
+    "type": "money"
+   },
+   {
+    "name": "sales_coffee",
+    "type": "money"
+   },
+   {
+    "name": "sales_merch",
+    "type": "money"
+   },
+   {
+    "name": "sales_tasting_sets",
+    "type": "money"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s003_sale_review/key/answer_key.json"
+ },
+ {
+  "id": "s003_sales_tax",
+  "split": "preview",
+  "world": 3,
+  "store": "w003",
+  "store_zip": "preview/stores/w003.zip",
+  "store_orders": 13966,
+  "track": "finance",
+  "family": "sales_tax",
+  "title": "Sales tax by state for September 2026",
+  "fields": [
+   {
+    "name": "sales_tax_ca",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_tx",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_fl",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_ny",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_il",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_mi",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_other_states",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_total",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s003_sales_tax/key/answer_key.json"
+ },
+ {
+  "id": "s003_ship_speed",
+  "split": "preview",
+  "world": 3,
+  "store": "w003",
+  "store_zip": "preview/stores/w003.zip",
+  "store_orders": 13966,
+  "track": "operations",
+  "family": "ship_speed",
+  "title": "How fast July 2026's orders went out",
+  "fields": [
+   {
+    "name": "orders",
+    "type": "int"
+   },
+   {
+    "name": "first_parcel_within_3_business_days_pct",
+    "type": "percent"
+   },
+   {
+    "name": "not_fully_sent_by_cutoff",
+    "type": "int"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s003_ship_speed/key/answer_key.json"
+ },
+ {
+  "id": "s003_support_a",
+  "split": "preview",
+  "world": 3,
+  "store": "w003",
+  "store_zip": "preview/stores/w003.zip",
+  "store_orders": 13966,
+  "track": "support",
+  "family": "support_a",
+  "title": "Support queue A",
+  "fields": [
+   {
+    "name": "t1_item_left_warehouse",
+    "type": "string"
+   },
+   {
+    "name": "t1_already_refunded",
+    "type": "money"
+   },
+   {
+    "name": "t1_refund_due_now",
+    "type": "money"
+   },
+   {
+    "name": "t2_can_return",
+    "type": "string"
+   },
+   {
+    "name": "t2_refund_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t2_store_credit_option",
+    "type": "money"
+   },
+   {
+    "name": "t3_paid_back_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t3_store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "t3_still_owed",
+    "type": "money"
+   },
+   {
+    "name": "t4_carrier_took_parcel",
+    "type": "string"
+   },
+   {
+    "name": "t4_resent_on",
+    "type": "string"
+   },
+   {
+    "name": "t5_net_spend_12m",
+    "type": "money"
+   },
+   {
+    "name": "t5_qualifies_for_vip",
+    "type": "string"
+   },
+   {
+    "name": "t6_successful_charges",
+    "type": "int"
+   },
+   {
+    "name": "t6_total_charged",
+    "type": "money"
+   },
+   {
+    "name": "t6_second_charge_paid_for",
+    "type": "string"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s003_support_a/key/answer_key.json"
+ },
+ {
+  "id": "s003_support_b",
+  "split": "preview",
+  "world": 3,
+  "store": "w003",
+  "store_zip": "preview/stores/w003.zip",
+  "store_orders": 13966,
+  "track": "support",
+  "family": "support_b",
+  "title": "Support queue B",
+  "fields": [
+   {
+    "name": "t1_item_left_warehouse",
+    "type": "string"
+   },
+   {
+    "name": "t1_already_refunded",
+    "type": "money"
+   },
+   {
+    "name": "t1_refund_due_now",
+    "type": "money"
+   },
+   {
+    "name": "t2_carrier_took_parcel",
+    "type": "string"
+   },
+   {
+    "name": "t2_resent_on",
+    "type": "string"
+   },
+   {
+    "name": "t3_net_spend_12m",
+    "type": "money"
+   },
+   {
+    "name": "t3_qualifies_for_vip",
+    "type": "string"
+   },
+   {
+    "name": "t4_can_return",
+    "type": "string"
+   },
+   {
+    "name": "t4_refund_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t4_store_credit_option",
+    "type": "money"
+   },
+   {
+    "name": "t5_paid_back_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t5_store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "t5_still_owed",
+    "type": "money"
+   },
+   {
+    "name": "t6_successful_charges",
+    "type": "int"
+   },
+   {
+    "name": "t6_total_charged",
+    "type": "money"
+   },
+   {
+    "name": "t6_second_charge_paid_for",
+    "type": "string"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s003_support_b/key/answer_key.json"
+ },
+ {
+  "id": "s003_welcome_codes",
+  "split": "preview",
+  "world": 3,
+  "store": "w003",
+  "store_zip": "preview/stores/w003.zip",
+  "store_orders": 13966,
+  "track": "customers",
+  "family": "welcome_codes",
+  "title": "Which welcome code brings in better customers",
+  "fields": [
+   {
+    "name": "newbie20_new_customers",
+    "type": "int"
+   },
+   {
+    "name": "newbie20_avg_basket",
+    "type": "money"
+   },
+   {
+    "name": "newbie20_discount_total",
+    "type": "money"
+   },
+   {
+    "name": "newbie20_repeat_60d_pct",
+    "type": "percent"
+   },
+   {
+    "name": "first10_new_customers",
+    "type": "int"
+   },
+   {
+    "name": "first10_avg_basket",
+    "type": "money"
+   },
+   {
+    "name": "first10_discount_total",
+    "type": "money"
+   },
+   {
+    "name": "first10_repeat_60d_pct",
+    "type": "percent"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s003_welcome_codes/key/answer_key.json"
+ },
+ {
+  "id": "s004_monthly_close",
+  "split": "preview",
+  "world": 4,
+  "store": "w004",
+  "store_zip": "preview/stores/w004.zip",
+  "store_orders": 10743,
+  "track": "finance",
+  "family": "monthly_close",
+  "title": "Sales summary for September 2026",
+  "fields": [
+   {
+    "name": "orders",
+    "type": "int"
+   },
+   {
+    "name": "gross_sales",
+    "type": "money"
+   },
+   {
+    "name": "discounts",
+    "type": "money"
+   },
+   {
+    "name": "returns",
+    "type": "money"
+   },
+   {
+    "name": "net_sales",
+    "type": "money"
+   },
+   {
+    "name": "shipping",
+    "type": "money"
+   },
+   {
+    "name": "gift_card_sales",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s004_monthly_close/key/answer_key.json"
+ },
+ {
+  "id": "s004_new_vs_returning",
+  "split": "preview",
+  "world": 4,
+  "store": "w004",
+  "store_zip": "preview/stores/w004.zip",
+  "store_orders": 10743,
+  "track": "customers",
+  "family": "new_vs_returning",
+  "title": "New versus returning customers in November 2026",
+  "fields": [
+   {
+    "name": "new_customers",
+    "type": "int"
+   },
+   {
+    "name": "returning_customers",
+    "type": "int"
+   },
+   {
+    "name": "new_customer_orders",
+    "type": "int"
+   },
+   {
+    "name": "new_customer_product_sales",
+    "type": "money"
+   },
+   {
+    "name": "returning_customer_product_sales",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s004_new_vs_returning/key/answer_key.json"
+ },
+ {
+  "id": "s004_refunds_scorecard",
+  "split": "preview",
+  "world": 4,
+  "store": "w004",
+  "store_zip": "preview/stores/w004.zip",
+  "store_orders": 10743,
+  "track": "finance",
+  "family": "refunds_scorecard",
+  "title": "Refund scorecard for July 2026",
+  "fields": [
+   {
+    "name": "paid_orders",
+    "type": "int"
+   },
+   {
+    "name": "collected",
+    "type": "money"
+   },
+   {
+    "name": "refunded_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "refund_rate_pct",
+    "type": "percent"
+   },
+   {
+    "name": "store_credit_share_pct",
+    "type": "percent"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s004_refunds_scorecard/key/answer_key.json"
+ },
+ {
+  "id": "s004_sale_review",
+  "split": "preview",
+  "world": 4,
+  "store": "w004",
+  "store_zip": "preview/stores/w004.zip",
+  "store_orders": 10743,
+  "track": "operations",
+  "family": "sale_review",
+  "title": "Memorial Day Sale review by product type",
+  "fields": [
+   {
+    "name": "units_sheets",
+    "type": "int"
+   },
+   {
+    "name": "units_blankets",
+    "type": "int"
+   },
+   {
+    "name": "units_pillows",
+    "type": "int"
+   },
+   {
+    "name": "units_towels",
+    "type": "int"
+   },
+   {
+    "name": "units_bath_sets",
+    "type": "int"
+   },
+   {
+    "name": "sales_sheets",
+    "type": "money"
+   },
+   {
+    "name": "sales_blankets",
+    "type": "money"
+   },
+   {
+    "name": "sales_pillows",
+    "type": "money"
+   },
+   {
+    "name": "sales_towels",
+    "type": "money"
+   },
+   {
+    "name": "sales_bath_sets",
+    "type": "money"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s004_sale_review/key/answer_key.json"
+ },
+ {
+  "id": "s004_sales_tax",
+  "split": "preview",
+  "world": 4,
+  "store": "w004",
+  "store_zip": "preview/stores/w004.zip",
+  "store_orders": 10743,
+  "track": "finance",
+  "family": "sales_tax",
+  "title": "Sales tax by state for the third quarter of 2026",
+  "fields": [
+   {
+    "name": "sales_tax_ca",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_tx",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_ny",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_fl",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_il",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_nc",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_ga",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_mi",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_other_states",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_total",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s004_sales_tax/key/answer_key.json"
+ },
+ {
+  "id": "s004_ship_speed",
+  "split": "preview",
+  "world": 4,
+  "store": "w004",
+  "store_zip": "preview/stores/w004.zip",
+  "store_orders": 10743,
+  "track": "operations",
+  "family": "ship_speed",
+  "title": "How fast September 2026's orders went out",
+  "fields": [
+   {
+    "name": "orders",
+    "type": "int"
+   },
+   {
+    "name": "first_parcel_within_3_business_days_pct",
+    "type": "percent"
+   },
+   {
+    "name": "not_fully_sent_by_cutoff",
+    "type": "int"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s004_ship_speed/key/answer_key.json"
+ },
+ {
+  "id": "s004_support_a",
+  "split": "preview",
+  "world": 4,
+  "store": "w004",
+  "store_zip": "preview/stores/w004.zip",
+  "store_orders": 10743,
+  "track": "support",
+  "family": "support_a",
+  "title": "Support queue A",
+  "fields": [
+   {
+    "name": "t1_carrier_took_parcel",
+    "type": "string"
+   },
+   {
+    "name": "t1_resent_on",
+    "type": "string"
+   },
+   {
+    "name": "t2_item_left_warehouse",
+    "type": "string"
+   },
+   {
+    "name": "t2_already_refunded",
+    "type": "money"
+   },
+   {
+    "name": "t2_refund_due_now",
+    "type": "money"
+   },
+   {
+    "name": "t3_net_spend_12m",
+    "type": "money"
+   },
+   {
+    "name": "t3_qualifies_for_vip",
+    "type": "string"
+   },
+   {
+    "name": "t4_successful_charges",
+    "type": "int"
+   },
+   {
+    "name": "t4_total_charged",
+    "type": "money"
+   },
+   {
+    "name": "t4_second_charge_paid_for",
+    "type": "string"
+   },
+   {
+    "name": "t5_paid_back_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t5_store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "t5_still_owed",
+    "type": "money"
+   },
+   {
+    "name": "t6_can_return",
+    "type": "string"
+   },
+   {
+    "name": "t6_refund_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t6_store_credit_option",
+    "type": "money"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s004_support_a/key/answer_key.json"
+ },
+ {
+  "id": "s004_support_b",
+  "split": "preview",
+  "world": 4,
+  "store": "w004",
+  "store_zip": "preview/stores/w004.zip",
+  "store_orders": 10743,
+  "track": "support",
+  "family": "support_b",
+  "title": "Support queue B",
+  "fields": [
+   {
+    "name": "t1_paid_back_last_60_days",
+    "type": "money"
+   },
+   {
+    "name": "t1_store_credit_last_60_days",
+    "type": "money"
+   },
+   {
+    "name": "t1_still_owed",
+    "type": "money"
+   },
+   {
+    "name": "t2_can_return",
+    "type": "string"
+   },
+   {
+    "name": "t2_refund_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t2_store_credit_option",
+    "type": "money"
+   },
+   {
+    "name": "t3_successful_charges",
+    "type": "int"
+   },
+   {
+    "name": "t3_total_charged",
+    "type": "money"
+   },
+   {
+    "name": "t3_second_charge_paid_for",
+    "type": "string"
+   },
+   {
+    "name": "t4_paid_back_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t4_store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "t4_still_owed",
+    "type": "money"
+   },
+   {
+    "name": "t5_carrier_took_parcel",
+    "type": "string"
+   },
+   {
+    "name": "t5_resent_on",
+    "type": "string"
+   },
+   {
+    "name": "t6_item_left_warehouse",
+    "type": "string"
+   },
+   {
+    "name": "t6_already_refunded",
+    "type": "money"
+   },
+   {
+    "name": "t6_refund_due_now",
+    "type": "money"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s004_support_b/key/answer_key.json"
+ },
+ {
+  "id": "s004_welcome_codes",
+  "split": "preview",
+  "world": 4,
+  "store": "w004",
+  "store_zip": "preview/stores/w004.zip",
+  "store_orders": 10743,
+  "track": "customers",
+  "family": "welcome_codes",
+  "title": "Which welcome code brings in better customers",
+  "fields": [
+   {
+    "name": "hello20_new_customers",
+    "type": "int"
+   },
+   {
+    "name": "hello20_avg_basket",
+    "type": "money"
+   },
+   {
+    "name": "hello20_discount_total",
+    "type": "money"
+   },
+   {
+    "name": "hello20_repeat_60d_pct",
+    "type": "percent"
+   },
+   {
+    "name": "first10_new_customers",
+    "type": "int"
+   },
+   {
+    "name": "first10_avg_basket",
+    "type": "money"
+   },
+   {
+    "name": "first10_discount_total",
+    "type": "money"
+   },
+   {
+    "name": "first10_repeat_60d_pct",
+    "type": "percent"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s004_welcome_codes/key/answer_key.json"
+ },
+ {
+  "id": "s005_monthly_close",
+  "split": "preview",
+  "world": 5,
+  "store": "w005",
+  "store_zip": "preview/stores/w005.zip",
+  "store_orders": 6286,
+  "track": "finance",
+  "family": "monthly_close",
+  "title": "Sales summary for October 2026",
+  "fields": [
+   {
+    "name": "orders",
+    "type": "int"
+   },
+   {
+    "name": "gross_sales",
+    "type": "money"
+   },
+   {
+    "name": "discounts",
+    "type": "money"
+   },
+   {
+    "name": "returns",
+    "type": "money"
+   },
+   {
+    "name": "net_sales",
+    "type": "money"
+   },
+   {
+    "name": "shipping",
+    "type": "money"
+   },
+   {
+    "name": "gift_card_sales",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s005_monthly_close/key/answer_key.json"
+ },
+ {
+  "id": "s005_new_vs_returning",
+  "split": "preview",
+  "world": 5,
+  "store": "w005",
+  "store_zip": "preview/stores/w005.zip",
+  "store_orders": 6286,
+  "track": "customers",
+  "family": "new_vs_returning",
+  "title": "New versus returning customers in July 2026",
+  "fields": [
+   {
+    "name": "new_customers",
+    "type": "int"
+   },
+   {
+    "name": "returning_customers",
+    "type": "int"
+   },
+   {
+    "name": "new_customer_orders",
+    "type": "int"
+   },
+   {
+    "name": "new_customer_product_sales",
+    "type": "money"
+   },
+   {
+    "name": "returning_customer_product_sales",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s005_new_vs_returning/key/answer_key.json"
+ },
+ {
+  "id": "s005_refunds_scorecard",
+  "split": "preview",
+  "world": 5,
+  "store": "w005",
+  "store_zip": "preview/stores/w005.zip",
+  "store_orders": 6286,
+  "track": "finance",
+  "family": "refunds_scorecard",
+  "title": "Refund scorecard for the third quarter of 2026",
+  "fields": [
+   {
+    "name": "paid_orders",
+    "type": "int"
+   },
+   {
+    "name": "collected",
+    "type": "money"
+   },
+   {
+    "name": "refunded_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "refund_rate_pct",
+    "type": "percent"
+   },
+   {
+    "name": "store_credit_share_pct",
+    "type": "percent"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s005_refunds_scorecard/key/answer_key.json"
+ },
+ {
+  "id": "s005_sale_review",
+  "split": "preview",
+  "world": 5,
+  "store": "w005",
+  "store_zip": "preview/stores/w005.zip",
+  "store_orders": 6286,
+  "track": "operations",
+  "family": "sale_review",
+  "title": "Memorial Day Sale review by product type",
+  "fields": [
+   {
+    "name": "units_planters",
+    "type": "int"
+   },
+   {
+    "name": "units_outdoor_decor",
+    "type": "int"
+   },
+   {
+    "name": "units_tools",
+    "type": "int"
+   },
+   {
+    "name": "units_tool_sets",
+    "type": "int"
+   },
+   {
+    "name": "sales_planters",
+    "type": "money"
+   },
+   {
+    "name": "sales_outdoor_decor",
+    "type": "money"
+   },
+   {
+    "name": "sales_tools",
+    "type": "money"
+   },
+   {
+    "name": "sales_tool_sets",
+    "type": "money"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s005_sale_review/key/answer_key.json"
+ },
+ {
+  "id": "s005_sales_tax",
+  "split": "preview",
+  "world": 5,
+  "store": "w005",
+  "store_zip": "preview/stores/w005.zip",
+  "store_orders": 6286,
+  "track": "finance",
+  "family": "sales_tax",
+  "title": "Sales tax by state for the third quarter of 2026",
+  "fields": [
+   {
+    "name": "sales_tax_ca",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_tx",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_ny",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_nc",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_oh",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_fl",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_tn",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_il",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_other_states",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_total",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s005_sales_tax/key/answer_key.json"
+ },
+ {
+  "id": "s005_ship_speed",
+  "split": "preview",
+  "world": 5,
+  "store": "w005",
+  "store_zip": "preview/stores/w005.zip",
+  "store_orders": 6286,
+  "track": "operations",
+  "family": "ship_speed",
+  "title": "How fast August 2026's orders went out",
+  "fields": [
+   {
+    "name": "orders",
+    "type": "int"
+   },
+   {
+    "name": "first_parcel_within_2_business_days_pct",
+    "type": "percent"
+   },
+   {
+    "name": "not_fully_sent_by_cutoff",
+    "type": "int"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s005_ship_speed/key/answer_key.json"
+ },
+ {
+  "id": "s005_support_a",
+  "split": "preview",
+  "world": 5,
+  "store": "w005",
+  "store_zip": "preview/stores/w005.zip",
+  "store_orders": 6286,
+  "track": "support",
+  "family": "support_a",
+  "title": "Support queue A",
+  "fields": [
+   {
+    "name": "t1_net_spend_12m",
+    "type": "money"
+   },
+   {
+    "name": "t1_qualifies_for_vip",
+    "type": "string"
+   },
+   {
+    "name": "t2_carrier_took_parcel",
+    "type": "string"
+   },
+   {
+    "name": "t2_resent_on",
+    "type": "string"
+   },
+   {
+    "name": "t3_paid_back_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t3_store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "t3_still_owed",
+    "type": "money"
+   },
+   {
+    "name": "t4_successful_charges",
+    "type": "int"
+   },
+   {
+    "name": "t4_total_charged",
+    "type": "money"
+   },
+   {
+    "name": "t4_second_charge_paid_for",
+    "type": "string"
+   },
+   {
+    "name": "t5_item_left_warehouse",
+    "type": "string"
+   },
+   {
+    "name": "t5_already_refunded",
+    "type": "money"
+   },
+   {
+    "name": "t5_refund_due_now",
+    "type": "money"
+   },
+   {
+    "name": "t6_can_return",
+    "type": "string"
+   },
+   {
+    "name": "t6_refund_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t6_store_credit_option",
+    "type": "money"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s005_support_a/key/answer_key.json"
+ },
+ {
+  "id": "s005_support_b",
+  "split": "preview",
+  "world": 5,
+  "store": "w005",
+  "store_zip": "preview/stores/w005.zip",
+  "store_orders": 6286,
+  "track": "support",
+  "family": "support_b",
+  "title": "Support queue B",
+  "fields": [
+   {
+    "name": "t1_successful_charges",
+    "type": "int"
+   },
+   {
+    "name": "t1_total_charged",
+    "type": "money"
+   },
+   {
+    "name": "t1_second_charge_paid_for",
+    "type": "string"
+   },
+   {
+    "name": "t2_paid_back_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t2_store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "t2_still_owed",
+    "type": "money"
+   },
+   {
+    "name": "t3_paid_back_last_60_days",
+    "type": "money"
+   },
+   {
+    "name": "t3_store_credit_last_60_days",
+    "type": "money"
+   },
+   {
+    "name": "t3_still_owed",
+    "type": "money"
+   },
+   {
+    "name": "t4_can_return",
+    "type": "string"
+   },
+   {
+    "name": "t4_refund_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t4_store_credit_option",
+    "type": "money"
+   },
+   {
+    "name": "t5_item_left_warehouse",
+    "type": "string"
+   },
+   {
+    "name": "t5_already_refunded",
+    "type": "money"
+   },
+   {
+    "name": "t5_refund_due_now",
+    "type": "money"
+   },
+   {
+    "name": "t6_carrier_took_parcel",
+    "type": "string"
+   },
+   {
+    "name": "t6_resent_on",
+    "type": "string"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s005_support_b/key/answer_key.json"
+ },
+ {
+  "id": "s005_welcome_codes",
+  "split": "preview",
+  "world": 5,
+  "store": "w005",
+  "store_zip": "preview/stores/w005.zip",
+  "store_orders": 6286,
+  "track": "customers",
+  "family": "welcome_codes",
+  "title": "Which welcome code brings in better customers",
+  "fields": [
+   {
+    "name": "hello20_new_customers",
+    "type": "int"
+   },
+   {
+    "name": "hello20_avg_basket",
+    "type": "money"
+   },
+   {
+    "name": "hello20_discount_total",
+    "type": "money"
+   },
+   {
+    "name": "hello20_repeat_60d_pct",
+    "type": "percent"
+   },
+   {
+    "name": "newbie25_new_customers",
+    "type": "int"
+   },
+   {
+    "name": "newbie25_avg_basket",
+    "type": "money"
+   },
+   {
+    "name": "newbie25_discount_total",
+    "type": "money"
+   },
+   {
+    "name": "newbie25_repeat_60d_pct",
+    "type": "percent"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s005_welcome_codes/key/answer_key.json"
+ },
+ {
+  "id": "s006_monthly_close",
+  "split": "preview",
+  "world": 6,
+  "store": "w006",
+  "store_zip": "preview/stores/w006.zip",
+  "store_orders": 8008,
+  "track": "finance",
+  "family": "monthly_close",
+  "title": "Sales summary for August 2026",
+  "fields": [
+   {
+    "name": "orders",
+    "type": "int"
+   },
+   {
+    "name": "gross_sales",
+    "type": "money"
+   },
+   {
+    "name": "discounts",
+    "type": "money"
+   },
+   {
+    "name": "returns",
+    "type": "money"
+   },
+   {
+    "name": "net_sales",
+    "type": "money"
+   },
+   {
+    "name": "shipping",
+    "type": "money"
+   },
+   {
+    "name": "gift_card_sales",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s006_monthly_close/key/answer_key.json"
+ },
+ {
+  "id": "s006_new_vs_returning",
+  "split": "preview",
+  "world": 6,
+  "store": "w006",
+  "store_zip": "preview/stores/w006.zip",
+  "store_orders": 8008,
+  "track": "customers",
+  "family": "new_vs_returning",
+  "title": "New versus returning customers in August 2026",
+  "fields": [
+   {
+    "name": "new_customers",
+    "type": "int"
+   },
+   {
+    "name": "returning_customers",
+    "type": "int"
+   },
+   {
+    "name": "new_customer_orders",
+    "type": "int"
+   },
+   {
+    "name": "new_customer_product_sales",
+    "type": "money"
+   },
+   {
+    "name": "returning_customer_product_sales",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s006_new_vs_returning/key/answer_key.json"
+ },
+ {
+  "id": "s006_refunds_scorecard",
+  "split": "preview",
+  "world": 6,
+  "store": "w006",
+  "store_zip": "preview/stores/w006.zip",
+  "store_orders": 8008,
+  "track": "finance",
+  "family": "refunds_scorecard",
+  "title": "Refund scorecard for the third quarter of 2026",
+  "fields": [
+   {
+    "name": "paid_orders",
+    "type": "int"
+   },
+   {
+    "name": "collected",
+    "type": "money"
+   },
+   {
+    "name": "refunded_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "refund_rate_pct",
+    "type": "percent"
+   },
+   {
+    "name": "store_credit_share_pct",
+    "type": "percent"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s006_refunds_scorecard/key/answer_key.json"
+ },
+ {
+  "id": "s006_sale_review",
+  "split": "preview",
+  "world": 6,
+  "store": "w006",
+  "store_zip": "preview/stores/w006.zip",
+  "store_orders": 8008,
+  "track": "operations",
+  "family": "sale_review",
+  "title": "Labor Day Sale review by product type",
+  "fields": [
+   {
+    "name": "units_powders",
+    "type": "int"
+   },
+   {
+    "name": "units_capsules",
+    "type": "int"
+   },
+   {
+    "name": "units_accessories",
+    "type": "int"
+   },
+   {
+    "name": "units_starter_kits",
+    "type": "int"
+   },
+   {
+    "name": "sales_powders",
+    "type": "money"
+   },
+   {
+    "name": "sales_capsules",
+    "type": "money"
+   },
+   {
+    "name": "sales_accessories",
+    "type": "money"
+   },
+   {
+    "name": "sales_starter_kits",
+    "type": "money"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s006_sale_review/key/answer_key.json"
+ },
+ {
+  "id": "s006_sales_tax",
+  "split": "preview",
+  "world": 6,
+  "store": "w006",
+  "store_zip": "preview/stores/w006.zip",
+  "store_orders": 8008,
+  "track": "finance",
+  "family": "sales_tax",
+  "title": "Sales tax by state for the third quarter of 2026",
+  "fields": [
+   {
+    "name": "sales_tax_ca",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_tx",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_fl",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_ny",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_oh",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_wa",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_other_states",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_total",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s006_sales_tax/key/answer_key.json"
+ },
+ {
+  "id": "s006_ship_speed",
+  "split": "preview",
+  "world": 6,
+  "store": "w006",
+  "store_zip": "preview/stores/w006.zip",
+  "store_orders": 8008,
+  "track": "operations",
+  "family": "ship_speed",
+  "title": "How fast July 2026's orders went out",
+  "fields": [
+   {
+    "name": "orders",
+    "type": "int"
+   },
+   {
+    "name": "first_parcel_within_2_business_days_pct",
+    "type": "percent"
+   },
+   {
+    "name": "not_fully_sent_by_cutoff",
+    "type": "int"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s006_ship_speed/key/answer_key.json"
+ },
+ {
+  "id": "s006_support_a",
+  "split": "preview",
+  "world": 6,
+  "store": "w006",
+  "store_zip": "preview/stores/w006.zip",
+  "store_orders": 8008,
+  "track": "support",
+  "family": "support_a",
+  "title": "Support queue A",
+  "fields": [
+   {
+    "name": "t1_carrier_took_parcel",
+    "type": "string"
+   },
+   {
+    "name": "t1_resent_on",
+    "type": "string"
+   },
+   {
+    "name": "t2_item_left_warehouse",
+    "type": "string"
+   },
+   {
+    "name": "t2_already_refunded",
+    "type": "money"
+   },
+   {
+    "name": "t2_refund_due_now",
+    "type": "money"
+   },
+   {
+    "name": "t3_paid_back_last_60_days",
+    "type": "money"
+   },
+   {
+    "name": "t3_store_credit_last_60_days",
+    "type": "money"
+   },
+   {
+    "name": "t3_still_owed",
+    "type": "money"
+   },
+   {
+    "name": "t4_can_return",
+    "type": "string"
+   },
+   {
+    "name": "t4_refund_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t4_store_credit_option",
+    "type": "money"
+   },
+   {
+    "name": "t5_successful_charges",
+    "type": "int"
+   },
+   {
+    "name": "t5_total_charged",
+    "type": "money"
+   },
+   {
+    "name": "t5_second_charge_paid_for",
+    "type": "string"
+   },
+   {
+    "name": "t6_paid_back_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t6_store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "t6_still_owed",
+    "type": "money"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s006_support_a/key/answer_key.json"
+ },
+ {
+  "id": "s006_support_b",
+  "split": "preview",
+  "world": 6,
+  "store": "w006",
+  "store_zip": "preview/stores/w006.zip",
+  "store_orders": 8008,
+  "track": "support",
+  "family": "support_b",
+  "title": "Support queue B",
+  "fields": [
+   {
+    "name": "t1_paid_back_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t1_store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "t1_still_owed",
+    "type": "money"
+   },
+   {
+    "name": "t2_net_spend_12m",
+    "type": "money"
+   },
+   {
+    "name": "t2_qualifies_for_vip",
+    "type": "string"
+   },
+   {
+    "name": "t3_carrier_took_parcel",
+    "type": "string"
+   },
+   {
+    "name": "t3_resent_on",
+    "type": "string"
+   },
+   {
+    "name": "t4_item_left_warehouse",
+    "type": "string"
+   },
+   {
+    "name": "t4_already_refunded",
+    "type": "money"
+   },
+   {
+    "name": "t4_refund_due_now",
+    "type": "money"
+   },
+   {
+    "name": "t5_successful_charges",
+    "type": "int"
+   },
+   {
+    "name": "t5_total_charged",
+    "type": "money"
+   },
+   {
+    "name": "t5_second_charge_paid_for",
+    "type": "string"
+   },
+   {
+    "name": "t6_can_return",
+    "type": "string"
+   },
+   {
+    "name": "t6_refund_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t6_store_credit_option",
+    "type": "money"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s006_support_b/key/answer_key.json"
+ },
+ {
+  "id": "s006_welcome_codes",
+  "split": "preview",
+  "world": 6,
+  "store": "w006",
+  "store_zip": "preview/stores/w006.zip",
+  "store_orders": 8008,
+  "track": "customers",
+  "family": "welcome_codes",
+  "title": "Which welcome code brings in better customers",
+  "fields": [
+   {
+    "name": "newbie10_new_customers",
+    "type": "int"
+   },
+   {
+    "name": "newbie10_avg_basket",
+    "type": "money"
+   },
+   {
+    "name": "newbie10_discount_total",
+    "type": "money"
+   },
+   {
+    "name": "newbie10_repeat_60d_pct",
+    "type": "percent"
+   },
+   {
+    "name": "hello15_new_customers",
+    "type": "int"
+   },
+   {
+    "name": "hello15_avg_basket",
+    "type": "money"
+   },
+   {
+    "name": "hello15_discount_total",
+    "type": "money"
+   },
+   {
+    "name": "hello15_repeat_60d_pct",
+    "type": "percent"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s006_welcome_codes/key/answer_key.json"
+ },
+ {
+  "id": "s007_card_approvals",
+  "split": "preview",
+  "world": 7,
+  "store": "w007",
+  "store_zip": "preview/stores/w007.zip",
+  "store_orders": 7659,
+  "track": "finance",
+  "family": "card_approvals",
+  "title": "Card approvals we can still collect",
+  "fields": [
+   {
+    "name": "orders_awaiting_capture",
+    "type": "int"
+   },
+   {
+    "name": "amount_capturable",
+    "type": "money"
+   },
+   {
+    "name": "orders_lost",
+    "type": "int"
+   },
+   {
+    "name": "amount_lost",
+    "type": "money"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s007_card_approvals/key/answer_key.json"
+ },
+ {
+  "id": "s007_monthly_close",
+  "split": "preview",
+  "world": 7,
+  "store": "w007",
+  "store_zip": "preview/stores/w007.zip",
+  "store_orders": 7659,
+  "track": "finance",
+  "family": "monthly_close",
+  "title": "Sales summary for June 2026",
+  "fields": [
+   {
+    "name": "orders",
+    "type": "int"
+   },
+   {
+    "name": "gross_sales",
+    "type": "money"
+   },
+   {
+    "name": "discounts",
+    "type": "money"
+   },
+   {
+    "name": "returns",
+    "type": "money"
+   },
+   {
+    "name": "net_sales",
+    "type": "money"
+   },
+   {
+    "name": "shipping",
+    "type": "money"
+   },
+   {
+    "name": "gift_card_sales",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s007_monthly_close/key/answer_key.json"
+ },
+ {
+  "id": "s007_new_vs_returning",
+  "split": "preview",
+  "world": 7,
+  "store": "w007",
+  "store_zip": "preview/stores/w007.zip",
+  "store_orders": 7659,
+  "track": "customers",
+  "family": "new_vs_returning",
+  "title": "New versus returning customers in November 2026",
+  "fields": [
+   {
+    "name": "new_customers",
+    "type": "int"
+   },
+   {
+    "name": "returning_customers",
+    "type": "int"
+   },
+   {
+    "name": "new_customer_orders",
+    "type": "int"
+   },
+   {
+    "name": "new_customer_product_sales",
+    "type": "money"
+   },
+   {
+    "name": "returning_customer_product_sales",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s007_new_vs_returning/key/answer_key.json"
+ },
+ {
+  "id": "s007_refunds_scorecard",
+  "split": "preview",
+  "world": 7,
+  "store": "w007",
+  "store_zip": "preview/stores/w007.zip",
+  "store_orders": 7659,
+  "track": "finance",
+  "family": "refunds_scorecard",
+  "title": "Refund scorecard for the third quarter of 2026",
+  "fields": [
+   {
+    "name": "paid_orders",
+    "type": "int"
+   },
+   {
+    "name": "collected",
+    "type": "money"
+   },
+   {
+    "name": "refunded_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "refund_rate_pct",
+    "type": "percent"
+   },
+   {
+    "name": "store_credit_share_pct",
+    "type": "percent"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s007_refunds_scorecard/key/answer_key.json"
+ },
+ {
+  "id": "s007_sale_review",
+  "split": "preview",
+  "world": 7,
+  "store": "w007",
+  "store_zip": "preview/stores/w007.zip",
+  "store_orders": 7659,
+  "track": "operations",
+  "family": "sale_review",
+  "title": "Labor Day Sale review by product type",
+  "fields": [
+   {
+    "name": "units_powders",
+    "type": "int"
+   },
+   {
+    "name": "units_capsules",
+    "type": "int"
+   },
+   {
+    "name": "units_accessories",
+    "type": "int"
+   },
+   {
+    "name": "units_starter_kits",
+    "type": "int"
+   },
+   {
+    "name": "sales_powders",
+    "type": "money"
+   },
+   {
+    "name": "sales_capsules",
+    "type": "money"
+   },
+   {
+    "name": "sales_accessories",
+    "type": "money"
+   },
+   {
+    "name": "sales_starter_kits",
+    "type": "money"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s007_sale_review/key/answer_key.json"
+ },
+ {
+  "id": "s007_sales_tax",
+  "split": "preview",
+  "world": 7,
+  "store": "w007",
+  "store_zip": "preview/stores/w007.zip",
+  "store_orders": 7659,
+  "track": "finance",
+  "family": "sales_tax",
+  "title": "Sales tax by state for the third quarter of 2026",
+  "fields": [
+   {
+    "name": "sales_tax_tx",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_ca",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_ny",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_oh",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_pa",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_il",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_fl",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_tn",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_other_states",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_total",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s007_sales_tax/key/answer_key.json"
+ },
+ {
+  "id": "s007_ship_speed",
+  "split": "preview",
+  "world": 7,
+  "store": "w007",
+  "store_zip": "preview/stores/w007.zip",
+  "store_orders": 7659,
+  "track": "operations",
+  "family": "ship_speed",
+  "title": "How fast October 2026's orders went out",
+  "fields": [
+   {
+    "name": "orders",
+    "type": "int"
+   },
+   {
+    "name": "first_parcel_within_2_business_days_pct",
+    "type": "percent"
+   },
+   {
+    "name": "not_fully_sent_by_cutoff",
+    "type": "int"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s007_ship_speed/key/answer_key.json"
+ },
+ {
+  "id": "s007_support_a",
+  "split": "preview",
+  "world": 7,
+  "store": "w007",
+  "store_zip": "preview/stores/w007.zip",
+  "store_orders": 7659,
+  "track": "support",
+  "family": "support_a",
+  "title": "Support queue A",
+  "fields": [
+   {
+    "name": "t1_item_left_warehouse",
+    "type": "string"
+   },
+   {
+    "name": "t1_already_refunded",
+    "type": "money"
+   },
+   {
+    "name": "t1_refund_due_now",
+    "type": "money"
+   },
+   {
+    "name": "t2_can_return",
+    "type": "string"
+   },
+   {
+    "name": "t2_refund_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t2_store_credit_option",
+    "type": "money"
+   },
+   {
+    "name": "t3_successful_charges",
+    "type": "int"
+   },
+   {
+    "name": "t3_total_charged",
+    "type": "money"
+   },
+   {
+    "name": "t3_second_charge_paid_for",
+    "type": "string"
+   },
+   {
+    "name": "t4_paid_back_last_60_days",
+    "type": "money"
+   },
+   {
+    "name": "t4_store_credit_last_60_days",
+    "type": "money"
+   },
+   {
+    "name": "t4_still_owed",
+    "type": "money"
+   },
+   {
+    "name": "t5_paid_back_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t5_store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "t5_still_owed",
+    "type": "money"
+   },
+   {
+    "name": "t6_carrier_took_parcel",
+    "type": "string"
+   },
+   {
+    "name": "t6_resent_on",
+    "type": "string"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s007_support_a/key/answer_key.json"
+ },
+ {
+  "id": "s007_support_b",
+  "split": "preview",
+  "world": 7,
+  "store": "w007",
+  "store_zip": "preview/stores/w007.zip",
+  "store_orders": 7659,
+  "track": "support",
+  "family": "support_b",
+  "title": "Support queue B",
+  "fields": [
+   {
+    "name": "t1_net_spend_12m",
+    "type": "money"
+   },
+   {
+    "name": "t1_qualifies_for_vip",
+    "type": "string"
+   },
+   {
+    "name": "t2_item_left_warehouse",
+    "type": "string"
+   },
+   {
+    "name": "t2_already_refunded",
+    "type": "money"
+   },
+   {
+    "name": "t2_refund_due_now",
+    "type": "money"
+   },
+   {
+    "name": "t3_successful_charges",
+    "type": "int"
+   },
+   {
+    "name": "t3_total_charged",
+    "type": "money"
+   },
+   {
+    "name": "t3_second_charge_paid_for",
+    "type": "string"
+   },
+   {
+    "name": "t4_can_return",
+    "type": "string"
+   },
+   {
+    "name": "t4_refund_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t4_store_credit_option",
+    "type": "money"
+   },
+   {
+    "name": "t5_paid_back_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t5_store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "t5_still_owed",
+    "type": "money"
+   },
+   {
+    "name": "t6_carrier_took_parcel",
+    "type": "string"
+   },
+   {
+    "name": "t6_resent_on",
+    "type": "string"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s007_support_b/key/answer_key.json"
+ },
+ {
+  "id": "s007_welcome_codes",
+  "split": "preview",
+  "world": 7,
+  "store": "w007",
+  "store_zip": "preview/stores/w007.zip",
+  "store_orders": 7659,
+  "track": "customers",
+  "family": "welcome_codes",
+  "title": "Which welcome code brings in better customers",
+  "fields": [
+   {
+    "name": "newbie20_new_customers",
+    "type": "int"
+   },
+   {
+    "name": "newbie20_avg_basket",
+    "type": "money"
+   },
+   {
+    "name": "newbie20_discount_total",
+    "type": "money"
+   },
+   {
+    "name": "newbie20_repeat_60d_pct",
+    "type": "percent"
+   },
+   {
+    "name": "first15_new_customers",
+    "type": "int"
+   },
+   {
+    "name": "first15_avg_basket",
+    "type": "money"
+   },
+   {
+    "name": "first15_discount_total",
+    "type": "money"
+   },
+   {
+    "name": "first15_repeat_60d_pct",
+    "type": "percent"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s007_welcome_codes/key/answer_key.json"
+ },
+ {
+  "id": "s008_monthly_close",
+  "split": "preview",
+  "world": 8,
+  "store": "w008",
+  "store_zip": "preview/stores/w008.zip",
+  "store_orders": 7092,
+  "track": "finance",
+  "family": "monthly_close",
+  "title": "Sales summary for October 2026",
+  "fields": [
+   {
+    "name": "orders",
+    "type": "int"
+   },
+   {
+    "name": "gross_sales",
+    "type": "money"
+   },
+   {
+    "name": "discounts",
+    "type": "money"
+   },
+   {
+    "name": "returns",
+    "type": "money"
+   },
+   {
+    "name": "net_sales",
+    "type": "money"
+   },
+   {
+    "name": "shipping",
+    "type": "money"
+   },
+   {
+    "name": "gift_card_sales",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s008_monthly_close/key/answer_key.json"
+ },
+ {
+  "id": "s008_new_vs_returning",
+  "split": "preview",
+  "world": 8,
+  "store": "w008",
+  "store_zip": "preview/stores/w008.zip",
+  "store_orders": 7092,
+  "track": "customers",
+  "family": "new_vs_returning",
+  "title": "New versus returning customers in July 2026",
+  "fields": [
+   {
+    "name": "new_customers",
+    "type": "int"
+   },
+   {
+    "name": "returning_customers",
+    "type": "int"
+   },
+   {
+    "name": "new_customer_orders",
+    "type": "int"
+   },
+   {
+    "name": "new_customer_product_sales",
+    "type": "money"
+   },
+   {
+    "name": "returning_customer_product_sales",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s008_new_vs_returning/key/answer_key.json"
+ },
+ {
+  "id": "s008_refunds_scorecard",
+  "split": "preview",
+  "world": 8,
+  "store": "w008",
+  "store_zip": "preview/stores/w008.zip",
+  "store_orders": 7092,
+  "track": "finance",
+  "family": "refunds_scorecard",
+  "title": "Refund scorecard for the third quarter of 2026",
+  "fields": [
+   {
+    "name": "paid_orders",
+    "type": "int"
+   },
+   {
+    "name": "collected",
+    "type": "money"
+   },
+   {
+    "name": "refunded_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "refund_rate_pct",
+    "type": "percent"
+   },
+   {
+    "name": "store_credit_share_pct",
+    "type": "percent"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s008_refunds_scorecard/key/answer_key.json"
+ },
+ {
+  "id": "s008_sale_review",
+  "split": "preview",
+  "world": 8,
+  "store": "w008",
+  "store_zip": "preview/stores/w008.zip",
+  "store_orders": 7092,
+  "track": "operations",
+  "family": "sale_review",
+  "title": "Labor Day Sale review by product type",
+  "fields": [
+   {
+    "name": "units_planters",
+    "type": "int"
+   },
+   {
+    "name": "units_outdoor_decor",
+    "type": "int"
+   },
+   {
+    "name": "units_tools",
+    "type": "int"
+   },
+   {
+    "name": "units_tool_sets",
+    "type": "int"
+   },
+   {
+    "name": "sales_planters",
+    "type": "money"
+   },
+   {
+    "name": "sales_outdoor_decor",
+    "type": "money"
+   },
+   {
+    "name": "sales_tools",
+    "type": "money"
+   },
+   {
+    "name": "sales_tool_sets",
+    "type": "money"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s008_sale_review/key/answer_key.json"
+ },
+ {
+  "id": "s008_sales_tax",
+  "split": "preview",
+  "world": 8,
+  "store": "w008",
+  "store_zip": "preview/stores/w008.zip",
+  "store_orders": 7092,
+  "track": "finance",
+  "family": "sales_tax",
+  "title": "Sales tax by state for July 2026",
+  "fields": [
+   {
+    "name": "sales_tax_ca",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_tx",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_ny",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_ga",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_fl",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_wa",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_pa",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_oh",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_il",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_nc",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_other_states",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_total",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s008_sales_tax/key/answer_key.json"
+ },
+ {
+  "id": "s008_ship_speed",
+  "split": "preview",
+  "world": 8,
+  "store": "w008",
+  "store_zip": "preview/stores/w008.zip",
+  "store_orders": 7092,
+  "track": "operations",
+  "family": "ship_speed",
+  "title": "How fast October 2026's orders went out",
+  "fields": [
+   {
+    "name": "orders",
+    "type": "int"
+   },
+   {
+    "name": "first_parcel_within_2_business_days_pct",
+    "type": "percent"
+   },
+   {
+    "name": "not_fully_sent_by_cutoff",
+    "type": "int"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s008_ship_speed/key/answer_key.json"
+ },
+ {
+  "id": "s008_support_a",
+  "split": "preview",
+  "world": 8,
+  "store": "w008",
+  "store_zip": "preview/stores/w008.zip",
+  "store_orders": 7092,
+  "track": "support",
+  "family": "support_a",
+  "title": "Support queue A",
+  "fields": [
+   {
+    "name": "t1_item_left_warehouse",
+    "type": "string"
+   },
+   {
+    "name": "t1_already_refunded",
+    "type": "money"
+   },
+   {
+    "name": "t1_refund_due_now",
+    "type": "money"
+   },
+   {
+    "name": "t2_carrier_took_parcel",
+    "type": "string"
+   },
+   {
+    "name": "t2_resent_on",
+    "type": "string"
+   },
+   {
+    "name": "t3_can_return",
+    "type": "string"
+   },
+   {
+    "name": "t3_refund_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t3_store_credit_option",
+    "type": "money"
+   },
+   {
+    "name": "t4_paid_back_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t4_store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "t4_still_owed",
+    "type": "money"
+   },
+   {
+    "name": "t5_successful_charges",
+    "type": "int"
+   },
+   {
+    "name": "t5_total_charged",
+    "type": "money"
+   },
+   {
+    "name": "t5_second_charge_paid_for",
+    "type": "string"
+   },
+   {
+    "name": "t6_paid_back_last_60_days",
+    "type": "money"
+   },
+   {
+    "name": "t6_store_credit_last_60_days",
+    "type": "money"
+   },
+   {
+    "name": "t6_still_owed",
+    "type": "money"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s008_support_a/key/answer_key.json"
+ },
+ {
+  "id": "s008_support_b",
+  "split": "preview",
+  "world": 8,
+  "store": "w008",
+  "store_zip": "preview/stores/w008.zip",
+  "store_orders": 7092,
+  "track": "support",
+  "family": "support_b",
+  "title": "Support queue B",
+  "fields": [
+   {
+    "name": "t1_paid_back_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t1_store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "t1_still_owed",
+    "type": "money"
+   },
+   {
+    "name": "t2_paid_back_last_60_days",
+    "type": "money"
+   },
+   {
+    "name": "t2_store_credit_last_60_days",
+    "type": "money"
+   },
+   {
+    "name": "t2_still_owed",
+    "type": "money"
+   },
+   {
+    "name": "t3_can_return",
+    "type": "string"
+   },
+   {
+    "name": "t3_refund_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t3_store_credit_option",
+    "type": "money"
+   },
+   {
+    "name": "t4_item_left_warehouse",
+    "type": "string"
+   },
+   {
+    "name": "t4_already_refunded",
+    "type": "money"
+   },
+   {
+    "name": "t4_refund_due_now",
+    "type": "money"
+   },
+   {
+    "name": "t5_successful_charges",
+    "type": "int"
+   },
+   {
+    "name": "t5_total_charged",
+    "type": "money"
+   },
+   {
+    "name": "t5_second_charge_paid_for",
+    "type": "string"
+   },
+   {
+    "name": "t6_carrier_took_parcel",
+    "type": "string"
+   },
+   {
+    "name": "t6_resent_on",
+    "type": "string"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s008_support_b/key/answer_key.json"
+ },
+ {
+  "id": "s008_welcome_codes",
+  "split": "preview",
+  "world": 8,
+  "store": "w008",
+  "store_zip": "preview/stores/w008.zip",
+  "store_orders": 7092,
+  "track": "customers",
+  "family": "welcome_codes",
+  "title": "Which welcome code brings in better customers",
+  "fields": [
+   {
+    "name": "hi10_new_customers",
+    "type": "int"
+   },
+   {
+    "name": "hi10_avg_basket",
+    "type": "money"
+   },
+   {
+    "name": "hi10_discount_total",
+    "type": "money"
+   },
+   {
+    "name": "hi10_repeat_60d_pct",
+    "type": "percent"
+   },
+   {
+    "name": "join10_new_customers",
+    "type": "int"
+   },
+   {
+    "name": "join10_avg_basket",
+    "type": "money"
+   },
+   {
+    "name": "join10_discount_total",
+    "type": "money"
+   },
+   {
+    "name": "join10_repeat_60d_pct",
+    "type": "percent"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s008_welcome_codes/key/answer_key.json"
+ },
+ {
+  "id": "s009_monthly_close",
+  "split": "preview",
+  "world": 9,
+  "store": "w009",
+  "store_zip": "preview/stores/w009.zip",
+  "store_orders": 11738,
+  "track": "finance",
+  "family": "monthly_close",
+  "title": "Sales summary for June 2026",
+  "fields": [
+   {
+    "name": "orders",
+    "type": "int"
+   },
+   {
+    "name": "gross_sales",
+    "type": "money"
+   },
+   {
+    "name": "discounts",
+    "type": "money"
+   },
+   {
+    "name": "returns",
+    "type": "money"
+   },
+   {
+    "name": "net_sales",
+    "type": "money"
+   },
+   {
+    "name": "shipping",
+    "type": "money"
+   },
+   {
+    "name": "gift_card_sales",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s009_monthly_close/key/answer_key.json"
+ },
+ {
+  "id": "s009_new_vs_returning",
+  "split": "preview",
+  "world": 9,
+  "store": "w009",
+  "store_zip": "preview/stores/w009.zip",
+  "store_orders": 11738,
+  "track": "customers",
+  "family": "new_vs_returning",
+  "title": "New versus returning customers in October 2026",
+  "fields": [
+   {
+    "name": "new_customers",
+    "type": "int"
+   },
+   {
+    "name": "returning_customers",
+    "type": "int"
+   },
+   {
+    "name": "new_customer_orders",
+    "type": "int"
+   },
+   {
+    "name": "new_customer_product_sales",
+    "type": "money"
+   },
+   {
+    "name": "returning_customer_product_sales",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s009_new_vs_returning/key/answer_key.json"
+ },
+ {
+  "id": "s009_refunds_scorecard",
+  "split": "preview",
+  "world": 9,
+  "store": "w009",
+  "store_zip": "preview/stores/w009.zip",
+  "store_orders": 11738,
+  "track": "finance",
+  "family": "refunds_scorecard",
+  "title": "Refund scorecard for the third quarter of 2026",
+  "fields": [
+   {
+    "name": "paid_orders",
+    "type": "int"
+   },
+   {
+    "name": "collected",
+    "type": "money"
+   },
+   {
+    "name": "refunded_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "refund_rate_pct",
+    "type": "percent"
+   },
+   {
+    "name": "store_credit_share_pct",
+    "type": "percent"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s009_refunds_scorecard/key/answer_key.json"
+ },
+ {
+  "id": "s009_sale_review",
+  "split": "preview",
+  "world": 9,
+  "store": "w009",
+  "store_zip": "preview/stores/w009.zip",
+  "store_orders": 11738,
+  "track": "operations",
+  "family": "sale_review",
+  "title": "Labor Day Sale review by product type",
+  "fields": [
+   {
+    "name": "units_equipment",
+    "type": "int"
+   },
+   {
+    "name": "units_coffee",
+    "type": "int"
+   },
+   {
+    "name": "units_merch",
+    "type": "int"
+   },
+   {
+    "name": "units_tasting_sets",
+    "type": "int"
+   },
+   {
+    "name": "sales_equipment",
+    "type": "money"
+   },
+   {
+    "name": "sales_coffee",
+    "type": "money"
+   },
+   {
+    "name": "sales_merch",
+    "type": "money"
+   },
+   {
+    "name": "sales_tasting_sets",
+    "type": "money"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s009_sale_review/key/answer_key.json"
+ },
+ {
+  "id": "s009_sales_tax",
+  "split": "preview",
+  "world": 9,
+  "store": "w009",
+  "store_zip": "preview/stores/w009.zip",
+  "store_orders": 11738,
+  "track": "finance",
+  "family": "sales_tax",
+  "title": "Sales tax by state for the third quarter of 2026",
+  "fields": [
+   {
+    "name": "sales_tax_tx",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_fl",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_ca",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_ny",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_pa",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_nj",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_il",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_wa",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_in",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_ga",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_other_states",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_total",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s009_sales_tax/key/answer_key.json"
+ },
+ {
+  "id": "s009_ship_speed",
+  "split": "preview",
+  "world": 9,
+  "store": "w009",
+  "store_zip": "preview/stores/w009.zip",
+  "store_orders": 11738,
+  "track": "operations",
+  "family": "ship_speed",
+  "title": "How fast August 2026's orders went out",
+  "fields": [
+   {
+    "name": "orders",
+    "type": "int"
+   },
+   {
+    "name": "first_parcel_within_3_business_days_pct",
+    "type": "percent"
+   },
+   {
+    "name": "not_fully_sent_by_cutoff",
+    "type": "int"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s009_ship_speed/key/answer_key.json"
+ },
+ {
+  "id": "s009_support_a",
+  "split": "preview",
+  "world": 9,
+  "store": "w009",
+  "store_zip": "preview/stores/w009.zip",
+  "store_orders": 11738,
+  "track": "support",
+  "family": "support_a",
+  "title": "Support queue A",
+  "fields": [
+   {
+    "name": "t1_can_return",
+    "type": "string"
+   },
+   {
+    "name": "t1_refund_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t1_store_credit_option",
+    "type": "money"
+   },
+   {
+    "name": "t2_paid_back_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t2_store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "t2_still_owed",
+    "type": "money"
+   },
+   {
+    "name": "t3_successful_charges",
+    "type": "int"
+   },
+   {
+    "name": "t3_total_charged",
+    "type": "money"
+   },
+   {
+    "name": "t3_second_charge_paid_for",
+    "type": "string"
+   },
+   {
+    "name": "t4_item_left_warehouse",
+    "type": "string"
+   },
+   {
+    "name": "t4_already_refunded",
+    "type": "money"
+   },
+   {
+    "name": "t4_refund_due_now",
+    "type": "money"
+   },
+   {
+    "name": "t5_net_spend_12m",
+    "type": "money"
+   },
+   {
+    "name": "t5_qualifies_for_vip",
+    "type": "string"
+   },
+   {
+    "name": "t6_carrier_took_parcel",
+    "type": "string"
+   },
+   {
+    "name": "t6_resent_on",
+    "type": "string"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s009_support_a/key/answer_key.json"
+ },
+ {
+  "id": "s009_support_b",
+  "split": "preview",
+  "world": 9,
+  "store": "w009",
+  "store_zip": "preview/stores/w009.zip",
+  "store_orders": 11738,
+  "track": "support",
+  "family": "support_b",
+  "title": "Support queue B",
+  "fields": [
+   {
+    "name": "t1_paid_back_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t1_store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "t1_still_owed",
+    "type": "money"
+   },
+   {
+    "name": "t2_item_left_warehouse",
+    "type": "string"
+   },
+   {
+    "name": "t2_already_refunded",
+    "type": "money"
+   },
+   {
+    "name": "t2_refund_due_now",
+    "type": "money"
+   },
+   {
+    "name": "t3_carrier_took_parcel",
+    "type": "string"
+   },
+   {
+    "name": "t3_resent_on",
+    "type": "string"
+   },
+   {
+    "name": "t4_successful_charges",
+    "type": "int"
+   },
+   {
+    "name": "t4_total_charged",
+    "type": "money"
+   },
+   {
+    "name": "t4_second_charge_paid_for",
+    "type": "string"
+   },
+   {
+    "name": "t5_paid_back_last_60_days",
+    "type": "money"
+   },
+   {
+    "name": "t5_store_credit_last_60_days",
+    "type": "money"
+   },
+   {
+    "name": "t5_still_owed",
+    "type": "money"
+   },
+   {
+    "name": "t6_can_return",
+    "type": "string"
+   },
+   {
+    "name": "t6_refund_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t6_store_credit_option",
+    "type": "money"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s009_support_b/key/answer_key.json"
+ },
+ {
+  "id": "s009_welcome_codes",
+  "split": "preview",
+  "world": 9,
+  "store": "w009",
+  "store_zip": "preview/stores/w009.zip",
+  "store_orders": 11738,
+  "track": "customers",
+  "family": "welcome_codes",
+  "title": "Which welcome code brings in better customers",
+  "fields": [
+   {
+    "name": "hello10_new_customers",
+    "type": "int"
+   },
+   {
+    "name": "hello10_avg_basket",
+    "type": "money"
+   },
+   {
+    "name": "hello10_discount_total",
+    "type": "money"
+   },
+   {
+    "name": "hello10_repeat_60d_pct",
+    "type": "percent"
+   },
+   {
+    "name": "join10_new_customers",
+    "type": "int"
+   },
+   {
+    "name": "join10_avg_basket",
+    "type": "money"
+   },
+   {
+    "name": "join10_discount_total",
+    "type": "money"
+   },
+   {
+    "name": "join10_repeat_60d_pct",
+    "type": "percent"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s009_welcome_codes/key/answer_key.json"
+ },
+ {
+  "id": "s010_card_approvals",
+  "split": "preview",
+  "world": 10,
+  "store": "w010",
+  "store_zip": "preview/stores/w010.zip",
+  "store_orders": 7488,
+  "track": "finance",
+  "family": "card_approvals",
+  "title": "Card approvals we can still collect",
+  "fields": [
+   {
+    "name": "orders_awaiting_capture",
+    "type": "int"
+   },
+   {
+    "name": "amount_capturable",
+    "type": "money"
+   },
+   {
+    "name": "orders_lost",
+    "type": "int"
+   },
+   {
+    "name": "amount_lost",
+    "type": "money"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s010_card_approvals/key/answer_key.json"
+ },
+ {
+  "id": "s010_monthly_close",
+  "split": "preview",
+  "world": 10,
+  "store": "w010",
+  "store_zip": "preview/stores/w010.zip",
+  "store_orders": 7488,
+  "track": "finance",
+  "family": "monthly_close",
+  "title": "Sales summary for August 2026",
+  "fields": [
+   {
+    "name": "orders",
+    "type": "int"
+   },
+   {
+    "name": "gross_sales",
+    "type": "money"
+   },
+   {
+    "name": "discounts",
+    "type": "money"
+   },
+   {
+    "name": "returns",
+    "type": "money"
+   },
+   {
+    "name": "net_sales",
+    "type": "money"
+   },
+   {
+    "name": "shipping",
+    "type": "money"
+   },
+   {
+    "name": "gift_card_sales",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s010_monthly_close/key/answer_key.json"
+ },
+ {
+  "id": "s010_new_vs_returning",
+  "split": "preview",
+  "world": 10,
+  "store": "w010",
+  "store_zip": "preview/stores/w010.zip",
+  "store_orders": 7488,
+  "track": "customers",
+  "family": "new_vs_returning",
+  "title": "New versus returning customers in July 2026",
+  "fields": [
+   {
+    "name": "new_customers",
+    "type": "int"
+   },
+   {
+    "name": "returning_customers",
+    "type": "int"
+   },
+   {
+    "name": "new_customer_orders",
+    "type": "int"
+   },
+   {
+    "name": "new_customer_product_sales",
+    "type": "money"
+   },
+   {
+    "name": "returning_customer_product_sales",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s010_new_vs_returning/key/answer_key.json"
+ },
+ {
+  "id": "s010_refunds_scorecard",
+  "split": "preview",
+  "world": 10,
+  "store": "w010",
+  "store_zip": "preview/stores/w010.zip",
+  "store_orders": 7488,
+  "track": "finance",
+  "family": "refunds_scorecard",
+  "title": "Refund scorecard for September 2026",
+  "fields": [
+   {
+    "name": "paid_orders",
+    "type": "int"
+   },
+   {
+    "name": "collected",
+    "type": "money"
+   },
+   {
+    "name": "refunded_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "refund_rate_pct",
+    "type": "percent"
+   },
+   {
+    "name": "store_credit_share_pct",
+    "type": "percent"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s010_refunds_scorecard/key/answer_key.json"
+ },
+ {
+  "id": "s010_sale_review",
+  "split": "preview",
+  "world": 10,
+  "store": "w010",
+  "store_zip": "preview/stores/w010.zip",
+  "store_orders": 7488,
+  "track": "operations",
+  "family": "sale_review",
+  "title": "Labor Day Sale review by product type",
+  "fields": [
+   {
+    "name": "units_equipment",
+    "type": "int"
+   },
+   {
+    "name": "units_coffee",
+    "type": "int"
+   },
+   {
+    "name": "units_merch",
+    "type": "int"
+   },
+   {
+    "name": "units_tasting_sets",
+    "type": "int"
+   },
+   {
+    "name": "sales_equipment",
+    "type": "money"
+   },
+   {
+    "name": "sales_coffee",
+    "type": "money"
+   },
+   {
+    "name": "sales_merch",
+    "type": "money"
+   },
+   {
+    "name": "sales_tasting_sets",
+    "type": "money"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s010_sale_review/key/answer_key.json"
+ },
+ {
+  "id": "s010_sales_tax",
+  "split": "preview",
+  "world": 10,
+  "store": "w010",
+  "store_zip": "preview/stores/w010.zip",
+  "store_orders": 7488,
+  "track": "finance",
+  "family": "sales_tax",
+  "title": "Sales tax by state for September 2026",
+  "fields": [
+   {
+    "name": "sales_tax_ca",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_tx",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_fl",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_oh",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_ny",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_mo",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_other_states",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_total",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s010_sales_tax/key/answer_key.json"
+ },
+ {
+  "id": "s010_ship_speed",
+  "split": "preview",
+  "world": 10,
+  "store": "w010",
+  "store_zip": "preview/stores/w010.zip",
+  "store_orders": 7488,
+  "track": "operations",
+  "family": "ship_speed",
+  "title": "How fast September 2026's orders went out",
+  "fields": [
+   {
+    "name": "orders",
+    "type": "int"
+   },
+   {
+    "name": "first_parcel_within_2_business_days_pct",
+    "type": "percent"
+   },
+   {
+    "name": "not_fully_sent_by_cutoff",
+    "type": "int"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s010_ship_speed/key/answer_key.json"
+ },
+ {
+  "id": "s010_support_a",
+  "split": "preview",
+  "world": 10,
+  "store": "w010",
+  "store_zip": "preview/stores/w010.zip",
+  "store_orders": 7488,
+  "track": "support",
+  "family": "support_a",
+  "title": "Support queue A",
+  "fields": [
+   {
+    "name": "t1_paid_back_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t1_store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "t1_still_owed",
+    "type": "money"
+   },
+   {
+    "name": "t2_can_return",
+    "type": "string"
+   },
+   {
+    "name": "t2_refund_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t2_store_credit_option",
+    "type": "money"
+   },
+   {
+    "name": "t3_item_left_warehouse",
+    "type": "string"
+   },
+   {
+    "name": "t3_already_refunded",
+    "type": "money"
+   },
+   {
+    "name": "t3_refund_due_now",
+    "type": "money"
+   },
+   {
+    "name": "t4_carrier_took_parcel",
+    "type": "string"
+   },
+   {
+    "name": "t4_resent_on",
+    "type": "string"
+   },
+   {
+    "name": "t5_successful_charges",
+    "type": "int"
+   },
+   {
+    "name": "t5_total_charged",
+    "type": "money"
+   },
+   {
+    "name": "t5_second_charge_paid_for",
+    "type": "string"
+   },
+   {
+    "name": "t6_net_spend_12m",
+    "type": "money"
+   },
+   {
+    "name": "t6_qualifies_for_vip",
+    "type": "string"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s010_support_a/key/answer_key.json"
+ },
+ {
+  "id": "s010_support_b",
+  "split": "preview",
+  "world": 10,
+  "store": "w010",
+  "store_zip": "preview/stores/w010.zip",
+  "store_orders": 7488,
+  "track": "support",
+  "family": "support_b",
+  "title": "Support queue B",
+  "fields": [
+   {
+    "name": "t1_can_return",
+    "type": "string"
+   },
+   {
+    "name": "t1_refund_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t1_store_credit_option",
+    "type": "money"
+   },
+   {
+    "name": "t2_successful_charges",
+    "type": "int"
+   },
+   {
+    "name": "t2_total_charged",
+    "type": "money"
+   },
+   {
+    "name": "t2_second_charge_paid_for",
+    "type": "string"
+   },
+   {
+    "name": "t3_net_spend_12m",
+    "type": "money"
+   },
+   {
+    "name": "t3_qualifies_for_vip",
+    "type": "string"
+   },
+   {
+    "name": "t4_carrier_took_parcel",
+    "type": "string"
+   },
+   {
+    "name": "t4_resent_on",
+    "type": "string"
+   },
+   {
+    "name": "t5_item_left_warehouse",
+    "type": "string"
+   },
+   {
+    "name": "t5_already_refunded",
+    "type": "money"
+   },
+   {
+    "name": "t5_refund_due_now",
+    "type": "money"
+   },
+   {
+    "name": "t6_paid_back_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t6_store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "t6_still_owed",
+    "type": "money"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s010_support_b/key/answer_key.json"
+ },
+ {
+  "id": "s010_welcome_codes",
+  "split": "preview",
+  "world": 10,
+  "store": "w010",
+  "store_zip": "preview/stores/w010.zip",
+  "store_orders": 7488,
+  "track": "customers",
+  "family": "welcome_codes",
+  "title": "Which welcome code brings in better customers",
+  "fields": [
+   {
+    "name": "first15_new_customers",
+    "type": "int"
+   },
+   {
+    "name": "first15_avg_basket",
+    "type": "money"
+   },
+   {
+    "name": "first15_discount_total",
+    "type": "money"
+   },
+   {
+    "name": "first15_repeat_60d_pct",
+    "type": "percent"
+   },
+   {
+    "name": "start10_new_customers",
+    "type": "int"
+   },
+   {
+    "name": "start10_avg_basket",
+    "type": "money"
+   },
+   {
+    "name": "start10_discount_total",
+    "type": "money"
+   },
+   {
+    "name": "start10_repeat_60d_pct",
+    "type": "percent"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s010_welcome_codes/key/answer_key.json"
+ },
+ {
+  "id": "s011_card_approvals",
+  "split": "preview",
+  "world": 11,
+  "store": "w011",
+  "store_zip": "preview/stores/w011.zip",
+  "store_orders": 8847,
+  "track": "finance",
+  "family": "card_approvals",
+  "title": "Card approvals we can still collect",
+  "fields": [
+   {
+    "name": "orders_awaiting_capture",
+    "type": "int"
+   },
+   {
+    "name": "amount_capturable",
+    "type": "money"
+   },
+   {
+    "name": "orders_lost",
+    "type": "int"
+   },
+   {
+    "name": "amount_lost",
+    "type": "money"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s011_card_approvals/key/answer_key.json"
+ },
+ {
+  "id": "s011_monthly_close",
+  "split": "preview",
+  "world": 11,
+  "store": "w011",
+  "store_zip": "preview/stores/w011.zip",
+  "store_orders": 8847,
+  "track": "finance",
+  "family": "monthly_close",
+  "title": "Sales summary for July 2026",
+  "fields": [
+   {
+    "name": "orders",
+    "type": "int"
+   },
+   {
+    "name": "gross_sales",
+    "type": "money"
+   },
+   {
+    "name": "discounts",
+    "type": "money"
+   },
+   {
+    "name": "returns",
+    "type": "money"
+   },
+   {
+    "name": "net_sales",
+    "type": "money"
+   },
+   {
+    "name": "shipping",
+    "type": "money"
+   },
+   {
+    "name": "gift_card_sales",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s011_monthly_close/key/answer_key.json"
+ },
+ {
+  "id": "s011_new_vs_returning",
+  "split": "preview",
+  "world": 11,
+  "store": "w011",
+  "store_zip": "preview/stores/w011.zip",
+  "store_orders": 8847,
+  "track": "customers",
+  "family": "new_vs_returning",
+  "title": "New versus returning customers in November 2026",
+  "fields": [
+   {
+    "name": "new_customers",
+    "type": "int"
+   },
+   {
+    "name": "returning_customers",
+    "type": "int"
+   },
+   {
+    "name": "new_customer_orders",
+    "type": "int"
+   },
+   {
+    "name": "new_customer_product_sales",
+    "type": "money"
+   },
+   {
+    "name": "returning_customer_product_sales",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s011_new_vs_returning/key/answer_key.json"
+ },
+ {
+  "id": "s011_refunds_scorecard",
+  "split": "preview",
+  "world": 11,
+  "store": "w011",
+  "store_zip": "preview/stores/w011.zip",
+  "store_orders": 8847,
+  "track": "finance",
+  "family": "refunds_scorecard",
+  "title": "Refund scorecard for September 2026",
+  "fields": [
+   {
+    "name": "paid_orders",
+    "type": "int"
+   },
+   {
+    "name": "collected",
+    "type": "money"
+   },
+   {
+    "name": "refunded_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "refund_rate_pct",
+    "type": "percent"
+   },
+   {
+    "name": "store_credit_share_pct",
+    "type": "percent"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s011_refunds_scorecard/key/answer_key.json"
+ },
+ {
+  "id": "s011_sale_review",
+  "split": "preview",
+  "world": 11,
+  "store": "w011",
+  "store_zip": "preview/stores/w011.zip",
+  "store_orders": 8847,
+  "track": "operations",
+  "family": "sale_review",
+  "title": "Labor Day Sale review by product type",
+  "fields": [
+   {
+    "name": "units_beds",
+    "type": "int"
+   },
+   {
+    "name": "units_food",
+    "type": "int"
+   },
+   {
+    "name": "units_treats",
+    "type": "int"
+   },
+   {
+    "name": "units_toys",
+    "type": "int"
+   },
+   {
+    "name": "units_bundles",
+    "type": "int"
+   },
+   {
+    "name": "sales_beds",
+    "type": "money"
+   },
+   {
+    "name": "sales_food",
+    "type": "money"
+   },
+   {
+    "name": "sales_treats",
+    "type": "money"
+   },
+   {
+    "name": "sales_toys",
+    "type": "money"
+   },
+   {
+    "name": "sales_bundles",
+    "type": "money"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s011_sale_review/key/answer_key.json"
+ },
+ {
+  "id": "s011_sales_tax",
+  "split": "preview",
+  "world": 11,
+  "store": "w011",
+  "store_zip": "preview/stores/w011.zip",
+  "store_orders": 8847,
+  "track": "finance",
+  "family": "sales_tax",
+  "title": "Sales tax by state for the third quarter of 2026",
+  "fields": [
+   {
+    "name": "sales_tax_ca",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_tx",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_ny",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_pa",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_il",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_fl",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_wa",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_ma",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_other_states",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_total",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s011_sales_tax/key/answer_key.json"
+ },
+ {
+  "id": "s011_ship_speed",
+  "split": "preview",
+  "world": 11,
+  "store": "w011",
+  "store_zip": "preview/stores/w011.zip",
+  "store_orders": 8847,
+  "track": "operations",
+  "family": "ship_speed",
+  "title": "How fast August 2026's orders went out",
+  "fields": [
+   {
+    "name": "orders",
+    "type": "int"
+   },
+   {
+    "name": "first_parcel_within_3_business_days_pct",
+    "type": "percent"
+   },
+   {
+    "name": "not_fully_sent_by_cutoff",
+    "type": "int"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s011_ship_speed/key/answer_key.json"
+ },
+ {
+  "id": "s011_support_a",
+  "split": "preview",
+  "world": 11,
+  "store": "w011",
+  "store_zip": "preview/stores/w011.zip",
+  "store_orders": 8847,
+  "track": "support",
+  "family": "support_a",
+  "title": "Support queue A",
+  "fields": [
+   {
+    "name": "t1_can_return",
+    "type": "string"
+   },
+   {
+    "name": "t1_refund_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t1_store_credit_option",
+    "type": "money"
+   },
+   {
+    "name": "t2_item_left_warehouse",
+    "type": "string"
+   },
+   {
+    "name": "t2_already_refunded",
+    "type": "money"
+   },
+   {
+    "name": "t2_refund_due_now",
+    "type": "money"
+   },
+   {
+    "name": "t3_paid_back_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t3_store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "t3_still_owed",
+    "type": "money"
+   },
+   {
+    "name": "t4_carrier_took_parcel",
+    "type": "string"
+   },
+   {
+    "name": "t4_resent_on",
+    "type": "string"
+   },
+   {
+    "name": "t5_net_spend_12m",
+    "type": "money"
+   },
+   {
+    "name": "t5_qualifies_for_vip",
+    "type": "string"
+   },
+   {
+    "name": "t6_successful_charges",
+    "type": "int"
+   },
+   {
+    "name": "t6_total_charged",
+    "type": "money"
+   },
+   {
+    "name": "t6_second_charge_paid_for",
+    "type": "string"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s011_support_a/key/answer_key.json"
+ },
+ {
+  "id": "s011_support_b",
+  "split": "preview",
+  "world": 11,
+  "store": "w011",
+  "store_zip": "preview/stores/w011.zip",
+  "store_orders": 8847,
+  "track": "support",
+  "family": "support_b",
+  "title": "Support queue B",
+  "fields": [
+   {
+    "name": "t1_paid_back_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t1_store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "t1_still_owed",
+    "type": "money"
+   },
+   {
+    "name": "t2_successful_charges",
+    "type": "int"
+   },
+   {
+    "name": "t2_total_charged",
+    "type": "money"
+   },
+   {
+    "name": "t2_second_charge_paid_for",
+    "type": "string"
+   },
+   {
+    "name": "t3_carrier_took_parcel",
+    "type": "string"
+   },
+   {
+    "name": "t3_resent_on",
+    "type": "string"
+   },
+   {
+    "name": "t4_paid_back_last_60_days",
+    "type": "money"
+   },
+   {
+    "name": "t4_store_credit_last_60_days",
+    "type": "money"
+   },
+   {
+    "name": "t4_still_owed",
+    "type": "money"
+   },
+   {
+    "name": "t5_item_left_warehouse",
+    "type": "string"
+   },
+   {
+    "name": "t5_already_refunded",
+    "type": "money"
+   },
+   {
+    "name": "t5_refund_due_now",
+    "type": "money"
+   },
+   {
+    "name": "t6_can_return",
+    "type": "string"
+   },
+   {
+    "name": "t6_refund_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t6_store_credit_option",
+    "type": "money"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s011_support_b/key/answer_key.json"
+ },
+ {
+  "id": "s011_welcome_codes",
+  "split": "preview",
+  "world": 11,
+  "store": "w011",
+  "store_zip": "preview/stores/w011.zip",
+  "store_orders": 8847,
+  "track": "customers",
+  "family": "welcome_codes",
+  "title": "Which welcome code brings in better customers",
+  "fields": [
+   {
+    "name": "first20_new_customers",
+    "type": "int"
+   },
+   {
+    "name": "first20_avg_basket",
+    "type": "money"
+   },
+   {
+    "name": "first20_discount_total",
+    "type": "money"
+   },
+   {
+    "name": "first20_repeat_60d_pct",
+    "type": "percent"
+   },
+   {
+    "name": "welcome20_new_customers",
+    "type": "int"
+   },
+   {
+    "name": "welcome20_avg_basket",
+    "type": "money"
+   },
+   {
+    "name": "welcome20_discount_total",
+    "type": "money"
+   },
+   {
+    "name": "welcome20_repeat_60d_pct",
+    "type": "percent"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s011_welcome_codes/key/answer_key.json"
+ },
+ {
+  "id": "s012_card_approvals",
+  "split": "preview",
+  "world": 12,
+  "store": "w012",
+  "store_zip": "preview/stores/w012.zip",
+  "store_orders": 8351,
+  "track": "finance",
+  "family": "card_approvals",
+  "title": "Card approvals we can still collect",
+  "fields": [
+   {
+    "name": "orders_awaiting_capture",
+    "type": "int"
+   },
+   {
+    "name": "amount_capturable",
+    "type": "money"
+   },
+   {
+    "name": "orders_lost",
+    "type": "int"
+   },
+   {
+    "name": "amount_lost",
+    "type": "money"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s012_card_approvals/key/answer_key.json"
+ },
+ {
+  "id": "s012_monthly_close",
+  "split": "preview",
+  "world": 12,
+  "store": "w012",
+  "store_zip": "preview/stores/w012.zip",
+  "store_orders": 8351,
+  "track": "finance",
+  "family": "monthly_close",
+  "title": "Sales summary for November 2026",
+  "fields": [
+   {
+    "name": "orders",
+    "type": "int"
+   },
+   {
+    "name": "gross_sales",
+    "type": "money"
+   },
+   {
+    "name": "discounts",
+    "type": "money"
+   },
+   {
+    "name": "returns",
+    "type": "money"
+   },
+   {
+    "name": "net_sales",
+    "type": "money"
+   },
+   {
+    "name": "shipping",
+    "type": "money"
+   },
+   {
+    "name": "gift_card_sales",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s012_monthly_close/key/answer_key.json"
+ },
+ {
+  "id": "s012_new_vs_returning",
+  "split": "preview",
+  "world": 12,
+  "store": "w012",
+  "store_zip": "preview/stores/w012.zip",
+  "store_orders": 8351,
+  "track": "customers",
+  "family": "new_vs_returning",
+  "title": "New versus returning customers in September 2026",
+  "fields": [
+   {
+    "name": "new_customers",
+    "type": "int"
+   },
+   {
+    "name": "returning_customers",
+    "type": "int"
+   },
+   {
+    "name": "new_customer_orders",
+    "type": "int"
+   },
+   {
+    "name": "new_customer_product_sales",
+    "type": "money"
+   },
+   {
+    "name": "returning_customer_product_sales",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s012_new_vs_returning/key/answer_key.json"
+ },
+ {
+  "id": "s012_refunds_scorecard",
+  "split": "preview",
+  "world": 12,
+  "store": "w012",
+  "store_zip": "preview/stores/w012.zip",
+  "store_orders": 8351,
+  "track": "finance",
+  "family": "refunds_scorecard",
+  "title": "Refund scorecard for the third quarter of 2026",
+  "fields": [
+   {
+    "name": "paid_orders",
+    "type": "int"
+   },
+   {
+    "name": "collected",
+    "type": "money"
+   },
+   {
+    "name": "refunded_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "refund_rate_pct",
+    "type": "percent"
+   },
+   {
+    "name": "store_credit_share_pct",
+    "type": "percent"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s012_refunds_scorecard/key/answer_key.json"
+ },
+ {
+  "id": "s012_sale_review",
+  "split": "preview",
+  "world": 12,
+  "store": "w012",
+  "store_zip": "preview/stores/w012.zip",
+  "store_orders": 8351,
+  "track": "operations",
+  "family": "sale_review",
+  "title": "Labor Day Sale review by product type",
+  "fields": [
+   {
+    "name": "units_equipment",
+    "type": "int"
+   },
+   {
+    "name": "units_coffee",
+    "type": "int"
+   },
+   {
+    "name": "units_merch",
+    "type": "int"
+   },
+   {
+    "name": "units_tasting_sets",
+    "type": "int"
+   },
+   {
+    "name": "sales_equipment",
+    "type": "money"
+   },
+   {
+    "name": "sales_coffee",
+    "type": "money"
+   },
+   {
+    "name": "sales_merch",
+    "type": "money"
+   },
+   {
+    "name": "sales_tasting_sets",
+    "type": "money"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s012_sale_review/key/answer_key.json"
+ },
+ {
+  "id": "s012_sales_tax",
+  "split": "preview",
+  "world": 12,
+  "store": "w012",
+  "store_zip": "preview/stores/w012.zip",
+  "store_orders": 8351,
+  "track": "finance",
+  "family": "sales_tax",
+  "title": "Sales tax by state for the third quarter of 2026",
+  "fields": [
+   {
+    "name": "sales_tax_ca",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_tx",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_fl",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_ny",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_oh",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_pa",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_il",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_ga",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_other_states",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_total",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s012_sales_tax/key/answer_key.json"
+ },
+ {
+  "id": "s012_ship_speed",
+  "split": "preview",
+  "world": 12,
+  "store": "w012",
+  "store_zip": "preview/stores/w012.zip",
+  "store_orders": 8351,
+  "track": "operations",
+  "family": "ship_speed",
+  "title": "How fast August 2026's orders went out",
+  "fields": [
+   {
+    "name": "orders",
+    "type": "int"
+   },
+   {
+    "name": "first_parcel_within_2_business_days_pct",
+    "type": "percent"
+   },
+   {
+    "name": "not_fully_sent_by_cutoff",
+    "type": "int"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s012_ship_speed/key/answer_key.json"
+ },
+ {
+  "id": "s012_support_a",
+  "split": "preview",
+  "world": 12,
+  "store": "w012",
+  "store_zip": "preview/stores/w012.zip",
+  "store_orders": 8351,
+  "track": "support",
+  "family": "support_a",
+  "title": "Support queue A",
+  "fields": [
+   {
+    "name": "t1_paid_back_last_60_days",
+    "type": "money"
+   },
+   {
+    "name": "t1_store_credit_last_60_days",
+    "type": "money"
+   },
+   {
+    "name": "t1_still_owed",
+    "type": "money"
+   },
+   {
+    "name": "t2_paid_back_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t2_store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "t2_still_owed",
+    "type": "money"
+   },
+   {
+    "name": "t3_carrier_took_parcel",
+    "type": "string"
+   },
+   {
+    "name": "t3_resent_on",
+    "type": "string"
+   },
+   {
+    "name": "t4_can_return",
+    "type": "string"
+   },
+   {
+    "name": "t4_refund_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t4_store_credit_option",
+    "type": "money"
+   },
+   {
+    "name": "t5_item_left_warehouse",
+    "type": "string"
+   },
+   {
+    "name": "t5_already_refunded",
+    "type": "money"
+   },
+   {
+    "name": "t5_refund_due_now",
+    "type": "money"
+   },
+   {
+    "name": "t6_successful_charges",
+    "type": "int"
+   },
+   {
+    "name": "t6_total_charged",
+    "type": "money"
+   },
+   {
+    "name": "t6_second_charge_paid_for",
+    "type": "string"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s012_support_a/key/answer_key.json"
+ },
+ {
+  "id": "s012_support_b",
+  "split": "preview",
+  "world": 12,
+  "store": "w012",
+  "store_zip": "preview/stores/w012.zip",
+  "store_orders": 8351,
+  "track": "support",
+  "family": "support_b",
+  "title": "Support queue B",
+  "fields": [
+   {
+    "name": "t1_paid_back_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t1_store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "t1_still_owed",
+    "type": "money"
+   },
+   {
+    "name": "t2_item_left_warehouse",
+    "type": "string"
+   },
+   {
+    "name": "t2_already_refunded",
+    "type": "money"
+   },
+   {
+    "name": "t2_refund_due_now",
+    "type": "money"
+   },
+   {
+    "name": "t3_can_return",
+    "type": "string"
+   },
+   {
+    "name": "t3_refund_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t3_store_credit_option",
+    "type": "money"
+   },
+   {
+    "name": "t4_successful_charges",
+    "type": "int"
+   },
+   {
+    "name": "t4_total_charged",
+    "type": "money"
+   },
+   {
+    "name": "t4_second_charge_paid_for",
+    "type": "string"
+   },
+   {
+    "name": "t5_net_spend_12m",
+    "type": "money"
+   },
+   {
+    "name": "t5_qualifies_for_vip",
+    "type": "string"
+   },
+   {
+    "name": "t6_carrier_took_parcel",
+    "type": "string"
+   },
+   {
+    "name": "t6_resent_on",
+    "type": "string"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s012_support_b/key/answer_key.json"
+ },
+ {
+  "id": "s012_welcome_codes",
+  "split": "preview",
+  "world": 12,
+  "store": "w012",
+  "store_zip": "preview/stores/w012.zip",
+  "store_orders": 8351,
+  "track": "customers",
+  "family": "welcome_codes",
+  "title": "Which welcome code brings in better customers",
+  "fields": [
+   {
+    "name": "start15_new_customers",
+    "type": "int"
+   },
+   {
+    "name": "start15_avg_basket",
+    "type": "money"
+   },
+   {
+    "name": "start15_discount_total",
+    "type": "money"
+   },
+   {
+    "name": "start15_repeat_60d_pct",
+    "type": "percent"
+   },
+   {
+    "name": "newbie25_new_customers",
+    "type": "int"
+   },
+   {
+    "name": "newbie25_avg_basket",
+    "type": "money"
+   },
+   {
+    "name": "newbie25_discount_total",
+    "type": "money"
+   },
+   {
+    "name": "newbie25_repeat_60d_pct",
+    "type": "percent"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s012_welcome_codes/key/answer_key.json"
+ },
+ {
+  "id": "s013_monthly_close",
+  "split": "preview",
+  "world": 13,
+  "store": "w013",
+  "store_zip": "preview/stores/w013.zip",
+  "store_orders": 9463,
+  "track": "finance",
+  "family": "monthly_close",
+  "title": "Sales summary for October 2026",
+  "fields": [
+   {
+    "name": "orders",
+    "type": "int"
+   },
+   {
+    "name": "gross_sales",
+    "type": "money"
+   },
+   {
+    "name": "discounts",
+    "type": "money"
+   },
+   {
+    "name": "returns",
+    "type": "money"
+   },
+   {
+    "name": "net_sales",
+    "type": "money"
+   },
+   {
+    "name": "shipping",
+    "type": "money"
+   },
+   {
+    "name": "gift_card_sales",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s013_monthly_close/key/answer_key.json"
+ },
+ {
+  "id": "s013_new_vs_returning",
+  "split": "preview",
+  "world": 13,
+  "store": "w013",
+  "store_zip": "preview/stores/w013.zip",
+  "store_orders": 9463,
+  "track": "customers",
+  "family": "new_vs_returning",
+  "title": "New versus returning customers in August 2026",
+  "fields": [
+   {
+    "name": "new_customers",
+    "type": "int"
+   },
+   {
+    "name": "returning_customers",
+    "type": "int"
+   },
+   {
+    "name": "new_customer_orders",
+    "type": "int"
+   },
+   {
+    "name": "new_customer_product_sales",
+    "type": "money"
+   },
+   {
+    "name": "returning_customer_product_sales",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s013_new_vs_returning/key/answer_key.json"
+ },
+ {
+  "id": "s013_refunds_scorecard",
+  "split": "preview",
+  "world": 13,
+  "store": "w013",
+  "store_zip": "preview/stores/w013.zip",
+  "store_orders": 9463,
+  "track": "finance",
+  "family": "refunds_scorecard",
+  "title": "Refund scorecard for July 2026",
+  "fields": [
+   {
+    "name": "paid_orders",
+    "type": "int"
+   },
+   {
+    "name": "collected",
+    "type": "money"
+   },
+   {
+    "name": "refunded_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "refund_rate_pct",
+    "type": "percent"
+   },
+   {
+    "name": "store_credit_share_pct",
+    "type": "percent"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s013_refunds_scorecard/key/answer_key.json"
+ },
+ {
+  "id": "s013_sale_review",
+  "split": "preview",
+  "world": 13,
+  "store": "w013",
+  "store_zip": "preview/stores/w013.zip",
+  "store_orders": 9463,
+  "track": "operations",
+  "family": "sale_review",
+  "title": "Memorial Day Sale review by product type",
+  "fields": [
+   {
+    "name": "units_rings",
+    "type": "int"
+   },
+   {
+    "name": "units_earrings",
+    "type": "int"
+   },
+   {
+    "name": "units_necklaces",
+    "type": "int"
+   },
+   {
+    "name": "sales_rings",
+    "type": "money"
+   },
+   {
+    "name": "sales_earrings",
+    "type": "money"
+   },
+   {
+    "name": "sales_necklaces",
+    "type": "money"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s013_sale_review/key/answer_key.json"
+ },
+ {
+  "id": "s013_sales_tax",
+  "split": "preview",
+  "world": 13,
+  "store": "w013",
+  "store_zip": "preview/stores/w013.zip",
+  "store_orders": 9463,
+  "track": "finance",
+  "family": "sales_tax",
+  "title": "Sales tax by state for the third quarter of 2026",
+  "fields": [
+   {
+    "name": "sales_tax_ca",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_tx",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_fl",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_ny",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_wa",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_pa",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_oh",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_tn",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_other_states",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_total",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s013_sales_tax/key/answer_key.json"
+ },
+ {
+  "id": "s013_ship_speed",
+  "split": "preview",
+  "world": 13,
+  "store": "w013",
+  "store_zip": "preview/stores/w013.zip",
+  "store_orders": 9463,
+  "track": "operations",
+  "family": "ship_speed",
+  "title": "How fast September 2026's orders went out",
+  "fields": [
+   {
+    "name": "orders",
+    "type": "int"
+   },
+   {
+    "name": "first_parcel_within_2_business_days_pct",
+    "type": "percent"
+   },
+   {
+    "name": "not_fully_sent_by_cutoff",
+    "type": "int"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s013_ship_speed/key/answer_key.json"
+ },
+ {
+  "id": "s013_support_a",
+  "split": "preview",
+  "world": 13,
+  "store": "w013",
+  "store_zip": "preview/stores/w013.zip",
+  "store_orders": 9463,
+  "track": "support",
+  "family": "support_a",
+  "title": "Support queue A",
+  "fields": [
+   {
+    "name": "t1_item_left_warehouse",
+    "type": "string"
+   },
+   {
+    "name": "t1_already_refunded",
+    "type": "money"
+   },
+   {
+    "name": "t1_refund_due_now",
+    "type": "money"
+   },
+   {
+    "name": "t2_paid_back_last_60_days",
+    "type": "money"
+   },
+   {
+    "name": "t2_store_credit_last_60_days",
+    "type": "money"
+   },
+   {
+    "name": "t2_still_owed",
+    "type": "money"
+   },
+   {
+    "name": "t3_carrier_took_parcel",
+    "type": "string"
+   },
+   {
+    "name": "t3_resent_on",
+    "type": "string"
+   },
+   {
+    "name": "t4_paid_back_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t4_store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "t4_still_owed",
+    "type": "money"
+   },
+   {
+    "name": "t5_successful_charges",
+    "type": "int"
+   },
+   {
+    "name": "t5_total_charged",
+    "type": "money"
+   },
+   {
+    "name": "t5_second_charge_paid_for",
+    "type": "string"
+   },
+   {
+    "name": "t6_can_return",
+    "type": "string"
+   },
+   {
+    "name": "t6_refund_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t6_store_credit_option",
+    "type": "money"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s013_support_a/key/answer_key.json"
+ },
+ {
+  "id": "s013_support_b",
+  "split": "preview",
+  "world": 13,
+  "store": "w013",
+  "store_zip": "preview/stores/w013.zip",
+  "store_orders": 9463,
+  "track": "support",
+  "family": "support_b",
+  "title": "Support queue B",
+  "fields": [
+   {
+    "name": "t1_net_spend_12m",
+    "type": "money"
+   },
+   {
+    "name": "t1_qualifies_for_vip",
+    "type": "string"
+   },
+   {
+    "name": "t2_can_return",
+    "type": "string"
+   },
+   {
+    "name": "t2_refund_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t2_store_credit_option",
+    "type": "money"
+   },
+   {
+    "name": "t3_successful_charges",
+    "type": "int"
+   },
+   {
+    "name": "t3_total_charged",
+    "type": "money"
+   },
+   {
+    "name": "t3_second_charge_paid_for",
+    "type": "string"
+   },
+   {
+    "name": "t4_item_left_warehouse",
+    "type": "string"
+   },
+   {
+    "name": "t4_already_refunded",
+    "type": "money"
+   },
+   {
+    "name": "t4_refund_due_now",
+    "type": "money"
+   },
+   {
+    "name": "t5_carrier_took_parcel",
+    "type": "string"
+   },
+   {
+    "name": "t5_resent_on",
+    "type": "string"
+   },
+   {
+    "name": "t6_paid_back_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t6_store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "t6_still_owed",
+    "type": "money"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s013_support_b/key/answer_key.json"
+ },
+ {
+  "id": "s013_welcome_codes",
+  "split": "preview",
+  "world": 13,
+  "store": "w013",
+  "store_zip": "preview/stores/w013.zip",
+  "store_orders": 9463,
+  "track": "customers",
+  "family": "welcome_codes",
+  "title": "Which welcome code brings in better customers",
+  "fields": [
+   {
+    "name": "hello20_new_customers",
+    "type": "int"
+   },
+   {
+    "name": "hello20_avg_basket",
+    "type": "money"
+   },
+   {
+    "name": "hello20_discount_total",
+    "type": "money"
+   },
+   {
+    "name": "hello20_repeat_60d_pct",
+    "type": "percent"
+   },
+   {
+    "name": "join25_new_customers",
+    "type": "int"
+   },
+   {
+    "name": "join25_avg_basket",
+    "type": "money"
+   },
+   {
+    "name": "join25_discount_total",
+    "type": "money"
+   },
+   {
+    "name": "join25_repeat_60d_pct",
+    "type": "percent"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s013_welcome_codes/key/answer_key.json"
+ },
+ {
+  "id": "s014_monthly_close",
+  "split": "preview",
+  "world": 14,
+  "store": "w014",
+  "store_zip": "preview/stores/w014.zip",
+  "store_orders": 11520,
+  "track": "finance",
+  "family": "monthly_close",
+  "title": "Sales summary for November 2026",
+  "fields": [
+   {
+    "name": "orders",
+    "type": "int"
+   },
+   {
+    "name": "gross_sales",
+    "type": "money"
+   },
+   {
+    "name": "discounts",
+    "type": "money"
+   },
+   {
+    "name": "returns",
+    "type": "money"
+   },
+   {
+    "name": "net_sales",
+    "type": "money"
+   },
+   {
+    "name": "shipping",
+    "type": "money"
+   },
+   {
+    "name": "gift_card_sales",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s014_monthly_close/key/answer_key.json"
+ },
+ {
+  "id": "s014_new_vs_returning",
+  "split": "preview",
+  "world": 14,
+  "store": "w014",
+  "store_zip": "preview/stores/w014.zip",
+  "store_orders": 11520,
+  "track": "customers",
+  "family": "new_vs_returning",
+  "title": "New versus returning customers in September 2026",
+  "fields": [
+   {
+    "name": "new_customers",
+    "type": "int"
+   },
+   {
+    "name": "returning_customers",
+    "type": "int"
+   },
+   {
+    "name": "new_customer_orders",
+    "type": "int"
+   },
+   {
+    "name": "new_customer_product_sales",
+    "type": "money"
+   },
+   {
+    "name": "returning_customer_product_sales",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s014_new_vs_returning/key/answer_key.json"
+ },
+ {
+  "id": "s014_refunds_scorecard",
+  "split": "preview",
+  "world": 14,
+  "store": "w014",
+  "store_zip": "preview/stores/w014.zip",
+  "store_orders": 11520,
+  "track": "finance",
+  "family": "refunds_scorecard",
+  "title": "Refund scorecard for September 2026",
+  "fields": [
+   {
+    "name": "paid_orders",
+    "type": "int"
+   },
+   {
+    "name": "collected",
+    "type": "money"
+   },
+   {
+    "name": "refunded_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "refund_rate_pct",
+    "type": "percent"
+   },
+   {
+    "name": "store_credit_share_pct",
+    "type": "percent"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s014_refunds_scorecard/key/answer_key.json"
+ },
+ {
+  "id": "s014_sale_review",
+  "split": "preview",
+  "world": 14,
+  "store": "w014",
+  "store_zip": "preview/stores/w014.zip",
+  "store_orders": 11520,
+  "track": "operations",
+  "family": "sale_review",
+  "title": "Labor Day Sale review by product type",
+  "fields": [
+   {
+    "name": "units_powders",
+    "type": "int"
+   },
+   {
+    "name": "units_capsules",
+    "type": "int"
+   },
+   {
+    "name": "units_accessories",
+    "type": "int"
+   },
+   {
+    "name": "units_starter_kits",
+    "type": "int"
+   },
+   {
+    "name": "sales_powders",
+    "type": "money"
+   },
+   {
+    "name": "sales_capsules",
+    "type": "money"
+   },
+   {
+    "name": "sales_accessories",
+    "type": "money"
+   },
+   {
+    "name": "sales_starter_kits",
+    "type": "money"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s014_sale_review/key/answer_key.json"
+ },
+ {
+  "id": "s014_sales_tax",
+  "split": "preview",
+  "world": 14,
+  "store": "w014",
+  "store_zip": "preview/stores/w014.zip",
+  "store_orders": 11520,
+  "track": "finance",
+  "family": "sales_tax",
+  "title": "Sales tax by state for the third quarter of 2026",
+  "fields": [
+   {
+    "name": "sales_tax_ca",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_tx",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_fl",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_ny",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_il",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_pa",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_other_states",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_total",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s014_sales_tax/key/answer_key.json"
+ },
+ {
+  "id": "s014_ship_speed",
+  "split": "preview",
+  "world": 14,
+  "store": "w014",
+  "store_zip": "preview/stores/w014.zip",
+  "store_orders": 11520,
+  "track": "operations",
+  "family": "ship_speed",
+  "title": "How fast June 2026's orders went out",
+  "fields": [
+   {
+    "name": "orders",
+    "type": "int"
+   },
+   {
+    "name": "first_parcel_within_3_business_days_pct",
+    "type": "percent"
+   },
+   {
+    "name": "not_fully_sent_by_cutoff",
+    "type": "int"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s014_ship_speed/key/answer_key.json"
+ },
+ {
+  "id": "s014_support_a",
+  "split": "preview",
+  "world": 14,
+  "store": "w014",
+  "store_zip": "preview/stores/w014.zip",
+  "store_orders": 11520,
+  "track": "support",
+  "family": "support_a",
+  "title": "Support queue A",
+  "fields": [
+   {
+    "name": "t1_can_return",
+    "type": "string"
+   },
+   {
+    "name": "t1_refund_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t1_store_credit_option",
+    "type": "money"
+   },
+   {
+    "name": "t2_carrier_took_parcel",
+    "type": "string"
+   },
+   {
+    "name": "t2_resent_on",
+    "type": "string"
+   },
+   {
+    "name": "t3_successful_charges",
+    "type": "int"
+   },
+   {
+    "name": "t3_total_charged",
+    "type": "money"
+   },
+   {
+    "name": "t3_second_charge_paid_for",
+    "type": "string"
+   },
+   {
+    "name": "t4_item_left_warehouse",
+    "type": "string"
+   },
+   {
+    "name": "t4_already_refunded",
+    "type": "money"
+   },
+   {
+    "name": "t4_refund_due_now",
+    "type": "money"
+   },
+   {
+    "name": "t5_paid_back_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t5_store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "t5_still_owed",
+    "type": "money"
+   },
+   {
+    "name": "t6_paid_back_last_60_days",
+    "type": "money"
+   },
+   {
+    "name": "t6_store_credit_last_60_days",
+    "type": "money"
+   },
+   {
+    "name": "t6_still_owed",
+    "type": "money"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s014_support_a/key/answer_key.json"
+ },
+ {
+  "id": "s014_support_b",
+  "split": "preview",
+  "world": 14,
+  "store": "w014",
+  "store_zip": "preview/stores/w014.zip",
+  "store_orders": 11520,
+  "track": "support",
+  "family": "support_b",
+  "title": "Support queue B",
+  "fields": [
+   {
+    "name": "t1_successful_charges",
+    "type": "int"
+   },
+   {
+    "name": "t1_total_charged",
+    "type": "money"
+   },
+   {
+    "name": "t1_second_charge_paid_for",
+    "type": "string"
+   },
+   {
+    "name": "t2_item_left_warehouse",
+    "type": "string"
+   },
+   {
+    "name": "t2_already_refunded",
+    "type": "money"
+   },
+   {
+    "name": "t2_refund_due_now",
+    "type": "money"
+   },
+   {
+    "name": "t3_paid_back_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t3_store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "t3_still_owed",
+    "type": "money"
+   },
+   {
+    "name": "t4_carrier_took_parcel",
+    "type": "string"
+   },
+   {
+    "name": "t4_resent_on",
+    "type": "string"
+   },
+   {
+    "name": "t5_paid_back_last_60_days",
+    "type": "money"
+   },
+   {
+    "name": "t5_store_credit_last_60_days",
+    "type": "money"
+   },
+   {
+    "name": "t5_still_owed",
+    "type": "money"
+   },
+   {
+    "name": "t6_can_return",
+    "type": "string"
+   },
+   {
+    "name": "t6_refund_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t6_store_credit_option",
+    "type": "money"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s014_support_b/key/answer_key.json"
+ },
+ {
+  "id": "s014_welcome_codes",
+  "split": "preview",
+  "world": 14,
+  "store": "w014",
+  "store_zip": "preview/stores/w014.zip",
+  "store_orders": 11520,
+  "track": "customers",
+  "family": "welcome_codes",
+  "title": "Which welcome code brings in better customers",
+  "fields": [
+   {
+    "name": "hello10_new_customers",
+    "type": "int"
+   },
+   {
+    "name": "hello10_avg_basket",
+    "type": "money"
+   },
+   {
+    "name": "hello10_discount_total",
+    "type": "money"
+   },
+   {
+    "name": "hello10_repeat_60d_pct",
+    "type": "percent"
+   },
+   {
+    "name": "hi20_new_customers",
+    "type": "int"
+   },
+   {
+    "name": "hi20_avg_basket",
+    "type": "money"
+   },
+   {
+    "name": "hi20_discount_total",
+    "type": "money"
+   },
+   {
+    "name": "hi20_repeat_60d_pct",
+    "type": "percent"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s014_welcome_codes/key/answer_key.json"
+ },
+ {
+  "id": "s015_monthly_close",
+  "split": "preview",
+  "world": 15,
+  "store": "w015",
+  "store_zip": "preview/stores/w015.zip",
+  "store_orders": 5822,
+  "track": "finance",
+  "family": "monthly_close",
+  "title": "Sales summary for November 2026",
+  "fields": [
+   {
+    "name": "orders",
+    "type": "int"
+   },
+   {
+    "name": "gross_sales",
+    "type": "money"
+   },
+   {
+    "name": "discounts",
+    "type": "money"
+   },
+   {
+    "name": "returns",
+    "type": "money"
+   },
+   {
+    "name": "net_sales",
+    "type": "money"
+   },
+   {
+    "name": "shipping",
+    "type": "money"
+   },
+   {
+    "name": "gift_card_sales",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s015_monthly_close/key/answer_key.json"
+ },
+ {
+  "id": "s015_new_vs_returning",
+  "split": "preview",
+  "world": 15,
+  "store": "w015",
+  "store_zip": "preview/stores/w015.zip",
+  "store_orders": 5822,
+  "track": "customers",
+  "family": "new_vs_returning",
+  "title": "New versus returning customers in November 2026",
+  "fields": [
+   {
+    "name": "new_customers",
+    "type": "int"
+   },
+   {
+    "name": "returning_customers",
+    "type": "int"
+   },
+   {
+    "name": "new_customer_orders",
+    "type": "int"
+   },
+   {
+    "name": "new_customer_product_sales",
+    "type": "money"
+   },
+   {
+    "name": "returning_customer_product_sales",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s015_new_vs_returning/key/answer_key.json"
+ },
+ {
+  "id": "s015_refunds_scorecard",
+  "split": "preview",
+  "world": 15,
+  "store": "w015",
+  "store_zip": "preview/stores/w015.zip",
+  "store_orders": 5822,
+  "track": "finance",
+  "family": "refunds_scorecard",
+  "title": "Refund scorecard for June 2026",
+  "fields": [
+   {
+    "name": "paid_orders",
+    "type": "int"
+   },
+   {
+    "name": "collected",
+    "type": "money"
+   },
+   {
+    "name": "refunded_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "refund_rate_pct",
+    "type": "percent"
+   },
+   {
+    "name": "store_credit_share_pct",
+    "type": "percent"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s015_refunds_scorecard/key/answer_key.json"
+ },
+ {
+  "id": "s015_sale_review",
+  "split": "preview",
+  "world": 15,
+  "store": "w015",
+  "store_zip": "preview/stores/w015.zip",
+  "store_orders": 5822,
+  "track": "operations",
+  "family": "sale_review",
+  "title": "Memorial Day Sale review by product type",
+  "fields": [
+   {
+    "name": "units_outdoor_decor",
+    "type": "int"
+   },
+   {
+    "name": "units_planters",
+    "type": "int"
+   },
+   {
+    "name": "units_tools",
+    "type": "int"
+   },
+   {
+    "name": "units_tool_sets",
+    "type": "int"
+   },
+   {
+    "name": "sales_outdoor_decor",
+    "type": "money"
+   },
+   {
+    "name": "sales_planters",
+    "type": "money"
+   },
+   {
+    "name": "sales_tools",
+    "type": "money"
+   },
+   {
+    "name": "sales_tool_sets",
+    "type": "money"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s015_sale_review/key/answer_key.json"
+ },
+ {
+  "id": "s015_sales_tax",
+  "split": "preview",
+  "world": 15,
+  "store": "w015",
+  "store_zip": "preview/stores/w015.zip",
+  "store_orders": 5822,
+  "track": "finance",
+  "family": "sales_tax",
+  "title": "Sales tax by state for November 2026",
+  "fields": [
+   {
+    "name": "sales_tax_ca",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_ny",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_ga",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_pa",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_tx",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_oh",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_nj",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_fl",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_other_states",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_total",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s015_sales_tax/key/answer_key.json"
+ },
+ {
+  "id": "s015_ship_speed",
+  "split": "preview",
+  "world": 15,
+  "store": "w015",
+  "store_zip": "preview/stores/w015.zip",
+  "store_orders": 5822,
+  "track": "operations",
+  "family": "ship_speed",
+  "title": "How fast October 2026's orders went out",
+  "fields": [
+   {
+    "name": "orders",
+    "type": "int"
+   },
+   {
+    "name": "first_parcel_within_3_business_days_pct",
+    "type": "percent"
+   },
+   {
+    "name": "not_fully_sent_by_cutoff",
+    "type": "int"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s015_ship_speed/key/answer_key.json"
+ },
+ {
+  "id": "s015_support_a",
+  "split": "preview",
+  "world": 15,
+  "store": "w015",
+  "store_zip": "preview/stores/w015.zip",
+  "store_orders": 5822,
+  "track": "support",
+  "family": "support_a",
+  "title": "Support queue A",
+  "fields": [
+   {
+    "name": "t1_carrier_took_parcel",
+    "type": "string"
+   },
+   {
+    "name": "t1_resent_on",
+    "type": "string"
+   },
+   {
+    "name": "t2_paid_back_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t2_store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "t2_still_owed",
+    "type": "money"
+   },
+   {
+    "name": "t3_net_spend_12m",
+    "type": "money"
+   },
+   {
+    "name": "t3_qualifies_for_vip",
+    "type": "string"
+   },
+   {
+    "name": "t4_item_left_warehouse",
+    "type": "string"
+   },
+   {
+    "name": "t4_already_refunded",
+    "type": "money"
+   },
+   {
+    "name": "t4_refund_due_now",
+    "type": "money"
+   },
+   {
+    "name": "t5_successful_charges",
+    "type": "int"
+   },
+   {
+    "name": "t5_total_charged",
+    "type": "money"
+   },
+   {
+    "name": "t5_second_charge_paid_for",
+    "type": "string"
+   },
+   {
+    "name": "t6_can_return",
+    "type": "string"
+   },
+   {
+    "name": "t6_refund_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t6_store_credit_option",
+    "type": "money"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s015_support_a/key/answer_key.json"
+ },
+ {
+  "id": "s015_support_b",
+  "split": "preview",
+  "world": 15,
+  "store": "w015",
+  "store_zip": "preview/stores/w015.zip",
+  "store_orders": 5822,
+  "track": "support",
+  "family": "support_b",
+  "title": "Support queue B",
+  "fields": [
+   {
+    "name": "t1_carrier_took_parcel",
+    "type": "string"
+   },
+   {
+    "name": "t1_resent_on",
+    "type": "string"
+   },
+   {
+    "name": "t2_can_return",
+    "type": "string"
+   },
+   {
+    "name": "t2_refund_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t2_store_credit_option",
+    "type": "money"
+   },
+   {
+    "name": "t3_paid_back_last_60_days",
+    "type": "money"
+   },
+   {
+    "name": "t3_store_credit_last_60_days",
+    "type": "money"
+   },
+   {
+    "name": "t3_still_owed",
+    "type": "money"
+   },
+   {
+    "name": "t4_paid_back_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t4_store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "t4_still_owed",
+    "type": "money"
+   },
+   {
+    "name": "t5_successful_charges",
+    "type": "int"
+   },
+   {
+    "name": "t5_total_charged",
+    "type": "money"
+   },
+   {
+    "name": "t5_second_charge_paid_for",
+    "type": "string"
+   },
+   {
+    "name": "t6_item_left_warehouse",
+    "type": "string"
+   },
+   {
+    "name": "t6_already_refunded",
+    "type": "money"
+   },
+   {
+    "name": "t6_refund_due_now",
+    "type": "money"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s015_support_b/key/answer_key.json"
+ },
+ {
+  "id": "s015_welcome_codes",
+  "split": "preview",
+  "world": 15,
+  "store": "w015",
+  "store_zip": "preview/stores/w015.zip",
+  "store_orders": 5822,
+  "track": "customers",
+  "family": "welcome_codes",
+  "title": "Which welcome code brings in better customers",
+  "fields": [
+   {
+    "name": "first15_new_customers",
+    "type": "int"
+   },
+   {
+    "name": "first15_avg_basket",
+    "type": "money"
+   },
+   {
+    "name": "first15_discount_total",
+    "type": "money"
+   },
+   {
+    "name": "first15_repeat_60d_pct",
+    "type": "percent"
+   },
+   {
+    "name": "hello25_new_customers",
+    "type": "int"
+   },
+   {
+    "name": "hello25_avg_basket",
+    "type": "money"
+   },
+   {
+    "name": "hello25_discount_total",
+    "type": "money"
+   },
+   {
+    "name": "hello25_repeat_60d_pct",
+    "type": "percent"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s015_welcome_codes/key/answer_key.json"
+ },
+ {
+  "id": "s016_monthly_close",
+  "split": "preview",
+  "world": 16,
+  "store": "w016",
+  "store_zip": "preview/stores/w016.zip",
+  "store_orders": 11739,
+  "track": "finance",
+  "family": "monthly_close",
+  "title": "Sales summary for November 2026",
+  "fields": [
+   {
+    "name": "orders",
+    "type": "int"
+   },
+   {
+    "name": "gross_sales",
+    "type": "money"
+   },
+   {
+    "name": "discounts",
+    "type": "money"
+   },
+   {
+    "name": "returns",
+    "type": "money"
+   },
+   {
+    "name": "net_sales",
+    "type": "money"
+   },
+   {
+    "name": "shipping",
+    "type": "money"
+   },
+   {
+    "name": "gift_card_sales",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s016_monthly_close/key/answer_key.json"
+ },
+ {
+  "id": "s016_new_vs_returning",
+  "split": "preview",
+  "world": 16,
+  "store": "w016",
+  "store_zip": "preview/stores/w016.zip",
+  "store_orders": 11739,
+  "track": "customers",
+  "family": "new_vs_returning",
+  "title": "New versus returning customers in November 2026",
+  "fields": [
+   {
+    "name": "new_customers",
+    "type": "int"
+   },
+   {
+    "name": "returning_customers",
+    "type": "int"
+   },
+   {
+    "name": "new_customer_orders",
+    "type": "int"
+   },
+   {
+    "name": "new_customer_product_sales",
+    "type": "money"
+   },
+   {
+    "name": "returning_customer_product_sales",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s016_new_vs_returning/key/answer_key.json"
+ },
+ {
+  "id": "s016_refunds_scorecard",
+  "split": "preview",
+  "world": 16,
+  "store": "w016",
+  "store_zip": "preview/stores/w016.zip",
+  "store_orders": 11739,
+  "track": "finance",
+  "family": "refunds_scorecard",
+  "title": "Refund scorecard for July 2026",
+  "fields": [
+   {
+    "name": "paid_orders",
+    "type": "int"
+   },
+   {
+    "name": "collected",
+    "type": "money"
+   },
+   {
+    "name": "refunded_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "refund_rate_pct",
+    "type": "percent"
+   },
+   {
+    "name": "store_credit_share_pct",
+    "type": "percent"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s016_refunds_scorecard/key/answer_key.json"
+ },
+ {
+  "id": "s016_sale_review",
+  "split": "preview",
+  "world": 16,
+  "store": "w016",
+  "store_zip": "preview/stores/w016.zip",
+  "store_orders": 11739,
+  "track": "operations",
+  "family": "sale_review",
+  "title": "Memorial Day Sale review by product type",
+  "fields": [
+   {
+    "name": "units_capsules",
+    "type": "int"
+   },
+   {
+    "name": "units_powders",
+    "type": "int"
+   },
+   {
+    "name": "units_accessories",
+    "type": "int"
+   },
+   {
+    "name": "units_starter_kits",
+    "type": "int"
+   },
+   {
+    "name": "sales_capsules",
+    "type": "money"
+   },
+   {
+    "name": "sales_powders",
+    "type": "money"
+   },
+   {
+    "name": "sales_accessories",
+    "type": "money"
+   },
+   {
+    "name": "sales_starter_kits",
+    "type": "money"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s016_sale_review/key/answer_key.json"
+ },
+ {
+  "id": "s016_sales_tax",
+  "split": "preview",
+  "world": 16,
+  "store": "w016",
+  "store_zip": "preview/stores/w016.zip",
+  "store_orders": 11739,
+  "track": "finance",
+  "family": "sales_tax",
+  "title": "Sales tax by state for the third quarter of 2026",
+  "fields": [
+   {
+    "name": "sales_tax_ca",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_tx",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_ny",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_fl",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_pa",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_nc",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_other_states",
+    "type": "money"
+   },
+   {
+    "name": "sales_tax_total",
+    "type": "money"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s016_sales_tax/key/answer_key.json"
+ },
+ {
+  "id": "s016_ship_speed",
+  "split": "preview",
+  "world": 16,
+  "store": "w016",
+  "store_zip": "preview/stores/w016.zip",
+  "store_orders": 11739,
+  "track": "operations",
+  "family": "ship_speed",
+  "title": "How fast August 2026's orders went out",
+  "fields": [
+   {
+    "name": "orders",
+    "type": "int"
+   },
+   {
+    "name": "first_parcel_within_3_business_days_pct",
+    "type": "percent"
+   },
+   {
+    "name": "not_fully_sent_by_cutoff",
+    "type": "int"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s016_ship_speed/key/answer_key.json"
+ },
+ {
+  "id": "s016_support_a",
+  "split": "preview",
+  "world": 16,
+  "store": "w016",
+  "store_zip": "preview/stores/w016.zip",
+  "store_orders": 11739,
+  "track": "support",
+  "family": "support_a",
+  "title": "Support queue A",
+  "fields": [
+   {
+    "name": "t1_carrier_took_parcel",
+    "type": "string"
+   },
+   {
+    "name": "t1_resent_on",
+    "type": "string"
+   },
+   {
+    "name": "t2_paid_back_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t2_store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "t2_still_owed",
+    "type": "money"
+   },
+   {
+    "name": "t3_net_spend_12m",
+    "type": "money"
+   },
+   {
+    "name": "t3_qualifies_for_vip",
+    "type": "string"
+   },
+   {
+    "name": "t4_can_return",
+    "type": "string"
+   },
+   {
+    "name": "t4_refund_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t4_store_credit_option",
+    "type": "money"
+   },
+   {
+    "name": "t5_successful_charges",
+    "type": "int"
+   },
+   {
+    "name": "t5_total_charged",
+    "type": "money"
+   },
+   {
+    "name": "t5_second_charge_paid_for",
+    "type": "string"
+   },
+   {
+    "name": "t6_item_left_warehouse",
+    "type": "string"
+   },
+   {
+    "name": "t6_already_refunded",
+    "type": "money"
+   },
+   {
+    "name": "t6_refund_due_now",
+    "type": "money"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s016_support_a/key/answer_key.json"
+ },
+ {
+  "id": "s016_support_b",
+  "split": "preview",
+  "world": 16,
+  "store": "w016",
+  "store_zip": "preview/stores/w016.zip",
+  "store_orders": 11739,
+  "track": "support",
+  "family": "support_b",
+  "title": "Support queue B",
+  "fields": [
+   {
+    "name": "t1_paid_back_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t1_store_credit_issued",
+    "type": "money"
+   },
+   {
+    "name": "t1_still_owed",
+    "type": "money"
+   },
+   {
+    "name": "t2_carrier_took_parcel",
+    "type": "string"
+   },
+   {
+    "name": "t2_resent_on",
+    "type": "string"
+   },
+   {
+    "name": "t3_successful_charges",
+    "type": "int"
+   },
+   {
+    "name": "t3_total_charged",
+    "type": "money"
+   },
+   {
+    "name": "t3_second_charge_paid_for",
+    "type": "string"
+   },
+   {
+    "name": "t4_net_spend_12m",
+    "type": "money"
+   },
+   {
+    "name": "t4_qualifies_for_vip",
+    "type": "string"
+   },
+   {
+    "name": "t5_can_return",
+    "type": "string"
+   },
+   {
+    "name": "t5_refund_to_payment",
+    "type": "money"
+   },
+   {
+    "name": "t5_store_credit_option",
+    "type": "money"
+   },
+   {
+    "name": "t6_item_left_warehouse",
+    "type": "string"
+   },
+   {
+    "name": "t6_already_refunded",
+    "type": "money"
+   },
+   {
+    "name": "t6_refund_due_now",
+    "type": "money"
+   }
+  ],
+  "matched": false,
+  "key": "preview/tasks/s016_support_b/key/answer_key.json"
+ },
+ {
+  "id": "s016_welcome_codes",
+  "split": "preview",
+  "world": 16,
+  "store": "w016",
+  "store_zip": "preview/stores/w016.zip",
+  "store_orders": 11739,
+  "track": "customers",
+  "family": "welcome_codes",
+  "title": "Which welcome code brings in better customers",
+  "fields": [
+   {
+    "name": "newbie10_new_customers",
+    "type": "int"
+   },
+   {
+    "name": "newbie10_avg_basket",
+    "type": "money"
+   },
+   {
+    "name": "newbie10_discount_total",
+    "type": "money"
+   },
+   {
+    "name": "newbie10_repeat_60d_pct",
+    "type": "percent"
+   },
+   {
+    "name": "first20_new_customers",
+    "type": "int"
+   },
+   {
+    "name": "first20_avg_basket",
+    "type": "money"
+   },
+   {
+    "name": "first20_discount_total",
+    "type": "money"
+   },
+   {
+    "name": "first20_repeat_60d_pct",
+    "type": "percent"
+   }
+  ],
+  "matched": true,
+  "key": "preview/tasks/s016_welcome_codes/key/answer_key.json"
+ }
+]

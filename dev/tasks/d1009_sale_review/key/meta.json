@@ -1,0 +1,38 @@
+{
+ "id": "d1009_sale_review",
+ "world": 1009,
+ "split": "dev",
+ "family": "sale_review",
+ "title": "Memorial Day Sale review by product type",
+ "tests": "Sets recorded as component pieces; unpaid add-ons; replacements typed in by hand.",
+ "track": "operations",
+ "store": "Synthetic store: Baby and nursery brand in the US, on Central time, selling in USD; runs returns through a portal that keeps a $7.50 fee on refunds to card; authorizes cards at checkout and captures them when orders ship.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "baby",
+ "export_at": "2026-12-01T17:50:00+00:00",
+ "orders": 17565,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "units_no_product_type": 227,
+  "units_nursery": 79,
+  "units_swaddles": 216,
+  "units_sleepwear": 83,
+  "units_feeding": 101,
+  "units_gift_sets": 12,
+  "sales_no_product_type": 16938.02,
+  "sales_nursery": 7814.19,
+  "sales_swaddles": 6979.2,
+  "sales_sleepwear": 3209.76,
+  "sales_feeding": 2672.64,
+  "sales_gift_sets": 234.6
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "addon",
+  "set_pieces",
+  "store_time",
+  "paid_status"
+ ]
+}

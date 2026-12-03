@@ -1,0 +1,33 @@
+{
+ "id": "d1032_sale_review",
+ "world": 1032,
+ "split": "dev",
+ "family": "sale_review",
+ "title": "Labor Day Sale review by product type",
+ "tests": "Sets recorded as component pieces; unpaid add-ons; replacements typed in by hand.",
+ "track": "operations",
+ "store": "Synthetic store: Home and garden retailer in the US, on Pacific time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "garden",
+ "export_at": "2026-11-30T16:48:00+00:00",
+ "orders": 23498,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "units_outdoor_decor": 365,
+  "units_tools": 744,
+  "units_planters": 355,
+  "units_tool_sets": 420,
+  "sales_outdoor_decor": 26705.07,
+  "sales_tools": 23293.51,
+  "sales_planters": 22590.77,
+  "sales_tool_sets": 9996.0
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "set_pieces",
+  "store_time",
+  "no_feed"
+ ]
+}

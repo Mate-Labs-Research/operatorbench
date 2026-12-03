@@ -1,0 +1,27 @@
+{
+ "id": "s014_ship_speed",
+ "split": "preview",
+ "world": 14,
+ "store": "w014",
+ "store_zip": "preview/stores/w014.zip",
+ "store_orders": 11520,
+ "track": "operations",
+ "family": "ship_speed",
+ "title": "How fast June 2026's orders went out",
+ "fields": [
+  {
+   "name": "orders",
+   "type": "int"
+  },
+  {
+   "name": "first_parcel_within_3_business_days_pct",
+   "type": "percent"
+  },
+  {
+   "name": "not_fully_sent_by_cutoff",
+   "type": "int"
+  }
+ ],
+ "matched": true,
+ "key": "preview/tasks/s014_ship_speed/key/answer_key.json"
+}

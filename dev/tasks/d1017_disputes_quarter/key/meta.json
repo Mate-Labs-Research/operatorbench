@@ -1,0 +1,30 @@
+{
+ "id": "d1017_disputes_quarter",
+ "world": 1017,
+ "split": "dev",
+ "family": "disputes_quarter",
+ "title": "Disputes opened in this quarter so far (October 1, 2026 through now)",
+ "tests": "Dispute fees are kept even on won disputes; open disputes in two statuses; refunds that failed or were swaps do not make an order refunded; the store can lose twice.",
+ "track": "finance",
+ "store": "Synthetic store: Fine jewelry brand in the US, on Pacific time, selling in USD; moved to this platform on May 6, 2026 and imported its order history; runs returns through a portal that keeps a $5.00 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "jewelry",
+ "export_at": "2026-12-01T02:01:00+00:00",
+ "orders": 26542,
+ "draw": "natural",
+ "trap_blind_answer": {
+  "disputes_opened": 37,
+  "disputes_lost": 5,
+  "lost_cost": 1765.63,
+  "disputes_still_open": 27,
+  "still_open_amount": 17077.48,
+  "refunded_before_dispute": 6,
+  "refunded_before_dispute_cost": 8247.86
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "dispute_fee"
+ ]
+}

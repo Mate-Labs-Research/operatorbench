@@ -1,0 +1,44 @@
+{
+ "fields": [
+  {
+   "name": "units_powders",
+   "type": "int",
+   "truth": 148
+  },
+  {
+   "name": "units_capsules",
+   "type": "int",
+   "truth": 65
+  },
+  {
+   "name": "units_accessories",
+   "type": "int",
+   "truth": 58
+  },
+  {
+   "name": "units_starter_kits",
+   "type": "int",
+   "truth": 12
+  },
+  {
+   "name": "sales_powders",
+   "type": "money",
+   "truth": 7353.14
+  },
+  {
+   "name": "sales_capsules",
+   "type": "money",
+   "truth": 2229.72
+  },
+  {
+   "name": "sales_accessories",
+   "type": "money",
+   "truth": 1255.09
+  },
+  {
+   "name": "sales_starter_kits",
+   "type": "money",
+   "truth": 1209.6
+  }
+ ]
+}

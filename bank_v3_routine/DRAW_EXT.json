@@ -1,0 +1,849 @@
+{
+ "dropped": [
+  "r05"
+ ],
+ "draws": [
+  {
+   "task": "r43",
+   "family": "R5",
+   "currency": "USD",
+   "orders_90d": 11514,
+   "checks": {
+    "tax": 0.0,
+    "scanned_orders": 2250.0,
+    "codes": 463.0,
+    "txns": 3755.0,
+    "orders": 2308.0
+   }
+  },
+  {
+   "task": "r44",
+   "family": "R1",
+   "currency": "USD",
+   "orders_90d": 31405,
+   "checks": {
+    "tax": 49309.94,
+    "scanned_orders": 7996.0,
+    "codes": 2406.0,
+    "txns": 8711.0,
+    "orders": 8103.0
+   }
+  },
+  {
+   "task": "r45",
+   "family": "R2",
+   "currency": "USD",
+   "orders_90d": 7465,
+   "checks": {
+    "tax": 4289.35,
+    "scanned_orders": 2464.0,
+    "codes": 98.0,
+    "txns": 3663.0,
+    "orders": 2567.0
+   }
+  },
+  {
+   "task": "r46",
+   "family": "R3",
+   "currency": "USD",
+   "orders_90d": 7445,
+   "checks": {
+    "tax": 5784.16,
+    "scanned_orders": 1778.0,
+    "codes": 65.0,
+    "txns": 1877.0,
+    "orders": 1789.0
+   }
+  },
+  {
+   "task": "r47",
+   "family": "R4",
+   "currency": "USD",
+   "orders_90d": 12090,
+   "checks": {
+    "tax": 12344.27,
+    "scanned_orders": 2727.0,
+    "codes": 46.0,
+    "txns": 5884.0,
+    "orders": 2839.0
+   }
+  },
+  {
+   "task": "r48",
+   "family": "R5",
+   "currency": "USD",
+   "orders_90d": 38785,
+   "checks": {
+    "tax": 112561.56,
+    "scanned_orders": 12760.0,
+    "codes": 3413.0,
+    "txns": 24077.0,
+    "orders": 13123.0
+   }
+  },
+  {
+   "task": "r49",
+   "family": "R6",
+   "currency": "USD",
+   "orders_90d": 17595,
+   "checks": {
+    "tax": 7014.47,
+    "scanned_orders": 6192.0,
+    "codes": 1149.0,
+    "txns": 13946.0,
+    "orders": 6366.0
+   }
+  },
+  {
+   "task": "r50",
+   "family": "R7",
+   "currency": "USD",
+   "orders_90d": 34528,
+   "checks": {
+    "tax": 18581.59,
+    "scanned_orders": 314.0,
+    "codes": 15.0,
+    "txns": 8915.0,
+    "orders": 11828.0
+   }
+  },
+  {
+   "task": "r51",
+   "family": "R1",
+   "currency": "USD",
+   "orders_90d": 10489,
+   "checks": {
+    "tax": 958.7,
+    "scanned_orders": 2498.0,
+    "codes": 75.0,
+    "txns": 3178.0,
+    "orders": 3649.0
+   }
+  },
+  {
+   "task": "r52",
+   "family": "R2",
+   "currency": "USD",
+   "orders_90d": 3191,
+   "checks": {
+    "tax": 1528.13,
+    "scanned_orders": 831.0,
+    "codes": 152.0,
+    "txns": 1245.0,
+    "orders": 833.0
+   }
+  },
+  {
+   "task": "r53",
+   "family": "R3",
+   "currency": "USD",
+   "orders_90d": 43204,
+   "checks": {
+    "tax": 2583.78,
+    "scanned_orders": 11210.0,
+    "codes": 4253.0,
+    "txns": 12597.0,
+    "orders": 12137.0
+   }
+  },
+  {
+   "task": "r54",
+   "family": "R4",
+   "currency": "USD",
+   "orders_90d": 1770,
+   "checks": {
+    "tax": 503.46,
+    "scanned_orders": 504.0,
+    "codes": 20.0,
+    "txns": 910.0,
+    "orders": 643.0
+   }
+  },
+  {
+   "task": "r55",
+   "family": "R5",
+   "currency": "USD",
+   "orders_90d": 43935,
+   "checks": {
+    "tax": 120813.1,
+    "scanned_orders": 11200.0,
+    "codes": 1634.0,
+    "txns": 25058.0,
+    "orders": 11320.0
+   }
+  },
+  {
+   "task": "r56",
+   "family": "R6",
+   "currency": "USD",
+   "orders_90d": 8765,
+   "checks": {
+    "tax": 4308.69,
+    "scanned_orders": 2566.0,
+    "codes": 61.0,
+    "txns": 2512.0,
+    "orders": 2600.0
+   }
+  },
+  {
+   "task": "r57",
+   "family": "R7",
+   "currency": "USD",
+   "orders_90d": 14620,
+   "checks": {
+    "tax": 38565.12,
+    "scanned_orders": 3745.0,
+    "codes": 647.0,
+    "txns": 6987.0,
+    "orders": 3790.0
+   }
+  },
+  {
+   "task": "r58",
+   "family": "R1",
+   "currency": "USD",
+   "orders_90d": 3497,
+   "checks": {
+    "tax": 10113.12,
+    "scanned_orders": 897.0,
+    "codes": 296.0,
+    "txns": 2199.0,
+    "orders": 1190.0
+   }
+  },
+  {
+   "task": "r59",
+   "family": "R2",
+   "currency": "USD",
+   "orders_90d": 25785,
+   "checks": {
+    "tax": 4138.01,
+    "scanned_orders": 8076.0,
+    "codes": 377.0,
+    "txns": 9046.0,
+    "orders": 8341.0
+   }
+  },
+  {
+   "task": "r60",
+   "family": "R3",
+   "currency": "USD",
+   "orders_90d": 7434,
+   "checks": {
+    "tax": 9632.22,
+    "scanned_orders": 2320.0,
+    "codes": 202.0,
+    "txns": 4969.0,
+    "orders": 2367.0
+   }
+  },
+  {
+   "task": "r61",
+   "family": "R4",
+   "currency": "USD",
+   "orders_90d": 3701,
+   "checks": {
+    "tax": 5156.5,
+    "scanned_orders": 977.0,
+    "codes": 75.0,
+    "txns": 1785.0,
+    "orders": 1039.0
+   }
+  },
+  {
+   "task": "r62",
+   "family": "R5",
+   "currency": "USD",
+   "orders_90d": 4993,
+   "checks": {
+    "tax": 21898.71,
+    "scanned_orders": 1087.0,
+    "codes": 15.0,
+    "txns": 3354.0,
+    "orders": 1649.0
+   }
+  },
+  {
+   "task": "r63",
+   "family": "R6",
+   "currency": "USD",
+   "orders_90d": 5042,
+   "checks": {
+    "tax": 3366.33,
+    "scanned_orders": 1679.0,
+    "codes": 57.0,
+    "txns": 3681.0,
+    "orders": 1738.0
+   }
+  },
+  {
+   "task": "r64",
+   "family": "R7",
+   "currency": "USD",
+   "orders_90d": 2336,
+   "checks": {
+    "tax": 791.12,
+    "scanned_orders": 637.0,
+    "codes": 47.0,
+    "txns": 693.0,
+    "orders": 648.0
+   }
+  },
+  {
+   "task": "r65",
+   "family": "R1",
+   "currency": "USD",
+   "orders_90d": 6559,
+   "checks": {
+    "tax": 4905.29,
+    "scanned_orders": 1864.0,
+    "codes": 244.0,
+    "txns": 2727.0,
+    "orders": 1939.0
+   }
+  },
+  {
+   "task": "r66",
+   "family": "R2",
+   "currency": "USD",
+   "orders_90d": 1757,
+   "checks": {
+    "tax": 814.06,
+    "scanned_orders": 555.0,
+    "codes": 45.0,
+    "txns": 1111.0,
+    "orders": 575.0
+   }
+  },
+  {
+   "task": "r67",
+   "family": "R3",
+   "currency": "USD",
+   "orders_90d": 14900,
+   "checks": {
+    "tax": 37260.56,
+    "scanned_orders": 1293.0,
+    "codes": 1320.0,
+    "txns": 5167.0,
+    "orders": 3014.0
+   }
+  },
+  {
+   "task": "r68",
+   "family": "R4",
+   "currency": "USD",
+   "orders_90d": 17183,
+   "checks": {
+    "tax": 25546.23,
+    "scanned_orders": 3655.0,
+    "codes": 620.0,
+    "txns": 7429.0,
+    "orders": 4351.0
+   }
+  },
+  {
+   "task": "r69",
+   "family": "R5",
+   "currency": "USD",
+   "orders_90d": 3204,
+   "checks": {
+    "tax": 180.34,
+    "scanned_orders": 1022.0,
+    "codes": 52.0,
+    "txns": 1413.0,
+    "orders": 1026.0
+   }
+  },
+  {
+   "task": "r70",
+   "family": "R6",
+   "currency": "USD",
+   "orders_90d": 1570,
+   "checks": {
+    "tax": 490.71,
+    "scanned_orders": 504.0,
+    "codes": 45.0,
+    "txns": 596.0,
+    "orders": 543.0
+   }
+  },
+  {
+   "task": "r71",
+   "family": "R7",
+   "currency": "USD",
+   "orders_90d": 3321,
+   "checks": {
+    "tax": 1667.77,
+    "scanned_orders": 984.0,
+    "codes": 60.0,
+    "txns": 1313.0,
+    "orders": 1017.0
+   }
+  },
+  {
+   "task": "r72",
+   "family": "R1",
+   "currency": "USD",
+   "orders_90d": 11199,
+   "checks": {
+    "tax": 34231.26,
+    "scanned_orders": 3186.0,
+    "codes": 734.0,
+    "txns": 7269.0,
+    "orders": 3347.0
+   }
+  },
+  {
+   "task": "r73",
+   "family": "R2",
+   "currency": "USD",
+   "orders_90d": 16215,
+   "checks": {
+    "tax": 19565.89,
+    "scanned_orders": 2788.0,
+    "codes": 77.0,
+    "txns": 3259.0,
+    "orders": 2805.0
+   }
+  },
+  {
+   "task": "r74",
+   "family": "R3",
+   "currency": "USD",
+   "orders_90d": 16786,
+   "checks": {
+    "tax": 14655.68,
+    "scanned_orders": 1646.0,
+    "codes": 114.0,
+    "txns": 8737.0,
+    "orders": 6097.0
+   }
+  },
+  {
+   "task": "r75",
+   "family": "R4",
+   "currency": "USD",
+   "orders_90d": 4614,
+   "checks": {
+    "tax": 2195.82,
+    "scanned_orders": 900.0,
+    "codes": 358.0,
+    "txns": 977.0,
+    "orders": 1157.0
+   }
+  },
+  {
+   "task": "r76",
+   "family": "R5",
+   "currency": "USD",
+   "orders_90d": 16437,
+   "checks": {
+    "tax": 19135.53,
+    "scanned_orders": 1477.0,
+    "codes": 67.0,
+    "txns": 4664.0,
+    "orders": 5162.0
+   }
+  },
+  {
+   "task": "r77",
+   "family": "R6",
+   "currency": "USD",
+   "orders_90d": 30026,
+   "checks": {
+    "tax": 49944.34,
+    "scanned_orders": 9653.0,
+    "codes": 523.0,
+    "txns": 16775.0,
+    "orders": 9784.0
+   }
+  },
+  {
+   "task": "r78",
+   "family": "R7",
+   "currency": "USD",
+   "orders_90d": 55832,
+   "checks": {
+    "tax": 31963.13,
+    "scanned_orders": 10490.0,
+    "codes": 2047.0,
+    "txns": 21060.0,
+    "orders": 10822.0
+   }
+  },
+  {
+   "task": "r79",
+   "family": "R1",
+   "currency": "USD",
+   "orders_90d": 32727,
+   "checks": {
+    "tax": 42128.63,
+    "scanned_orders": 11185.0,
+    "codes": 643.0,
+    "txns": 5548.0,
+    "orders": 11527.0
+   }
+  },
+  {
+   "task": "r80",
+   "family": "R2",
+   "currency": "USD",
+   "orders_90d": 5786,
+   "checks": {
+    "tax": 5701.86,
+    "scanned_orders": 1734.0,
+    "codes": 16.0,
+    "txns": 1739.0,
+    "orders": 1775.0
+   }
+  },
+  {
+   "task": "r81",
+   "family": "R3",
+   "currency": "USD",
+   "orders_90d": 6500,
+   "checks": {
+    "tax": 1833.55,
+    "scanned_orders": 1914.0,
+    "codes": 59.0,
+    "txns": 3532.0,
+    "orders": 2058.0
+   }
+  },
+  {
+   "task": "r82",
+   "family": "R4",
+   "currency": "USD",
+   "orders_90d": 13215,
+   "checks": {
+    "tax": 17058.45,
+    "scanned_orders": 4823.0,
+    "codes": 414.0,
+    "txns": 8498.0,
+    "orders": 4862.0
+   }
+  },
+  {
+   "task": "r83",
+   "family": "R5",
+   "currency": "USD",
+   "orders_90d": 25141,
+   "checks": {
+    "tax": 49537.64,
+    "scanned_orders": 3580.0,
+    "codes": 135.0,
+    "txns": 12486.0,
+    "orders": 5923.0
+   }
+  },
+  {
+   "task": "r84",
+   "family": "R6",
+   "currency": "USD",
+   "orders_90d": 30888,
+   "checks": {
+    "tax": 12557.1,
+    "scanned_orders": 2040.0,
+    "codes": 2438.0,
+    "txns": 17689.0,
+    "orders": 9386.0
+   }
+  },
+  {
+   "task": "r85",
+   "family": "R7",
+   "currency": "USD",
+   "orders_90d": 3869,
+   "checks": {
+    "tax": 14429.65,
+    "scanned_orders": 502.0,
+    "codes": 193.0,
+    "txns": 2909.0,
+    "orders": 1937.0
+   }
+  },
+  {
+   "task": "r86",
+   "family": "R1",
+   "currency": "USD",
+   "orders_90d": 21681,
+   "checks": {
+    "tax": 29918.04,
+    "scanned_orders": 3121.0,
+    "codes": 723.0,
+    "txns": 5543.0,
+    "orders": 4045.0
+   }
+  },
+  {
+   "task": "r87",
+   "family": "R2",
+   "currency": "USD",
+   "orders_90d": 9947,
+   "checks": {
+    "tax": 17508.84,
+    "scanned_orders": 1703.0,
+    "codes": 142.0,
+    "txns": 6158.0,
+    "orders": 3211.0
+   }
+  },
+  {
+   "task": "r88",
+   "family": "R3",
+   "currency": "USD",
+   "orders_90d": 16685,
+   "checks": {
+    "tax": 36241.19,
+    "scanned_orders": 4355.0,
+    "codes": 259.0,
+    "txns": 4667.0,
+    "orders": 4409.0
+   }
+  },
+  {
+   "task": "r89",
+   "family": "R4",
+   "currency": "USD",
+   "orders_90d": 12029,
+   "checks": {
+    "tax": 3095.08,
+    "scanned_orders": 2262.0,
+    "codes": 219.0,
+    "txns": 4535.0,
+    "orders": 2328.0
+   }
+  },
+  {
+   "task": "r90",
+   "family": "R5",
+   "currency": "USD",
+   "orders_90d": 24640,
+   "checks": {
+    "tax": 24433.19,
+    "scanned_orders": 7916.0,
+    "codes": 523.0,
+    "txns": 8389.0,
+    "orders": 8150.0
+   }
+  },
+  {
+   "task": "r91",
+   "family": "R6",
+   "currency": "USD",
+   "orders_90d": 6230,
+   "checks": {
+    "tax": 57.27,
+    "scanned_orders": 2667.0,
+    "codes": 107.0,
+    "txns": 8004.0,
+    "orders": 4250.0
+   }
+  },
+  {
+   "task": "r92",
+   "family": "R7",
+   "currency": "USD",
+   "orders_90d": 3745,
+   "checks": {
+    "tax": 1699.7,
+    "scanned_orders": 369.0,
+    "codes": 42.0,
+    "txns": 703.0,
+    "orders": 375.0
+   }
+  },
+  {
+   "task": "r93",
+   "family": "R1",
+   "currency": "USD",
+   "orders_90d": 1532,
+   "checks": {
+    "tax": 333.41,
+    "scanned_orders": 176.0,
+    "codes": 9.0,
+    "txns": 1119.0,
+    "orders": 593.0
+   }
+  },
+  {
+   "task": "r94",
+   "family": "R2",
+   "currency": "USD",
+   "orders_90d": 41187,
+   "checks": {
+    "tax": 136191.68,
+    "scanned_orders": 13263.0,
+    "codes": 2989.0,
+    "txns": 30875.0,
+    "orders": 13450.0
+   }
+  },
+  {
+   "task": "r95",
+   "family": "R3",
+   "currency": "USD",
+   "orders_90d": 4213,
+   "checks": {
+    "tax": 3587.56,
+    "scanned_orders": 1057.0,
+    "codes": 46.0,
+    "txns": 2257.0,
+    "orders": 1167.0
+   }
+  },
+  {
+   "task": "r96",
+   "family": "R4",
+   "currency": "USD",
+   "orders_90d": 10204,
+   "checks": {
+    "tax": 7195.02,
+    "scanned_orders": 2280.0,
+    "codes": 640.0,
+    "txns": 3884.0,
+    "orders": 2358.0
+   }
+  },
+  {
+   "task": "r97",
+   "family": "R5",
+   "currency": "USD",
+   "orders_90d": 33673,
+   "checks": {
+    "tax": 15247.01,
+    "scanned_orders": 4610.0,
+    "codes": 127.0,
+    "txns": 4764.0,
+    "orders": 4638.0
+   }
+  },
+  {
+   "task": "r98",
+   "family": "R6",
+   "currency": "USD",
+   "orders_90d": 16547,
+   "checks": {
+    "tax": 21082.67,
+    "scanned_orders": 5708.0,
+    "codes": 402.0,
+    "txns": 10461.0,
+    "orders": 6704.0
+   }
+  },
+  {
+   "task": "r99",
+   "family": "R7",
+   "currency": "USD",
+   "orders_90d": 6207,
+   "checks": {
+    "tax": 1718.02,
+    "scanned_orders": 2330.0,
+    "codes": 77.0,
+    "txns": 3183.0,
+    "orders": 2365.0
+   }
+  },
+  {
+   "task": "r100",
+   "family": "R1",
+   "currency": "USD",
+   "orders_90d": 11388,
+   "checks": {
+    "tax": 954.79,
+    "scanned_orders": 3951.0,
+    "codes": 635.0,
+    "txns": 7793.0,
+    "orders": 4007.0
+   }
+  },
+  {
+   "task": "r101",
+   "family": "R2",
+   "currency": "USD",
+   "orders_90d": 42250,
+   "checks": {
+    "tax": 19191.86,
+    "scanned_orders": 3294.0,
+    "codes": 26.0,
+    "txns": 15371.0,
+    "orders": 15900.0
+   }
+  },
+  {
+   "task": "r102",
+   "family": "R3",
+   "currency": "USD",
+   "orders_90d": 1753,
+   "checks": {
+    "tax": 648.12,
+    "scanned_orders": 560.0,
+    "codes": 9.0,
+    "txns": 941.0,
+    "orders": 564.0
+   }
+  },
+  {
+   "task": "r103",
+   "family": "R4",
+   "currency": "USD",
+   "orders_90d": 2101,
+   "checks": {
+    "tax": 14265.56,
+    "scanned_orders": 294.0,
+    "codes": 66.0,
+    "txns": 873.0,
+    "orders": 518.0
+   }
+  },
+  {
+   "task": "r104",
+   "family": "R5",
+   "currency": "USD",
+   "orders_90d": 9635,
+   "checks": {
+    "tax": 209765.76,
+    "scanned_orders": 2263.0,
+    "codes": 124.0,
+    "txns": 4936.0,
+    "orders": 2318.0
+   }
+  },
+  {
+   "task": "r105",
+   "family": "R6",
+   "currency": "USD",
+   "orders_90d": 4957,
+   "checks": {
+    "tax": 4628.94,
+    "scanned_orders": 1364.0,
+    "codes": 127.0,
+    "txns": 1473.0,
+    "orders": 1385.0
+   }
+  },
+  {
+   "task": "r106",
+   "family": "R7",
+   "currency": "USD",
+   "orders_90d": 22208,
+   "checks": {
+    "tax": 31766.86,
+    "scanned_orders": 6716.0,
+    "codes": 737.0,
+    "txns": 12767.0,
+    "orders": 7429.0
+   }
+  }
+ ],
+ "skips": [
+  {
+   "family": "R3",
+   "reason": "staging shop"
+  },
+  {
+   "family": "R2",
+   "reason": "staging shop"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "id": "d1037_sale_review",
+ "world": 1037,
+ "split": "dev",
+ "family": "sale_review",
+ "title": "Labor Day Sale review by product type",
+ "tests": "Sets recorded as component pieces; unpaid add-ons; replacements typed in by hand.",
+ "track": "operations",
+ "store": "Synthetic store: Outdoor bags and gear brand in the US, on Arizona time, selling in USD; runs returns through a portal that keeps a $10.00 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "outdoor",
+ "export_at": "2026-11-30T11:01:00+00:00",
+ "orders": 23592,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "units_bags": 815,
+  "units_backpacks": 319,
+  "units_no_product_type": 354,
+  "units_apparel": 168,
+  "units_accessories": 207,
+  "units_travel_kits": 123,
+  "sales_bags": 65307.38,
+  "sales_backpacks": 45103.41,
+  "sales_no_product_type": 29134.79,
+  "sales_apparel": 11287.81,
+  "sales_accessories": 5234.99,
+  "sales_travel_kits": 2857.31
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "set_pieces",
+  "store_time",
+  "no_feed",
+  "paid_status"
+ ]
+}

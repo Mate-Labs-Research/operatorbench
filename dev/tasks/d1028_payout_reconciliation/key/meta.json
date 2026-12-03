@@ -1,0 +1,32 @@
+{
+ "id": "d1028_payout_reconciliation",
+ "world": 1028,
+ "split": "dev",
+ "family": "payout_reconciliation",
+ "title": "Card payouts that landed in June 2026",
+ "tests": "Payouts by the day they landed; a rejected payout's sales reach the bank inside a later payout; payouts carry the previous month's sales; dispute fees sit apart from disputed amounts.",
+ "track": "finance",
+ "store": "Synthetic store: Candles and home fragrance brand in the US, on Central time, selling in USD.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "candles",
+ "export_at": "2026-12-01T10:09:00+00:00",
+ "orders": 19686,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "deposited": 253263.55,
+  "card_sales_from_month_orders": 204145.65,
+  "card_sales_from_earlier_orders": 0.0,
+  "processing_fees": 6376.58,
+  "refunds": 5758.01,
+  "chargebacks": 953.0
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "failed_payout",
+  "payout_month",
+  "dispute_fee"
+ ]
+}

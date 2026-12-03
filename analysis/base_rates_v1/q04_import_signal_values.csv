@@ -1,0 +1,32 @@
+kind,value,orders,lag_over_2d,stores
+tag,netsuite,255618,2,2
+tag,includes migrated play kit subscription,192991,0,2
+tag,ready-for-deck-import,77082,0,2
+tag,migrated order,30320,0,1
+tag,imported complete by webbee,27990,0,5
+tag,dsco_rithum_imported,20251,0,1
+tag,imported order to footprint,13209,0,2
+tag,netsuite-error,11578,0,1
+source,Matrixify App,4345,3,8
+tag,bc-order-imported,3737,0,1
+tag,bc-order-imported-pass1,3708,0,1
+tag,legacy member order,3079,0,1
+tag,netsuite synced,2062,58,1
+tag,legacyflier,1677,0,1
+tag,legacy-product,1171,0,1
+tag,imported by webbee app,1047,0,3
+tag,imported to netsuite,826,0,1
+tag,migrate fp to fsd 2026-10-06,659,0,1
+tag,imported,634,0,1
+tag,migrate fp to fsd 2026-10-14,359,0,1
+tag,migrate fp to fsd 2026-10-15,358,0,1
+tag,migrate fp to fsd 2026-10-13,328,0,1
+tag,legacy,198,0,1
+tag,legacy-member,195,0,1
+tag,migrate fp to fsd 2026-10-16,117,0,1
+tag,rivo membership tier: lifetime legacy,96,0,1
+tag,migrated,96,57,2
+tag,migrate fp to fsd 2026-10-27,79,0,1
+tag,migrate fp to fsd 2026-10-26,73,0,1
+tag,legacystatus:paid,72,57,1
+tag,migrate fsd to fp 2026-10-27,57,0,1

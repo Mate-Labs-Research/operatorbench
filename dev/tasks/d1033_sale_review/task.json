@@ -1,0 +1,57 @@
+{
+ "id": "d1033_sale_review",
+ "split": "dev",
+ "world": 1033,
+ "store": "w1033",
+ "store_zip": "dev/stores/w1033.zip",
+ "store_orders": 21205,
+ "track": "operations",
+ "family": "sale_review",
+ "title": "Labor Day Sale review by product type",
+ "fields": [
+  {
+   "name": "units_tools",
+   "type": "int"
+  },
+  {
+   "name": "units_conditioner",
+   "type": "int"
+  },
+  {
+   "name": "units_shampoo",
+   "type": "int"
+  },
+  {
+   "name": "units_styling",
+   "type": "int"
+  },
+  {
+   "name": "units_kits",
+   "type": "int"
+  },
+  {
+   "name": "sales_tools",
+   "type": "money"
+  },
+  {
+   "name": "sales_conditioner",
+   "type": "money"
+  },
+  {
+   "name": "sales_shampoo",
+   "type": "money"
+  },
+  {
+   "name": "sales_styling",
+   "type": "money"
+  },
+  {
+   "name": "sales_kits",
+   "type": "money"
+  }
+ ],
+ "draw": "adversarial",
+ "control": false,
+ "key": "dev/tasks/d1033_sale_review/key/answer_key.json",
+ "solution": "dev/tasks/d1033_sale_review/SOLUTION.md"
+}

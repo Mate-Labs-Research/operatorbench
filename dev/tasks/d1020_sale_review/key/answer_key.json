@@ -1,0 +1,64 @@
+{
+ "fields": [
+  {
+   "name": "units_no_product_type",
+   "type": "int",
+   "truth": 502
+  },
+  {
+   "name": "units_beds",
+   "type": "int",
+   "truth": 139
+  },
+  {
+   "name": "units_food",
+   "type": "int",
+   "truth": 106
+  },
+  {
+   "name": "units_toys",
+   "type": "int",
+   "truth": 368
+  },
+  {
+   "name": "units_bundles",
+   "type": "int",
+   "truth": 51
+  },
+  {
+   "name": "units_treats",
+   "type": "int",
+   "truth": 111
+  },
+  {
+   "name": "sales_no_product_type",
+   "type": "money",
+   "truth": 32287.11
+  },
+  {
+   "name": "sales_beds",
+   "type": "money",
+   "truth": 13099.67
+  },
+  {
+   "name": "sales_food",
+   "type": "money",
+   "truth": 6158.29
+  },
+  {
+   "name": "sales_toys",
+   "type": "money",
+   "truth": 4806.8
+  },
+  {
+   "name": "sales_bundles",
+   "type": "money",
+   "truth": 3519.0
+  },
+  {
+   "name": "sales_treats",
+   "type": "money",
+   "truth": 1395.25
+  }
+ ]
+}

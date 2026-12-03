@@ -1,0 +1,5 @@
+{
+ "split": "OperatorBench V1 hardened real-store split (final)",
+ "selection_rule": "Of the 26 hard candidates built, kept only if (1) Gemini 4 Carbon, the pre-registered filter model, failed the task at least twice across the filter and evaluation runs, and (2) no cross-family checker solved it outright during pre-freeze verification. Rule 1 leaves 11 candidates; rule 2 removes the four a checker solved in verification (they serve as development controls, not scored tasks); the split holds the remaining 7. The voided preview task stays out.",
+ "tasks": ["h06", "h13", "h16", "h17", "h19", "h23", "h26"]
+}

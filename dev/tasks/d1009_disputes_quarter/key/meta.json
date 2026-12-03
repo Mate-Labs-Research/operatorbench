@@ -1,0 +1,30 @@
+{
+ "id": "d1009_disputes_quarter",
+ "world": 1009,
+ "split": "dev",
+ "family": "disputes_quarter",
+ "title": "Disputes opened in the third quarter of 2026",
+ "tests": "Dispute fees are kept even on won disputes; open disputes in two statuses; refunds that failed or were swaps do not make an order refunded; the store can lose twice.",
+ "track": "finance",
+ "store": "Synthetic store: Baby and nursery brand in the US, on Central time, selling in USD; runs returns through a portal that keeps a $7.50 fee on refunds to card; authorizes cards at checkout and captures them when orders ship.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "baby",
+ "export_at": "2026-12-01T17:50:00+00:00",
+ "orders": 17565,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "disputes_opened": 43,
+  "disputes_lost": 33,
+  "lost_cost": 2588.41,
+  "disputes_still_open": 1,
+  "still_open_amount": 51.0,
+  "refunded_before_dispute": 1,
+  "refunded_before_dispute_cost": 19.7
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "dispute_fee"
+ ]
+}

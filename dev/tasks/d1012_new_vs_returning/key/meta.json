@@ -1,0 +1,34 @@
+{
+ "id": "d1012_new_vs_returning",
+ "world": 1012,
+ "split": "dev",
+ "family": "new_vs_returning",
+ "title": "New versus returning customers in August 2026",
+ "tests": "First paid order across the store's whole history; paid orders only.",
+ "track": "customers",
+ "store": "Synthetic store: Home fitness brand in the US, on Pacific time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "fitness",
+ "export_at": "2026-12-01T11:58:00+00:00",
+ "orders": 25618,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "new_customers": 2219,
+  "returning_customers": 678,
+  "new_customer_orders": 2340,
+  "new_customer_product_sales": 499329.39,
+  "returning_customer_product_sales": 105835.56
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "addon",
+  "store_time",
+  "cancel_refund",
+  "return_status",
+  "no_feed",
+  "paid_status",
+  "order_count"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "d1033_effective_fee_rate",
+ "world": 1033,
+ "split": "dev",
+ "family": "effective_fee_rate",
+ "title": "What card payments cost us in October 2026",
+ "tests": "Card charges by the day the card was charged; card processor only; cross-border and in-person rates; fees are not returned on refunds.",
+ "track": "finance",
+ "store": "Synthetic store: Haircare brand in the US, on Mountain time, selling in USD; runs returns through a portal; authorizes cards at checkout and captures them when orders ship.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "haircare",
+ "export_at": "2026-11-30T16:43:00+00:00",
+ "orders": 21205,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "card_charges": 342751.99,
+  "processing_fees": 11508.41,
+  "effective_rate_pct": 3.36,
+  "card_charges_shipped_abroad": 67414.72
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "payout_sent",
+  "order_date"
+ ]
+}

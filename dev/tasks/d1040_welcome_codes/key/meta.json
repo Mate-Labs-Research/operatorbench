@@ -1,0 +1,29 @@
+{
+ "id": "d1040_welcome_codes",
+ "world": 1040,
+ "split": "dev",
+ "family": "welcome_codes",
+ "title": "Which welcome code brings in better customers",
+ "tests": "Checkout basket without add-ons accepted after payment; first paid order across all history.",
+ "track": "customers",
+ "store": "Synthetic store: Stationery and planner brand in the US, on Pacific time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "stationery",
+ "export_at": "2026-12-01T08:46:00+00:00",
+ "orders": 2830,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "hello15_new_customers": 16,
+  "hello15_avg_basket": 50.93,
+  "hello15_discount_total": 150.21,
+  "hello15_repeat_60d_pct": 18.75,
+  "first15_new_customers": 6,
+  "first15_avg_basket": 106.88,
+  "first15_discount_total": 110.8,
+  "first15_repeat_60d_pct": 0.0
+ },
+ "trap_blind_passes": true,
+ "control": true,
+ "mechanisms_moving_answer": []
+}

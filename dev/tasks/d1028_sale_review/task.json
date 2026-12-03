@@ -1,0 +1,65 @@
+{
+ "id": "d1028_sale_review",
+ "split": "dev",
+ "world": 1028,
+ "store": "w1028",
+ "store_zip": "dev/stores/w1028.zip",
+ "store_orders": 19686,
+ "track": "operations",
+ "family": "sale_review",
+ "title": "Labor Day Sale review by product type",
+ "fields": [
+  {
+   "name": "units_candles",
+   "type": "int"
+  },
+  {
+   "name": "units_no_product_type",
+   "type": "int"
+  },
+  {
+   "name": "units_room_sprays",
+   "type": "int"
+  },
+  {
+   "name": "units_diffusers",
+   "type": "int"
+  },
+  {
+   "name": "units_accessories",
+   "type": "int"
+  },
+  {
+   "name": "units_gift_sets",
+   "type": "int"
+  },
+  {
+   "name": "sales_candles",
+   "type": "money"
+  },
+  {
+   "name": "sales_no_product_type",
+   "type": "money"
+  },
+  {
+   "name": "sales_room_sprays",
+   "type": "money"
+  },
+  {
+   "name": "sales_diffusers",
+   "type": "money"
+  },
+  {
+   "name": "sales_accessories",
+   "type": "money"
+  },
+  {
+   "name": "sales_gift_sets",
+   "type": "money"
+  }
+ ],
+ "draw": "adversarial",
+ "control": false,
+ "key": "dev/tasks/d1028_sale_review/key/answer_key.json",
+ "solution": "dev/tasks/d1028_sale_review/SOLUTION.md"
+}

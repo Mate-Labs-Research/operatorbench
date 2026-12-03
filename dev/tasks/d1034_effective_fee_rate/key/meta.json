@@ -1,0 +1,29 @@
+{
+ "id": "d1034_effective_fee_rate",
+ "world": 1034,
+ "split": "dev",
+ "family": "effective_fee_rate",
+ "title": "What card payments cost us in June 2026",
+ "tests": "Card charges by the day the card was charged; card processor only; cross-border and in-person rates; fees are not returned on refunds.",
+ "track": "finance",
+ "store": "Synthetic store: Home textiles brand selling bedding and bath in the US, on Central time, selling in USD.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "home_textiles",
+ "export_at": "2026-12-01T11:20:00+00:00",
+ "orders": 25107,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "card_charges": 458854.2,
+  "processing_fees": 14662.45,
+  "effective_rate_pct": 3.2,
+  "card_charges_shipped_abroad": 48629.58
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "payout_sent",
+  "order_date"
+ ]
+}

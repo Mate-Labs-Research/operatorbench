@@ -1,0 +1,179 @@
+gateway,stores,paid_txns,paid_app_other,paid_pos,paid_draft,paid_web,cls
+Package Protection Reorders,1,198,198,0,0,0,custom_other
+Employee Payroll Deduction,1,65,0,0,0,65,custom_other
+gift_card,313,121445,54062,3612,234,63537,internal_tender
+shop_cash,402,71569,71219,0,0,350,internal_tender
+shopify_store_credit,71,9416,1880,31,2645,4860,internal_tender
+NARVAR_RETURNS_CREDIT,2,5386,5386,0,0,0,internal_tender
+[store] Store Credit,1,1415,1415,0,0,0,internal_tender
+NARVAR_PAY,1,690,690,0,0,0,internal_tender
+store-credit,1,570,570,0,0,0,internal_tender
+NARVAR_ADJUSTMENT,1,187,187,0,0,0,internal_tender
+Redo Exchange Credit,1,15,15,0,0,0,internal_tender
+recharge_credits,2,12,12,0,0,0,internal_tender
+GIFT CARD,3,7,7,0,0,0,internal_tender
+PIPO Allowance,2,7,7,0,0,0,internal_tender
+Store Credit ,1,1,0,1,0,0,internal_tender
+frate-exchange-left-to-refund,3,0,0,0,0,0,internal_tender
+manual,300,44570,32040,92,4983,7455,manual
+manual (PayPal Braintree),2,1902,1902,0,0,0,manual
+manual (paypal),2,620,620,0,0,0,manual
+manual (Nordstrom),1,21,21,0,0,0,manual
+manual (Assumed),1,0,0,0,0,0,manual
+tiktok_shop,164,380116,380116,0,0,0,marketplace
+,109,322357,322356,0,0,1,marketplace
+custom,2,53835,53835,0,0,0,marketplace
+amazon,33,43684,43684,0,0,0,marketplace
+Credit/debit card,25,29623,29623,0,0,0,marketplace
+PayPal,27,18404,18404,0,0,0,marketplace
+tiktok,4,17099,17099,0,0,0,marketplace
+TikTok PayLater,24,8378,8378,0,0,0,marketplace
+Venmo,21,3327,3327,0,0,0,marketplace
+EXTERNAL,1,2586,2586,0,0,0,marketplace
+Google Pay,23,2492,2492,0,0,0,marketplace
+Apple Pay,2,2393,2393,0,0,0,marketplace
+targetplus,8,1792,1792,0,0,0,marketplace
+partner_shops,1,1263,1263,0,0,0,marketplace
+walmart,6,947,947,0,0,0,marketplace
+ApplePay + TikTok Shop Balance,20,882,882,0,0,0,marketplace
+send_to_many,1,825,825,0,0,0,marketplace
+PayPal PayLater,17,758,758,0,0,0,marketplace
+TTS Pay,1,667,667,0,0,0,marketplace
+zest,3,645,645,0,0,0,marketplace
+Rokt,23,633,633,0,0,0,marketplace
+TikTok Shop Balance,19,539,539,0,0,0,marketplace
+Credit/debit card + TikTok Shop Balance,17,522,522,0,0,0,marketplace
+Convictional,12,479,479,0,0,0,marketplace
+Klarna Pay over time,17,339,339,0,0,0,marketplace
+Wholster - Net 5,1,260,260,0,0,0,marketplace
+CCARD,3,233,233,0,0,0,marketplace
+MARKETPLACE,17,219,219,0,0,0,marketplace
+TikTok Shop Balance + PayPal,17,210,210,0,0,0,marketplace
+MarketTime,1,151,151,0,0,0,marketplace
+Wholster - Standard Payment,1,131,131,0,0,0,marketplace
+Walmart,3,105,105,0,0,0,marketplace
+Venmo + TikTok Shop Balance,13,94,94,0,0,0,marketplace
+legacy_oms_charge,1,72,72,0,0,0,marketplace
+TikTok PayLater + TikTok Shop Balance,10,63,63,0,0,0,marketplace
+ebay,7,61,61,0,0,0,marketplace
+Klickly,1,45,45,0,0,0,marketplace
+Google Pay + TikTok Shop Balance,10,43,43,0,0,0,marketplace
+Purple Dot,1,41,41,0,0,0,marketplace
+Amazon.com,2,30,30,0,0,0,marketplace
+airgoods,2,30,30,0,0,0,marketplace
+Credit card installment,1,21,21,0,0,0,marketplace
+PayPal + TikTok Shop Balance,7,18,18,0,0,0,marketplace
+TikTok PayLater Powered by Klarna,2,17,17,0,0,0,marketplace
+PayPal PayLater + TikTok Shop Balance,4,11,11,0,0,0,marketplace
+Tiktok,2,9,9,0,0,0,marketplace
+EBAY,1,6,6,0,0,0,marketplace
+Fragrance marketplace,1,5,5,0,0,0,marketplace
+SHEIN,2,5,5,0,0,0,marketplace
+Stripe,1,4,4,0,0,0,marketplace
+Faire,1,3,3,0,0,0,marketplace
+TikTok payments,1,2,2,0,0,0,marketplace
+Walmart Canada,1,2,2,0,0,0,marketplace
+CLIENT01-XXXXXXX,1,1,1,0,0,0,marketplace
+CLIENT02-XXXXXXX,1,1,1,0,0,0,marketplace
+CLIENT03-XXXXXXX,1,1,1,0,0,0,marketplace
+CLIENT04-XXXXXXX,1,1,1,0,0,0,marketplace
+CLIENT05-XXXXXXX,1,1,1,0,0,0,marketplace
+CLIENT06-XXXXXXX,1,1,1,0,0,0,marketplace
+CLIENT07-XXXXXXX,1,1,1,0,0,0,marketplace
+CLIENT08-XXXXXXX,1,1,1,0,0,0,marketplace
+CLIENT09-XXXXXXX,1,1,1,0,0,0,marketplace
+CLIENT10-XXXXXXX,1,1,1,0,0,0,marketplace
+CLIENT11-XXXXXXX,1,1,1,0,0,0,marketplace
+Klarna Pay over time + TikTok Shop Balance,1,1,1,0,0,0,marketplace
+PREPAID,1,1,0,0,1,0,marketplace
+TikTok PayLater Powered by Klarna + TikTok Shop Balance,1,1,1,0,0,0,marketplace
+Wholster - Net 30,1,0,0,0,0,0,marketplace
+cash,48,5474,541,4931,0,2,offline_generic
+External Credit,1,428,0,428,0,0,offline_generic
+External Terminal - Visa,1,275,0,275,0,0,offline_generic
+Square,2,176,0,176,0,0,offline_generic
+External Terminal - Mastercard,1,145,0,145,0,0,offline_generic
+ZELLE,1,31,0,31,0,0,offline_generic
+Bank Deposit,1,24,0,0,4,20,offline_generic
+External Terminal - American Express,1,20,0,20,0,0,offline_generic
+No Charge,1,7,0,7,0,0,offline_generic
+Credit Terms,1,6,0,0,6,0,offline_generic
+Pay by Wire,1,6,0,0,6,0,offline_generic
+Bank Transfer/Split Payment,1,3,2,0,1,0,offline_generic
+External Payment,1,2,0,2,0,0,offline_generic
+External Terminal - Debit,1,2,0,2,0,0,offline_generic
+ACH Payment,1,1,0,1,0,0,offline_generic
+Cash in Store,1,1,0,0,1,0,offline_generic
+shopify_payments,501,6656206,2588576,107735,63089,3896806,processor
+paypal,181,262693,163168,4,797,98724,processor
+authorize.net,35,207626,113001,6,5180,89439,processor
+Stripe Card Payments,49,175198,174307,0,0,891,processor
+PayPal Braintree,10,101028,101028,0,0,0,processor
+Global-e Onsite Payments,30,50481,6601,0,80,43800,processor
+ApplePay,24,45259,45230,0,0,29,processor
+Afterpay US (New),65,36503,9588,0,12,26903,processor
+Authorize.net,2,30542,30542,0,0,0,processor
+Klarna,73,28897,7361,0,54,21482,processor
+Global-e Payments,29,16846,1986,0,12,14848,processor
+Adyen Payments - Credit Cards,2,15148,2486,0,0,12662,processor
+Truemed,17,14588,312,0,5,14271,processor
+Afterpay (New),21,6066,507,1,17,5541,processor
+Sezzle Payments,23,5517,1184,0,17,4316,processor
+Affirm,56,5309,3496,0,20,1793,processor
+Pay With Flex,22,3934,726,0,13,3195,processor
+stripe,3,3525,3525,0,0,0,processor
+StripeV2,1,2974,2974,0,0,0,processor
+Afterpay,38,2929,783,0,12,2134,processor
+PayPal Express Checkout,1,2874,2874,0,0,0,processor
+TrueMed,21,1563,109,0,15,1439,processor
+Klarna - UseePay,1,1525,8,0,5,1512,processor
+Zip Payments (US),4,1130,267,0,0,863,processor
+afterpay - UseePay,1,1091,10,0,2,1079,processor
+Affirm Payments App,1,1088,0,0,0,1088,processor
+Cash App Pay,8,1000,141,0,0,859,processor
+Pay with FSA/HSA,8,700,3,0,12,685,processor
+Payoneer Checkout Klarna,5,428,27,0,2,399,processor
+Payoneer Checkout Native Cards,3,395,11,0,98,286,processor
+Payoneer Checkout Affirm,5,378,25,0,1,352,processor
+Airwallex Klarna,5,357,185,0,0,172,processor
+Cybersource,1,273,271,0,0,2,processor
+Payoneer Checkout Afterpay,3,245,12,0,0,233,processor
+ClearPay,2,216,216,0,0,0,processor
+Zip (US),1,146,143,0,3,0,processor
+Synchrony Financing – Pay Over Time,2,112,108,0,1,3,processor
+"Flex Pay | Buy Now, Pay Later",1,66,0,0,18,48,processor
+Bread Pay,2,60,0,0,24,36,processor
+Klarna - Oceanpayment,2,57,0,0,0,57,processor
+Payoneer Checkout,1,54,0,0,0,54,processor
+Resolve Pay,1,47,37,0,10,0,processor
+Airwallex - Cards and Local Payment Methods,2,41,10,0,0,31,processor
+Croissant Pay,2,38,6,0,1,31,processor
+GooglePay,1,30,1,0,0,29,processor
+SensePass - Klarna,1,27,0,27,0,0,processor
+Oceanpayment,1,16,0,0,0,16,processor
+Stripe Direct Charge,1,10,10,0,0,0,processor
+Bizum,1,9,9,0,0,0,processor
+PayPal Braintree + PayPal Express Checkout,1,8,8,0,0,0,processor
+SensePass - Afterpay,1,8,0,8,0,0,processor
+authorize,2,8,8,0,0,0,processor
+FPS,1,4,3,0,1,0,processor
+$ Afterpay,1,3,2,0,0,1,processor
+AlphaPay,1,3,3,0,0,0,processor
+Antom (Ant Intl) - Alipay+,1,2,0,0,0,2,processor
+Local Payment Methods,1,2,0,0,0,2,processor
+PayPal Express Checkout + PayPal Braintree,1,2,2,0,0,0,processor
+Stripe - Full,1,2,0,0,2,0,processor
+braintree,3,2,2,0,0,0,processor
+Alipay,1,1,0,0,0,1,processor
+BitPay,1,1,0,0,0,1,processor
+PayPal Commerce,1,1,1,0,0,0,processor
+Revolut Pay,1,1,0,0,0,1,processor
+Snap Checkout,1,1,0,0,0,1,processor
+Solana Pay,1,1,0,0,0,1,processor
+Airwallex Global Payments (Auto-capture),1,0,0,0,0,0,processor
+Klarna Test for [store],1,0,0,0,0,0,processor
+Progressive Leasing,1,0,0,0,0,0,processor
+SHOPIFY_PAYMENTS,2,0,0,0,0,0,processor
+ShopifyPayments,5,0,0,0,0,0,processor
+flow_commerce,1,0,0,0,0,0,processor
+bogus,2,23,4,0,0,19,test

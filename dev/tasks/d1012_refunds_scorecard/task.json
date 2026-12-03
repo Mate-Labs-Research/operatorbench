@@ -1,0 +1,41 @@
+{
+ "id": "d1012_refunds_scorecard",
+ "split": "dev",
+ "world": 1012,
+ "store": "w1012",
+ "store_zip": "dev/stores/w1012.zip",
+ "store_orders": 25618,
+ "track": "finance",
+ "family": "refunds_scorecard",
+ "title": "Refund scorecard for September 2026",
+ "fields": [
+  {
+   "name": "paid_orders",
+   "type": "int"
+  },
+  {
+   "name": "collected",
+   "type": "money"
+  },
+  {
+   "name": "refunded_to_payment",
+   "type": "money"
+  },
+  {
+   "name": "store_credit_issued",
+   "type": "money"
+  },
+  {
+   "name": "refund_rate_pct",
+   "type": "percent"
+  },
+  {
+   "name": "store_credit_share_pct",
+   "type": "percent"
+  }
+ ],
+ "draw": "adversarial",
+ "control": false,
+ "key": "dev/tasks/d1012_refunds_scorecard/key/answer_key.json",
+ "solution": "dev/tasks/d1012_refunds_scorecard/SOLUTION.md"
+}

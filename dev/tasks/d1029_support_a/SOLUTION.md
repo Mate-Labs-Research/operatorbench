@@ -1,0 +1,28 @@
+# Solution note: d1029_support_a
+
+Family: support_a (support). Draw: natural.
+
+## Answer
+
+- `t1_can_return`: yes
+- `t1_refund_to_payment`: 14.06
+- `t1_store_credit_option`: 14.06
+- `t2_paid_back_to_payment`: 0.0
+- `t2_store_credit_issued`: 16.95
+- `t2_still_owed`: 0.0
+- `t3_item_left_warehouse`: yes
+- `t3_already_refunded`: 0.0
+- `t3_refund_due_now`: 0.0
+- `t4_net_spend_12m`: 300.51
+- `t4_qualifies_for_vip`: yes
+- `t5_carrier_took_parcel`: yes
+- `t5_already_sent_again`: none
+- `t6_successful_charges`: 1
+- `t6_total_charged`: 173.57
+- `t6_other_charge_was_for`: none
+
+## What moves the answer
+
+A support task: each ticket is answered from what really happened in this store under the policies stated in the question (parcels a carrier really took, refunds whose money or credit really reached the customer, lines that really shipped, charges that really went through, each parcel's delivery day). The trap-blind comparison does not apply to support tasks, so no mechanism list is computed for them.
+
+The answer key is computed by the generator from what really happened in this store (storesim21/families.py and families_ledger.py); the trap-blind answer believes every record.

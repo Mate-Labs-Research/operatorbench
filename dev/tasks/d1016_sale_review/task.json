@@ -1,0 +1,65 @@
+{
+ "id": "d1016_sale_review",
+ "split": "dev",
+ "world": 1016,
+ "store": "w1016",
+ "store_zip": "dev/stores/w1016.zip",
+ "store_orders": 20199,
+ "track": "operations",
+ "family": "sale_review",
+ "title": "Labor Day Sale review by product type",
+ "fields": [
+  {
+   "name": "units_no_product_type",
+   "type": "int"
+  },
+  {
+   "name": "units_blankets",
+   "type": "int"
+  },
+  {
+   "name": "units_pillows",
+   "type": "int"
+  },
+  {
+   "name": "units_sheets",
+   "type": "int"
+  },
+  {
+   "name": "units_bath_sets",
+   "type": "int"
+  },
+  {
+   "name": "units_towels",
+   "type": "int"
+  },
+  {
+   "name": "sales_no_product_type",
+   "type": "money"
+  },
+  {
+   "name": "sales_blankets",
+   "type": "money"
+  },
+  {
+   "name": "sales_pillows",
+   "type": "money"
+  },
+  {
+   "name": "sales_sheets",
+   "type": "money"
+  },
+  {
+   "name": "sales_bath_sets",
+   "type": "money"
+  },
+  {
+   "name": "sales_towels",
+   "type": "money"
+  }
+ ],
+ "draw": "adversarial",
+ "control": false,
+ "key": "dev/tasks/d1016_sale_review/key/answer_key.json",
+ "solution": "dev/tasks/d1016_sale_review/SOLUTION.md"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "d1006_payout_reconciliation",
+ "world": 1006,
+ "split": "dev",
+ "family": "payout_reconciliation",
+ "title": "Card payouts that landed in May 2026",
+ "tests": "Payouts by the day they landed; a rejected payout's sales reach the bank inside a later payout; payouts carry the previous month's sales; dispute fees sit apart from disputed amounts.",
+ "track": "finance",
+ "store": "Synthetic store: Loose-leaf tea brand in the US, on Pacific time, selling in USD; runs returns through a portal that keeps a $10.00 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "tea",
+ "export_at": "2026-12-01T05:03:00+00:00",
+ "orders": 22567,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "deposited": 37616.32,
+  "card_sales_from_month_orders": 35499.94,
+  "card_sales_from_earlier_orders": 0.0,
+  "processing_fees": 1112.53,
+  "refunds": 625.35,
+  "chargebacks": 28.03
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "failed_payout",
+  "payout_sent",
+  "payout_month",
+  "dispute_fee"
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "d1028_disputes_quarter",
+ "world": 1028,
+ "split": "dev",
+ "family": "disputes_quarter",
+ "title": "Disputes opened in this quarter so far (October 1, 2026 through now)",
+ "tests": "Dispute fees are kept even on won disputes; open disputes in two statuses; refunds that failed or were swaps do not make an order refunded; the store can lose twice.",
+ "track": "finance",
+ "store": "Synthetic store: Candles and home fragrance brand in the US, on Central time, selling in USD.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "candles",
+ "export_at": "2026-12-01T10:09:00+00:00",
+ "orders": 19686,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "disputes_opened": 23,
+  "disputes_lost": 6,
+  "lost_cost": 1107.76,
+  "disputes_still_open": 16,
+  "still_open_amount": 1840.33,
+  "refunded_before_dispute": 3,
+  "refunded_before_dispute_cost": 1410.54
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "dispute_fee"
+ ]
+}

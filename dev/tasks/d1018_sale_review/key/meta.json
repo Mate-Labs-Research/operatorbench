@@ -1,0 +1,34 @@
+{
+ "id": "d1018_sale_review",
+ "world": 1018,
+ "split": "dev",
+ "family": "sale_review",
+ "title": "Memorial Day Sale review by product type",
+ "tests": "Sets recorded as component pieces; unpaid add-ons; replacements typed in by hand.",
+ "track": "operations",
+ "store": "Synthetic store: Cookware brand in the US, on Eastern time, selling in USD; runs returns through a portal that keeps a $7.50 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "kitchen",
+ "export_at": "2026-12-01T19:31:00+00:00",
+ "orders": 8283,
+ "draw": "natural",
+ "trap_blind_answer": {
+  "units_cookware": 348,
+  "units_knives": 110,
+  "units_tools": 316,
+  "units_sets": 80,
+  "sales_cookware": 50990.34,
+  "sales_knives": 9814.36,
+  "sales_tools": 8441.49,
+  "sales_sets": 7680.0
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "set_pieces",
+  "store_time",
+  "no_feed",
+  "paid_status"
+ ]
+}

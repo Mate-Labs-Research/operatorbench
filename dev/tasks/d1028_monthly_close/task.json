@@ -1,0 +1,45 @@
+{
+ "id": "d1028_monthly_close",
+ "split": "dev",
+ "world": 1028,
+ "store": "w1028",
+ "store_zip": "dev/stores/w1028.zip",
+ "store_orders": 19686,
+ "track": "finance",
+ "family": "monthly_close",
+ "title": "Sales summary for October 2026",
+ "fields": [
+  {
+   "name": "orders",
+   "type": "int"
+  },
+  {
+   "name": "gross_sales",
+   "type": "money"
+  },
+  {
+   "name": "discounts",
+   "type": "money"
+  },
+  {
+   "name": "returns",
+   "type": "money"
+  },
+  {
+   "name": "net_sales",
+   "type": "money"
+  },
+  {
+   "name": "shipping",
+   "type": "money"
+  },
+  {
+   "name": "gift_card_sales",
+   "type": "money"
+  }
+ ],
+ "draw": "adversarial",
+ "control": false,
+ "key": "dev/tasks/d1028_monthly_close/key/answer_key.json",
+ "solution": "dev/tasks/d1028_monthly_close/SOLUTION.md"
+}

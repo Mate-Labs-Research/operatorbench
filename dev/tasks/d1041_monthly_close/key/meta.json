@@ -1,0 +1,36 @@
+{
+ "id": "d1041_monthly_close",
+ "world": 1041,
+ "split": "dev",
+ "family": "monthly_close",
+ "title": "Sales summary for July 2026",
+ "tests": "Paid sales, products only, returns by the date money really went back.",
+ "track": "finance",
+ "store": "Synthetic store: Wellness supplements brand in the US, on Eastern time, selling in USD; runs returns through a portal; authorizes cards at checkout and captures them when orders ship.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "supplements",
+ "export_at": "2026-12-02T15:06:00+00:00",
+ "orders": 28583,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "orders": 3266,
+  "gross_sales": 234396.4,
+  "discounts": 30290.03,
+  "returns": 0.0,
+  "net_sales": 204106.37,
+  "shipping": 16824.47,
+  "gift_card_sales": 325.0
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "addon",
+  "store_time",
+  "kept_refund",
+  "return_status",
+  "no_feed",
+  "paid_status",
+  "shipping_basis"
+ ]
+}

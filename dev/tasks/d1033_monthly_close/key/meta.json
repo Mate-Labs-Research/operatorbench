@@ -1,0 +1,35 @@
+{
+ "id": "d1033_monthly_close",
+ "world": 1033,
+ "split": "dev",
+ "family": "monthly_close",
+ "title": "Sales summary for August 2026",
+ "tests": "Paid sales, products only, returns by the date money really went back.",
+ "track": "finance",
+ "store": "Synthetic store: Haircare brand in the US, on Mountain time, selling in USD; runs returns through a portal; authorizes cards at checkout and captures them when orders ship.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "haircare",
+ "export_at": "2026-11-30T16:43:00+00:00",
+ "orders": 21205,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "orders": 2567,
+  "gross_sales": 315145.91,
+  "discounts": 30752.65,
+  "returns": 7807.47,
+  "net_sales": 276585.79,
+  "shipping": 17297.7,
+  "gift_card_sales": 300.0
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "kept_refund",
+  "return_status",
+  "no_feed",
+  "paid_status",
+  "shipping_basis"
+ ]
+}

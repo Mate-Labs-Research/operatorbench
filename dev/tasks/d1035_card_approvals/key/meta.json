@@ -1,0 +1,27 @@
+{
+ "id": "d1035_card_approvals",
+ "world": 1035,
+ "split": "dev",
+ "family": "card_approvals",
+ "title": "Card approvals we can still collect",
+ "tests": "Lapsed approvals; payments typed by hand after a refused capture are not money.",
+ "track": "finance",
+ "store": "Synthetic store: Fine jewelry brand in the US, on Eastern time, selling in USD; runs returns through a portal; authorizes cards at checkout and captures them when orders ship.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "jewelry",
+ "export_at": "2026-12-01T06:40:00+00:00",
+ "orders": 21559,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "orders_awaiting_capture": 321,
+  "amount_capturable": 426628.8,
+  "orders_lost": 5,
+  "amount_lost": 5534.04
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "approval_status"
+ ]
+}

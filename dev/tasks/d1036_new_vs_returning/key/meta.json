@@ -1,0 +1,34 @@
+{
+ "id": "d1036_new_vs_returning",
+ "world": 1036,
+ "split": "dev",
+ "family": "new_vs_returning",
+ "title": "New versus returning customers in June 2026",
+ "tests": "First paid order across the store's whole history; paid orders only.",
+ "track": "customers",
+ "store": "Synthetic store: Cookware brand in the US, on Eastern time, selling in USD; runs returns through a portal; authorizes cards at checkout and captures them when orders ship.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "kitchen",
+ "export_at": "2026-11-30T07:38:00+00:00",
+ "orders": 24344,
+ "draw": "natural",
+ "trap_blind_answer": {
+  "new_customers": 1476,
+  "returning_customers": 778,
+  "new_customer_orders": 1610,
+  "new_customer_product_sales": 196795.95,
+  "returning_customer_product_sales": 106985.54
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "cancel_refund",
+  "kept_refund",
+  "return_status",
+  "no_feed",
+  "paid_status",
+  "order_count"
+ ]
+}

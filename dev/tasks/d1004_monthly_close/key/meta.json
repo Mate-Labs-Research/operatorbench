@@ -1,0 +1,37 @@
+{
+ "id": "d1004_monthly_close",
+ "world": 1004,
+ "split": "dev",
+ "family": "monthly_close",
+ "title": "Sales summary for November 2026",
+ "tests": "Paid sales, products only, returns by the date money really went back.",
+ "track": "finance",
+ "store": "Synthetic store: Stationery and planner brand in the US, on Eastern time, selling in USD; runs returns through a portal that keeps a $7.50 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "stationery",
+ "export_at": "2026-11-30T21:38:00+00:00",
+ "orders": 25664,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "orders": 5010,
+  "gross_sales": 182322.31,
+  "discounts": 32029.45,
+  "returns": 593.91,
+  "net_sales": 149698.95,
+  "shipping": 49689.13,
+  "gift_card_sales": 1500.0
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "failed_refund",
+  "addon",
+  "store_time",
+  "cancel_refund",
+  "return_status",
+  "no_feed",
+  "paid_status",
+  "shipping_basis"
+ ]
+}

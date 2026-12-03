@@ -1,0 +1,28 @@
+{
+ "id": "d1015_ship_speed",
+ "world": 1015,
+ "split": "dev",
+ "family": "ship_speed",
+ "title": "How fast June 2026's orders went out",
+ "tests": "Parcels taken as the records show it (TAKEN_DEF): a label with no tracking event counts from the label unless its goods were sent again because it never left; lines an app marked sent in a parcel that had already left were never sent.",
+ "track": "operations",
+ "store": "Synthetic store: Haircare brand in the US, on Arizona time, selling in USD; runs returns through a portal that keeps a $5.00 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "haircare",
+ "export_at": "2026-12-02T00:41:00+00:00",
+ "orders": 27582,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "orders": 2012,
+  "first_parcel_within_3_business_days_pct": 17.69,
+  "not_fully_sent_by_cutoff": 1712
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "no_feed",
+  "paid_status"
+ ]
+}

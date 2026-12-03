@@ -1,0 +1,301 @@
+kind,value,zero_orders,stores
+source,3151009,109323,3
+source,tiktok,103086,118
+source,shopify_draft_order,64088,364
+source,3426665,16359,43
+source,web,13603,238
+source,TikTok,11005,7
+source,subscription_contract_checkout_one,7966,81
+source,294517,7265,15
+source,297148841985,6131,1
+source,2666123,4924,1
+source,802226177,3430,1
+source,1662707,3322,63
+source,1424624,3029,57
+source,1593475073,2924,1
+source,274629623809,2720,58
+source,1528379,2364,5
+source,1594064897,2352,1
+source,2376822,2205,10
+source,pos,1707,38
+source,5071667201,1657,1
+source,3712961,1600,6
+source,1622947,1441,4
+source,326615465985,1366,1
+source,3371875,1351,1
+source,Matrixify App,1212,5
+source,418939764737,1182,1
+source,3591111,1074,1
+source,4901177,1068,2
+source,281589645313,1045,29
+source,241316593665,1000,1
+source,266886676481,982,1
+source,63937609729,959,1
+source,5071699969,926,1
+source,1758145,849,1
+source,36534779905,842,1
+source,163860512769,838,1
+source,201876176897,726,3
+source,343510450177,701,1
+source,29420453889,687,1
+source,2612735,675,4
+source,4137415,670,9
+source,322195521537,670,1
+source,269010993153,648,1
+source,342207463425,630,1
+source,261112594433,607,1
+source,290002305025,559,1
+source,245005058049,537,1
+source,384147521537,522,1
+source,57672597505,451,6
+source,364648759297,436,1
+source,285701931009,429,1
+source,328141111297,429,1
+source,395033149441,404,1
+source,280440700929,401,1
+source,243141967873,396,1
+source,324586405889,374,1
+source,334217904129,361,1
+source,175737896961,341,1
+source,272558227457,337,1
+source,285423173633,336,1
+source,134273040385,329,1
+source,74737483777,324,1
+source,365652869121,318,1
+source,389512036353,312,1
+source,259062333441,269,1
+source,exchange,259,5
+source,341262598145,255,11
+source,96919126017,251,1
+source,3624803,226,4
+source,394501816321,207,1
+source,283544027137,200,1
+source,398132543489,198,1
+source,347808333825,197,1
+source,296924020737,195,1
+source,373948678145,194,1
+source,channel:2490437,187,1
+source,438305423361,184,1
+source,2926387,184,2
+source,375719821313,176,3
+source,credit,165,4
+source,5683213,165,5
+source,146484625409,164,1
+source,191430131713,161,1
+source,292572659713,157,2
+source,6772477,153,1
+source,303975464961,150,1
+source,258827681793,149,1
+source,3070771,142,1
+source,channel:229412,140,1
+source,152610275329,140,1
+source,2919509,137,3
+source,4862993,133,3
+source,81475338241,129,1
+source,389560664065,129,1
+source,421327142913,127,1
+source,amazon-us,127,2
+source,channel:65747,122,1
+source,385299906561,121,1
+source,10172497921,119,1
+source,6495281,119,1
+source,3207815,118,2
+source,Zapier (A8),115,1
+source,channel:9863266,110,1
+source,410817789953,108,1
+source,377872973825,108,1
+source,209272504321,108,1
+source,Zest,107,2
+source,51726778369,105,1
+source,119232397313,105,1
+source,428352929793,104,1
+source,96351322113,103,1
+source,407475748865,100,1
+source,384103645185,97,1
+source,194801303553,97,1
+source,270783905793,94,1
+source,373891334145,91,1
+source,grin,87,2
+source,5179565,87,4
+source,288049168385,85,1
+source,234789306369,84,1
+source,channel:3178582,84,1
+source,310540304385,83,1
+source,6d8dd531-7763-4646-8971-9b124d559e62,81,1
+source,198258393089,79,1
+source,channel:786569,78,1
+source,64897187841,78,1
+source,246639001601,73,1
+source,channel:131183,72,1
+source,68209967105,70,1
+source,429212925953,68,1
+source,427219877889,68,1
+source,407903010817,67,1
+source,278346661889,66,1
+source,112990257153,66,1
+source,285560176641,65,1
+source,310573760513,63,1
+source,198303350785,62,2
+source,341280555009,62,1
+source,264090451969,61,1
+source,shopify-collective-automatic-payments,61,2
+source,199223672833,58,1
+source,3307775,57,1
+source,394201792513,56,1
+source,362761912321,55,1
+source,235348295681,55,1
+source,284905897985,54,1
+source,214360719361,54,1
+source,343632609281,53,1
+source,152949653505,52,1
+source,127804866561,51,1
+source,191564775425,49,1
+source,342122397697,48,1
+source,383886655489,48,1
+source,channel:1769645,48,1
+source,248650039297,46,1
+source,163239362561,46,1
+source,75919917057,46,3
+source,245076492289,45,1
+source,157897228289,44,1
+source,213490761729,43,1
+source,7083425793,42,3
+source,195339878401,42,1
+source,379812118529,41,1
+source,75374624769,41,1
+source,264771764225,41,1
+source,426896687105,40,1
+source,336168517633,40,1
+source,413168730113,40,2
+source,116649,39,1
+source,375945003009,39,1
+source,396098502657,39,1
+source,3890849,38,26
+source,422182780929,36,1
+source,88312,36,2
+source,46186627073,35,1
+source,304834707457,35,1
+source,438247915521,35,1
+source,1520611,34,6
+source,5640587,34,1
+source,351404195841,32,1
+source,amazon,31,3
+source,276393590785,31,1
+source,channel:16843074,31,1
+source,313740230657,31,1
+source,338327896065,29,1
+source,172033671169,28,3
+source,273051615233,28,1
+source,2775569,27,5
+source,Collabs.io/Subkit,26,1
+source,276832092161,26,1
+source,203374657537,26,1
+source,400209739777,26,1
+source,5556303,24,2
+source,419009921025,24,1
+source,channel:589926,24,1
+source,channel:20414511,23,1
+source,309458108417,22,1
+source,407951441921,21,1
+source,3094345,20,1
+source,333854539777,20,1
+tag,signifyd approved,120066,12
+tag,ordergroove subscription order,111081,5
+tag,prepaid fulfillment order,109386,3
+tag,nofraud_skip,55304,41
+tag,free sample,53438,93
+tag,tiktok shop,51916,33
+tag,shipped by seller,47992,91
+tag,nofraud_merchantskip,32098,11
+tag,subscription,24954,73
+tag,shopmy,22079,104
+tag,tiktok,21206,26
+tag,lookbook,20843,98
+tag,prepaid,19157,8
+tag,subscription recurring order,19047,75
+tag,shipped by tiktok,10048,17
+tag,affiliate sample,6929,3
+tag,delivered,6816,8
+tag,replacement,6679,76
+tag,sent-to-wms,6355,13
+tag,fulfillment upgraded to tiktok shipping,6254,15
+tag,redo-exchange-ready,5926,17
+tag,sample order,4755,4
+tag,subscription first order,4445,47
+tag,exchange,4223,33
+tag,simple bundles - bundle order,4199,7
+tag,residential,3985,13
+tag,$0 order,3927,3
+tag,inveterate-purchase,3776,8
+tag,nofraud_error,3617,4
+tag,free,3026,6
+tag,sample-request,2732,58
+tag,trybe,2731,58
+tag,first order,2554,14
+tag,exported,2529,9
+tag,synced,2474,3
+tag,free shipping,2412,11
+tag,dcl-ln,2407,3
+tag,grin,2293,11
+tag,replacement order,2289,41
+tag,zero_lottery,2179,22
+tag,tiktokshop,2149,3
+tag,superfiliate seeding gift redeemed,1833,19
+tag,live giveaway,1800,20
+tag,online store,1761,18
+tag,warranty replacement,1622,3
+tag,tiktok-fbm,1576,3
+tag,uncaptured,1551,13
+tag,sample,1389,15
+tag,nofraud_pass,1368,25
+tag,standard shipping,1363,4
+tag,globale::approved,1333,21
+tag,replacement-order,1192,7
+tag,warranty,1173,10
+tag,influencer,1127,36
+tag,globale::replacement,1120,10
+tag,member,1110,3
+tag,evereye_unprocessed,1092,4
+tag,stp_campaign,1045,29
+tag,ltk_gift,1045,29
+tag,redo_exchange,958,5
+tag,deliverydefense risk level: low,925,7
+tag,deliverydefense risk level: very low,909,6
+tag,no-returns,891,4
+tag,rivo-member-purchase,759,7
+tag,standard,738,6
+tag,devotion-gifted,732,4
+tag,refund,721,58
+tag,redo,721,3
+tag,carrier mapping missing,703,8
+tag,web,701,3
+tag,zero refund,683,57
+tag,frate-exchange,682,4
+tag,op-reorder,668,5
+tag,marketing,665,20
+tag,aspireiq,643,8
+tag,reship,643,9
+tag,customer service,633,7
+tag,deliverydefense risk level: high,616,7
+tag,source:dtc,590,5
+tag,[],585,4
+tag,manual,567,4
+tag,imported complete by webbee,556,4
+tag,deliverydefense risk level: medium,542,7
+tag,pr sample,537,3
+tag,erp,535,4
+tag,october gifting lookbook,514,4
+tag,seeding,492,4
+tag,sample conversion,478,3
+tag,age verified,473,5
+tag,flexport fulfillment,469,4
+tag,corso-reorder,462,5
+tag,new customer,461,5
+tag,rivo,456,20
+tag,point of sale,455,6
+tag,skeepers,451,6
+tag,nofraud processed,448,3
+tag,pre-order,418,10
+tag,pr,397,11
+tag,influencer order,389,3
+tag,onbrand,383,3

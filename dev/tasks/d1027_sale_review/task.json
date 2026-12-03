@@ -1,0 +1,57 @@
+{
+ "id": "d1027_sale_review",
+ "split": "dev",
+ "world": 1027,
+ "store": "w1027",
+ "store_zip": "dev/stores/w1027.zip",
+ "store_orders": 8322,
+ "track": "operations",
+ "family": "sale_review",
+ "title": "Memorial Day Sale review by product type",
+ "fields": [
+  {
+   "name": "units_nursery",
+   "type": "int"
+  },
+  {
+   "name": "units_sleepwear",
+   "type": "int"
+  },
+  {
+   "name": "units_swaddles",
+   "type": "int"
+  },
+  {
+   "name": "units_feeding",
+   "type": "int"
+  },
+  {
+   "name": "units_gift_sets",
+   "type": "int"
+  },
+  {
+   "name": "sales_nursery",
+   "type": "money"
+  },
+  {
+   "name": "sales_sleepwear",
+   "type": "money"
+  },
+  {
+   "name": "sales_swaddles",
+   "type": "money"
+  },
+  {
+   "name": "sales_feeding",
+   "type": "money"
+  },
+  {
+   "name": "sales_gift_sets",
+   "type": "money"
+  }
+ ],
+ "draw": "adversarial",
+ "control": false,
+ "key": "dev/tasks/d1027_sale_review/key/answer_key.json",
+ "solution": "dev/tasks/d1027_sale_review/SOLUTION.md"
+}

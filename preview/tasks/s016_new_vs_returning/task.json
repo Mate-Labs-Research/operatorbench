@@ -1,0 +1,35 @@
+{
+ "id": "s016_new_vs_returning",
+ "split": "preview",
+ "world": 16,
+ "store": "w016",
+ "store_zip": "preview/stores/w016.zip",
+ "store_orders": 11739,
+ "track": "customers",
+ "family": "new_vs_returning",
+ "title": "New versus returning customers in November 2026",
+ "fields": [
+  {
+   "name": "new_customers",
+   "type": "int"
+  },
+  {
+   "name": "returning_customers",
+   "type": "int"
+  },
+  {
+   "name": "new_customer_orders",
+   "type": "int"
+  },
+  {
+   "name": "new_customer_product_sales",
+   "type": "money"
+  },
+  {
+   "name": "returning_customer_product_sales",
+   "type": "money"
+  }
+ ],
+ "matched": true,
+ "key": "preview/tasks/s016_new_vs_returning/key/answer_key.json"
+}

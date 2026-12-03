@@ -1,0 +1,35 @@
+{
+ "id": "s012_new_vs_returning",
+ "split": "preview",
+ "world": 12,
+ "store": "w012",
+ "store_zip": "preview/stores/w012.zip",
+ "store_orders": 8351,
+ "track": "customers",
+ "family": "new_vs_returning",
+ "title": "New versus returning customers in September 2026",
+ "fields": [
+  {
+   "name": "new_customers",
+   "type": "int"
+  },
+  {
+   "name": "returning_customers",
+   "type": "int"
+  },
+  {
+   "name": "new_customer_orders",
+   "type": "int"
+  },
+  {
+   "name": "new_customer_product_sales",
+   "type": "money"
+  },
+  {
+   "name": "returning_customer_product_sales",
+   "type": "money"
+  }
+ ],
+ "matched": true,
+ "key": "preview/tasks/s012_new_vs_returning/key/answer_key.json"
+}

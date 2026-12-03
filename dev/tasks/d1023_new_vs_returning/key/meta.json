@@ -1,0 +1,34 @@
+{
+ "id": "d1023_new_vs_returning",
+ "world": 1023,
+ "split": "dev",
+ "family": "new_vs_returning",
+ "title": "New versus returning customers in July 2026",
+ "tests": "First paid order across the store's whole history; paid orders only.",
+ "track": "customers",
+ "store": "Synthetic store: Wellness supplements brand in the US, on Eastern time, selling in USD; moved to this platform on May 11, 2026 and imported its order history; runs returns through a portal that keeps a $7.50 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "supplements",
+ "export_at": "2026-12-02T04:34:00+00:00",
+ "orders": 24071,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "new_customers": 1580,
+  "returning_customers": 932,
+  "new_customer_orders": 1675,
+  "new_customer_product_sales": 148633.35,
+  "returning_customer_product_sales": 80673.39
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "imported",
+  "store_time",
+  "cancel_refund",
+  "kept_refund",
+  "return_status",
+  "paid_status",
+  "order_count"
+ ]
+}

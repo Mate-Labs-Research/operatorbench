@@ -1,0 +1,30 @@
+{
+ "id": "d1005_disputes_quarter",
+ "world": 1005,
+ "split": "dev",
+ "family": "disputes_quarter",
+ "title": "Disputes opened in this quarter so far (October 1, 2026 through now)",
+ "tests": "Dispute fees are kept even on won disputes; open disputes in two statuses; refunds that failed or were swaps do not make an order refunded; the store can lose twice.",
+ "track": "finance",
+ "store": "Synthetic store: Wellness supplements brand in the US, on Mountain time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "supplements",
+ "export_at": "2026-12-01T15:46:00+00:00",
+ "orders": 22798,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "disputes_opened": 25,
+  "disputes_lost": 6,
+  "lost_cost": 760.86,
+  "disputes_still_open": 18,
+  "still_open_amount": 2411.77,
+  "refunded_before_dispute": 3,
+  "refunded_before_dispute_cost": 678.02
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "dispute_fee"
+ ]
+}

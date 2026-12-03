@@ -1,0 +1,32 @@
+{
+ "id": "d1018_payout_reconciliation",
+ "world": 1018,
+ "split": "dev",
+ "family": "payout_reconciliation",
+ "title": "Card payouts that landed in May 2026",
+ "tests": "Payouts by the day they landed; a rejected payout's sales reach the bank inside a later payout; payouts carry the previous month's sales; dispute fees sit apart from disputed amounts.",
+ "track": "finance",
+ "store": "Synthetic store: Cookware brand in the US, on Eastern time, selling in USD; runs returns through a portal that keeps a $7.50 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "kitchen",
+ "export_at": "2026-12-01T19:31:00+00:00",
+ "orders": 8283,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "deposited": 271687.1,
+  "card_sales_from_month_orders": 297821.96,
+  "card_sales_from_earlier_orders": 0.0,
+  "processing_fees": 8987.63,
+  "refunds": 16755.67,
+  "chargebacks": 331.56
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "payout_sent",
+  "payout_month",
+  "dispute_fee"
+ ]
+}

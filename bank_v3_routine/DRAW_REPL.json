@@ -1,0 +1,47 @@
+{
+ "replacements": [
+  {
+   "task": "r107",
+   "replaces": "r43",
+   "family": "R5",
+   "currency": "USD",
+   "orders_90d": 25880,
+   "checks": {
+    "tax": 8577.76,
+    "scanned_orders": 9443.0,
+    "codes": 400.0,
+    "txns": 9899.0,
+    "orders": 9616.0
+   }
+  },
+  {
+   "task": "r108",
+   "replaces": "r83",
+   "family": "R5",
+   "currency": "USD",
+   "orders_90d": 25235,
+   "checks": {
+    "tax": 5899.55,
+    "scanned_orders": 7169.0,
+    "codes": 164.0,
+    "txns": 14201.0,
+    "orders": 7240.0
+   }
+  },
+  {
+   "task": "r109",
+   "replaces": "r105",
+   "family": "R6",
+   "currency": "USD",
+   "orders_90d": 49765,
+   "checks": {
+    "tax": 67359.64,
+    "scanned_orders": 11494.0,
+    "codes": 510.0,
+    "txns": 16562.0,
+    "orders": 18981.0
+   }
+  }
+ ],
+ "skips": []
+}

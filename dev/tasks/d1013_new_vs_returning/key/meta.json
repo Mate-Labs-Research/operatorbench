@@ -1,0 +1,32 @@
+{
+ "id": "d1013_new_vs_returning",
+ "world": 1013,
+ "split": "dev",
+ "family": "new_vs_returning",
+ "title": "New versus returning customers in November 2026",
+ "tests": "First paid order across the store's whole history; paid orders only.",
+ "track": "customers",
+ "store": "Synthetic store: Footwear brand in the US, on Mountain time, selling in USD; runs returns through a portal; authorizes cards at checkout and captures them when orders ship.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "footwear",
+ "export_at": "2026-12-01T09:44:00+00:00",
+ "orders": 5839,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "new_customers": 791,
+  "returning_customers": 84,
+  "new_customer_orders": 809,
+  "new_customer_product_sales": 140229.87,
+  "returning_customer_product_sales": 14637.15
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "kept_refund",
+  "return_status",
+  "paid_status",
+  "order_count"
+ ]
+}

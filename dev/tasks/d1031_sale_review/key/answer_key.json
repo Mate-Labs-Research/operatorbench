@@ -1,0 +1,54 @@
+{
+ "fields": [
+  {
+   "name": "units_boots",
+   "type": "int",
+   "truth": 639
+  },
+  {
+   "name": "units_sneakers",
+   "type": "int",
+   "truth": 307
+  },
+  {
+   "name": "units_sandals",
+   "type": "int",
+   "truth": 349
+  },
+  {
+   "name": "units_care",
+   "type": "int",
+   "truth": 307
+  },
+  {
+   "name": "units_no_product_type",
+   "type": "int",
+   "truth": 24
+  },
+  {
+   "name": "sales_boots",
+   "type": "money",
+   "truth": 111831.07
+  },
+  {
+   "name": "sales_sneakers",
+   "type": "money",
+   "truth": 34198.59
+  },
+  {
+   "name": "sales_sandals",
+   "type": "money",
+   "truth": 23007.24
+  },
+  {
+   "name": "sales_care",
+   "type": "money",
+   "truth": 5231.69
+  },
+  {
+   "name": "sales_no_product_type",
+   "type": "money",
+   "truth": 1272.4
+  }
+ ]
+}

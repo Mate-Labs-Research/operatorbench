@@ -1,0 +1,49 @@
+{
+ "id": "d1005_welcome_codes",
+ "split": "dev",
+ "world": 1005,
+ "store": "w1005",
+ "store_zip": "dev/stores/w1005.zip",
+ "store_orders": 22798,
+ "track": "customers",
+ "family": "welcome_codes",
+ "title": "Which welcome code brings in better customers",
+ "fields": [
+  {
+   "name": "start15_new_customers",
+   "type": "int"
+  },
+  {
+   "name": "start15_avg_basket",
+   "type": "money"
+  },
+  {
+   "name": "start15_discount_total",
+   "type": "money"
+  },
+  {
+   "name": "start15_repeat_60d_pct",
+   "type": "percent"
+  },
+  {
+   "name": "welcome15_new_customers",
+   "type": "int"
+  },
+  {
+   "name": "welcome15_avg_basket",
+   "type": "money"
+  },
+  {
+   "name": "welcome15_discount_total",
+   "type": "money"
+  },
+  {
+   "name": "welcome15_repeat_60d_pct",
+   "type": "percent"
+  }
+ ],
+ "draw": "adversarial",
+ "control": false,
+ "key": "dev/tasks/d1005_welcome_codes/key/answer_key.json",
+ "solution": "dev/tasks/d1005_welcome_codes/SOLUTION.md"
+}

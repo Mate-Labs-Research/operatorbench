@@ -1,0 +1,54 @@
+{
+ "fields": [
+  {
+   "name": "units_serums",
+   "type": "int",
+   "truth": 257
+  },
+  {
+   "name": "units_moisturizers",
+   "type": "int",
+   "truth": 97
+  },
+  {
+   "name": "units_cleansers",
+   "type": "int",
+   "truth": 123
+  },
+  {
+   "name": "units_sun_care",
+   "type": "int",
+   "truth": 93
+  },
+  {
+   "name": "units_kits",
+   "type": "int",
+   "truth": 19
+  },
+  {
+   "name": "sales_serums",
+   "type": "money",
+   "truth": 13296.31
+  },
+  {
+   "name": "sales_moisturizers",
+   "type": "money",
+   "truth": 4398.72
+  },
+  {
+   "name": "sales_cleansers",
+   "type": "money",
+   "truth": 3212.04
+  },
+  {
+   "name": "sales_sun_care",
+   "type": "money",
+   "truth": 2839.47
+  },
+  {
+   "name": "sales_kits",
+   "type": "money",
+   "truth": 1653.0
+  }
+ ]
+}

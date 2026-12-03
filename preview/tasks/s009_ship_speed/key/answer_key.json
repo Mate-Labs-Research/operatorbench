@@ -1,0 +1,19 @@
+{
+ "fields": [
+  {
+   "name": "orders",
+   "type": "int",
+   "truth": 864
+  },
+  {
+   "name": "first_parcel_within_3_business_days_pct",
+   "type": "percent",
+   "truth": 93.17
+  },
+  {
+   "name": "not_fully_sent_by_cutoff",
+   "type": "int",
+   "truth": 2
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "id": "d1013_sale_review",
+ "world": 1013,
+ "split": "dev",
+ "family": "sale_review",
+ "title": "Memorial Day Sale review by product type",
+ "tests": "Sets recorded as component pieces; unpaid add-ons; replacements typed in by hand.",
+ "track": "operations",
+ "store": "Synthetic store: Footwear brand in the US, on Mountain time, selling in USD; runs returns through a portal; authorizes cards at checkout and captures them when orders ship.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "footwear",
+ "export_at": "2026-12-01T09:44:00+00:00",
+ "orders": 5839,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "units_boots": 93,
+  "units_sandals": 134,
+  "units_sneakers": 79,
+  "units_care": 101,
+  "sales_boots": 15647.16,
+  "sales_sandals": 8618.75,
+  "sales_sneakers": 7643.17,
+  "sales_care": 1670.4
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "paid_status"
+ ]
+}

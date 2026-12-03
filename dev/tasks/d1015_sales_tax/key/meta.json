@@ -1,0 +1,36 @@
+{
+ "id": "d1015_sales_tax",
+ "world": 1015,
+ "split": "dev",
+ "family": "sales_tax",
+ "title": "Sales tax by state for November 2026",
+ "tests": "Tax customers really paid, by shipping state, less tax really given back.",
+ "track": "finance",
+ "store": "Synthetic store: Haircare brand in the US, on Arizona time, selling in USD; runs returns through a portal that keeps a $5.00 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "haircare",
+ "export_at": "2026-12-02T00:41:00+00:00",
+ "orders": 27582,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "sales_tax_ca": 3482.6,
+  "sales_tax_fl": 1704.07,
+  "sales_tax_tx": 1670.27,
+  "sales_tax_pa": 1182.21,
+  "sales_tax_ny": 959.86,
+  "sales_tax_nj": 774.12,
+  "sales_tax_oh": 680.19,
+  "sales_tax_ga": 646.73,
+  "sales_tax_wa": 642.92,
+  "sales_tax_il": 628.6,
+  "sales_tax_other_states": 7539.72,
+  "sales_tax_total": 19911.29
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "failed_refund",
+  "store_time"
+ ]
+}

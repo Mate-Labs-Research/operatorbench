@@ -1,0 +1,29 @@
+{
+ "id": "d1018_effective_fee_rate",
+ "world": 1018,
+ "split": "dev",
+ "family": "effective_fee_rate",
+ "title": "What card payments cost us in September 2026",
+ "tests": "Card charges by the day the card was charged; card processor only; cross-border and in-person rates; fees are not returned on refunds.",
+ "track": "finance",
+ "store": "Synthetic store: Cookware brand in the US, on Eastern time, selling in USD; runs returns through a portal that keeps a $7.50 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "kitchen",
+ "export_at": "2026-12-01T19:31:00+00:00",
+ "orders": 8283,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "card_charges": 447986.83,
+  "processing_fees": 13451.54,
+  "effective_rate_pct": 3.0,
+  "card_charges_shipped_abroad": 11724.02
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "payout_sent",
+  "order_date"
+ ]
+}

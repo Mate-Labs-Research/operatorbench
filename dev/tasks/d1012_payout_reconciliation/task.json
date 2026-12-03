@@ -1,0 +1,41 @@
+{
+ "id": "d1012_payout_reconciliation",
+ "split": "dev",
+ "world": 1012,
+ "store": "w1012",
+ "store_zip": "dev/stores/w1012_payments.zip",
+ "store_orders": 25618,
+ "track": "finance",
+ "family": "payout_reconciliation",
+ "title": "Card payouts that landed in September 2026",
+ "fields": [
+  {
+   "name": "deposited",
+   "type": "money"
+  },
+  {
+   "name": "card_sales_from_month_orders",
+   "type": "money"
+  },
+  {
+   "name": "card_sales_from_earlier_orders",
+   "type": "money"
+  },
+  {
+   "name": "processing_fees",
+   "type": "money"
+  },
+  {
+   "name": "refunds",
+   "type": "money"
+  },
+  {
+   "name": "chargebacks",
+   "type": "money"
+  }
+ ],
+ "draw": "adversarial",
+ "control": false,
+ "key": "dev/tasks/d1012_payout_reconciliation/key/answer_key.json",
+ "solution": "dev/tasks/d1012_payout_reconciliation/SOLUTION.md"
+}

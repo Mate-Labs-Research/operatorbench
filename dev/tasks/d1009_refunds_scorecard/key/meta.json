@@ -1,0 +1,30 @@
+{
+ "id": "d1009_refunds_scorecard",
+ "world": 1009,
+ "split": "dev",
+ "family": "refunds_scorecard",
+ "title": "Refund scorecard for June 2026",
+ "tests": "Money really collected and really paid back; hand-typed payments and failed refunds.",
+ "track": "finance",
+ "store": "Synthetic store: Baby and nursery brand in the US, on Central time, selling in USD; runs returns through a portal that keeps a $7.50 fee on refunds to card; authorizes cards at checkout and captures them when orders ship.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "baby",
+ "export_at": "2026-12-01T17:50:00+00:00",
+ "orders": 17565,
+ "draw": "natural",
+ "trap_blind_answer": {
+  "paid_orders": 1871,
+  "collected": 131898.5,
+  "refunded_to_payment": 554.96,
+  "store_credit_issued": 0.0,
+  "refund_rate_pct": 0.42,
+  "store_credit_share_pct": 0.0
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "paid_status"
+ ]
+}

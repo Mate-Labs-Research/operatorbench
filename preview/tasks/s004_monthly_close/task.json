@@ -1,0 +1,43 @@
+{
+ "id": "s004_monthly_close",
+ "split": "preview",
+ "world": 4,
+ "store": "w004",
+ "store_zip": "preview/stores/w004.zip",
+ "store_orders": 10743,
+ "track": "finance",
+ "family": "monthly_close",
+ "title": "Sales summary for September 2026",
+ "fields": [
+  {
+   "name": "orders",
+   "type": "int"
+  },
+  {
+   "name": "gross_sales",
+   "type": "money"
+  },
+  {
+   "name": "discounts",
+   "type": "money"
+  },
+  {
+   "name": "returns",
+   "type": "money"
+  },
+  {
+   "name": "net_sales",
+   "type": "money"
+  },
+  {
+   "name": "shipping",
+   "type": "money"
+  },
+  {
+   "name": "gift_card_sales",
+   "type": "money"
+  }
+ ],
+ "matched": true,
+ "key": "preview/tasks/s004_monthly_close/key/answer_key.json"
+}

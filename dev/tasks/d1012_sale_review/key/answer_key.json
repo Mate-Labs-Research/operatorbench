@@ -1,0 +1,64 @@
+{
+ "fields": [
+  {
+   "name": "units_no_product_type",
+   "type": "int",
+   "truth": 595
+  },
+  {
+   "name": "units_equipment",
+   "type": "int",
+   "truth": 239
+  },
+  {
+   "name": "units_mats",
+   "type": "int",
+   "truth": 445
+  },
+  {
+   "name": "units_recovery",
+   "type": "int",
+   "truth": 140
+  },
+  {
+   "name": "units_apparel",
+   "type": "int",
+   "truth": 118
+  },
+  {
+   "name": "units_kits",
+   "type": "int",
+   "truth": 23
+  },
+  {
+   "name": "sales_no_product_type",
+   "type": "money",
+   "truth": 37504.93
+  },
+  {
+   "name": "sales_equipment",
+   "type": "money",
+   "truth": 33327.93
+  },
+  {
+   "name": "sales_mats",
+   "type": "money",
+   "truth": 28126.19
+  },
+  {
+   "name": "sales_recovery",
+   "type": "money",
+   "truth": 12299.18
+  },
+  {
+   "name": "sales_apparel",
+   "type": "money",
+   "truth": 4620.48
+  },
+  {
+   "name": "sales_kits",
+   "type": "money",
+   "truth": 1411.64
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "id": "d1030_sale_review",
+ "world": 1030,
+ "split": "dev",
+ "family": "sale_review",
+ "title": "Memorial Day Sale review by product type",
+ "tests": "Sets recorded as component pieces; unpaid add-ons; replacements typed in by hand.",
+ "track": "operations",
+ "store": "Synthetic store: Home fitness brand in Canada, on Atlantic time, selling in CAD; runs returns through a portal.",
+ "country": "CA",
+ "currency": "CAD",
+ "vertical": "fitness",
+ "export_at": "2026-12-01T20:05:00+00:00",
+ "orders": 22678,
+ "draw": "natural",
+ "trap_blind_answer": {
+  "units_equipment": 550,
+  "units_recovery": 532,
+  "units_apparel": 621,
+  "units_mats": 341,
+  "units_kits": 120,
+  "units_qa": 1,
+  "sales_equipment": 82467.39,
+  "sales_recovery": 73257.52,
+  "sales_apparel": 31480.9,
+  "sales_mats": 21453.6,
+  "sales_kits": 1710.0,
+  "sales_qa": 0.01
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "set_pieces",
+  "store_time",
+  "no_feed",
+  "paid_status"
+ ]
+}

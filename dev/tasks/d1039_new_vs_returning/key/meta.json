@@ -1,0 +1,35 @@
+{
+ "id": "d1039_new_vs_returning",
+ "world": 1039,
+ "split": "dev",
+ "family": "new_vs_returning",
+ "title": "New versus returning customers in November 2026",
+ "tests": "First paid order across the store's whole history; paid orders only.",
+ "track": "customers",
+ "store": "Synthetic store: Skincare brand in the US, on Eastern time, selling in USD.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "skincare",
+ "export_at": "2026-12-01T03:46:00+00:00",
+ "orders": 22224,
+ "draw": "natural",
+ "trap_blind_answer": {
+  "new_customers": 1819,
+  "returning_customers": 3020,
+  "new_customer_orders": 1905,
+  "new_customer_product_sales": 114775.7,
+  "returning_customer_product_sales": 215994.27
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "addon",
+  "store_time",
+  "cancel_refund",
+  "kept_refund",
+  "return_status",
+  "no_feed",
+  "paid_status",
+  "order_count"
+ ]
+}

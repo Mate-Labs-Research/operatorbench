@@ -1,0 +1,29 @@
+{
+ "id": "d1009_effective_fee_rate",
+ "world": 1009,
+ "split": "dev",
+ "family": "effective_fee_rate",
+ "title": "What card payments cost us in August 2026",
+ "tests": "Card charges by the day the card was charged; card processor only; cross-border and in-person rates; fees are not returned on refunds.",
+ "track": "finance",
+ "store": "Synthetic store: Baby and nursery brand in the US, on Central time, selling in USD; runs returns through a portal that keeps a $7.50 fee on refunds to card; authorizes cards at checkout and captures them when orders ship.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "baby",
+ "export_at": "2026-12-01T17:50:00+00:00",
+ "orders": 17565,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "card_charges": 141543.16,
+  "processing_fees": 4666.56,
+  "effective_rate_pct": 3.3,
+  "card_charges_shipped_abroad": 0.0
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "payout_sent",
+  "order_date"
+ ]
+}

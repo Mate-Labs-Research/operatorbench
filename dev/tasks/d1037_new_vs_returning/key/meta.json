@@ -1,0 +1,34 @@
+{
+ "id": "d1037_new_vs_returning",
+ "world": 1037,
+ "split": "dev",
+ "family": "new_vs_returning",
+ "title": "New versus returning customers in June 2026",
+ "tests": "First paid order across the store's whole history; paid orders only.",
+ "track": "customers",
+ "store": "Synthetic store: Outdoor bags and gear brand in the US, on Arizona time, selling in USD; runs returns through a portal that keeps a $10.00 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "outdoor",
+ "export_at": "2026-11-30T11:01:00+00:00",
+ "orders": 23592,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "new_customers": 1378,
+  "returning_customers": 749,
+  "new_customer_orders": 1532,
+  "new_customer_product_sales": 241688.02,
+  "returning_customer_product_sales": 121493.66
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "store_time",
+  "cancel_refund",
+  "kept_refund",
+  "return_status",
+  "no_feed",
+  "paid_status",
+  "order_count"
+ ]
+}

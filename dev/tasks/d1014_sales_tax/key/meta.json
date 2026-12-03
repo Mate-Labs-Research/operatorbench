@@ -1,0 +1,34 @@
+{
+ "id": "d1014_sales_tax",
+ "world": 1014,
+ "split": "dev",
+ "family": "sales_tax",
+ "title": "Sales tax by state for November 2026",
+ "tests": "Tax customers really paid, by shipping state, less tax really given back.",
+ "track": "finance",
+ "store": "Synthetic store: Home and garden retailer in the US, on Mountain time, selling in USD; runs returns through a portal.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "garden",
+ "export_at": "2026-12-01T02:33:00+00:00",
+ "orders": 21023,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "sales_tax_tx": 5840.62,
+  "sales_tax_ca": 4137.75,
+  "sales_tax_il": 2408.56,
+  "sales_tax_oh": 2331.89,
+  "sales_tax_fl": 2008.8,
+  "sales_tax_pa": 1786.64,
+  "sales_tax_nc": 1644.29,
+  "sales_tax_tn": 1519.93,
+  "sales_tax_other_states": 13100.58,
+  "sales_tax_total": 34779.06
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "swap",
+  "store_time"
+ ]
+}

@@ -1,0 +1,297 @@
+task,family,draw,mechanisms,fields,fields_equal_trap_blind,all_equal_trap_blind,fields_equal_key,passes_key
+d1001_monthly_close,monthly_close,natural,store_time return_status paid_status shipping_basis,7,4,False,2,False
+d1001_new_vs_returning,new_vs_returning,adversarial,store_time cancel_refund return_status paid_status order_count,5,0,False,0,False
+d1001_refunds_scorecard,refunds_scorecard,adversarial,store_time cancel_refund paid_status,6,6,True,2,False
+d1001_sale_review,sale_review,adversarial,set_pieces store_time,10,10,True,9,False
+d1001_sales_tax,sales_tax,adversarial,swap store_time,12,12,True,9,False
+d1001_ship_speed,ship_speed,adversarial,unscanned store_time paid_status,3,3,True,0,False
+d1001_welcome_codes,welcome_codes,adversarial,addon store_time cancel_refund paid_status,8,8,True,0,False
+d1002_monthly_close,monthly_close,natural,failed_refund store_time cancel_refund paid_status shipping_basis,7,4,False,1,False
+d1002_new_vs_returning,new_vs_returning,adversarial,failed_refund store_time cancel_refund kept_refund return_status paid_status order_count,5,0,False,0,False
+d1002_refunds_scorecard,refunds_scorecard,adversarial,failed_refund store_time cancel_refund paid_status,6,5,False,2,False
+d1002_sale_review,sale_review,natural,set_pieces store_time paid_status,10,10,True,5,False
+d1002_sales_tax,sales_tax,natural,store_time,8,8,True,8,True
+d1002_ship_speed,ship_speed,adversarial,unscanned store_time paid_status,3,3,True,0,False
+d1002_welcome_codes,welcome_codes,adversarial,store_time cancel_refund paid_status,8,8,True,0,False
+d1003_monthly_close,monthly_close,adversarial,store_time kept_refund return_status paid_status shipping_basis,7,6,False,2,False
+d1003_new_vs_returning,new_vs_returning,natural,store_time kept_refund return_status paid_status order_count,5,0,False,0,False
+d1003_refunds_scorecard,refunds_scorecard,adversarial,store_time shop_cash paid_status,6,3,False,5,False
+d1003_sale_review,sale_review,adversarial,set_pieces store_time paid_status,10,10,True,5,False
+d1003_sales_tax,sales_tax,adversarial,store_time,12,12,True,12,True
+d1003_ship_speed,ship_speed,adversarial,store_time paid_status,3,3,True,1,False
+d1003_welcome_codes,welcome_codes,adversarial,store_time paid_status,8,8,True,0,False
+d1004_monthly_close,monthly_close,adversarial,store_time cancel_refund return_status paid_status shipping_basis,7,4,False,1,False
+d1004_new_vs_returning,new_vs_returning,adversarial,addon store_time cancel_refund kept_refund return_status paid_status order_count,5,0,False,0,False
+d1004_refunds_scorecard,refunds_scorecard,adversarial,store_time cancel_refund paid_status,6,6,True,2,False
+d1004_sale_review,sale_review,adversarial,store_time cancel_refund paid_status,8,8,True,2,False
+d1004_sales_tax,sales_tax,adversarial,failed_refund swap addon store_time,10,8,False,7,False
+d1004_ship_speed,ship_speed,adversarial,unscanned store_time paid_status,3,3,True,0,False
+d1004_welcome_codes,welcome_codes,natural,addon store_time cancel_refund paid_status,8,8,True,2,False
+d1005_monthly_close,monthly_close,adversarial,addon store_time cancel_refund kept_refund return_status paid_status shipping_basis,7,4,False,1,False
+d1005_new_vs_returning,new_vs_returning,adversarial,addon store_time cancel_refund kept_refund return_status paid_status order_count,5,0,False,0,False
+d1005_refunds_scorecard,refunds_scorecard,adversarial,store_time cancel_refund paid_status,6,4,False,2,False
+d1005_sale_review,sale_review,adversarial,addon set_pieces store_time paid_status,8,8,True,3,False
+d1005_sales_tax,sales_tax,natural,swap addon store_time,12,8,False,6,False
+d1005_ship_speed,ship_speed,adversarial,unscanned false_fulfillment store_time paid_status,3,3,True,0,False
+d1005_welcome_codes,welcome_codes,adversarial,addon store_time cancel_refund paid_status,8,8,True,0,False
+d1006_monthly_close,monthly_close,adversarial,store_time cancel_refund kept_refund return_status paid_status shipping_basis,7,4,False,1,False
+d1006_new_vs_returning,new_vs_returning,natural,store_time cancel_refund return_status paid_status order_count,5,0,False,0,False
+d1006_refunds_scorecard,refunds_scorecard,adversarial,store_time cancel_refund shop_cash paid_status,6,1,False,1,False
+d1006_sale_review,sale_review,adversarial,set_pieces store_time cancel_refund paid_status,8,8,True,2,False
+d1006_sales_tax,sales_tax,adversarial,swap store_time,8,8,True,5,False
+d1006_ship_speed,ship_speed,natural,unscanned store_time paid_status,3,3,True,0,False
+d1006_welcome_codes,welcome_codes,natural,store_time cancel_refund paid_status,8,8,True,3,False
+d1007_monthly_close,monthly_close,adversarial,failed_refund store_time cancel_refund kept_refund return_status paid_status shipping_basis,7,4,False,1,False
+d1007_new_vs_returning,new_vs_returning,adversarial,failed_refund store_time cancel_refund kept_refund return_status paid_status order_count,5,0,False,0,False
+d1007_refunds_scorecard,refunds_scorecard,adversarial,failed_refund store_time cancel_refund paid_status,6,3,False,1,False
+d1007_sale_review,sale_review,adversarial,store_time paid_status,8,8,True,4,False
+d1007_sales_tax,sales_tax,adversarial,failed_refund swap store_time,10,10,True,2,False
+d1007_ship_speed,ship_speed,adversarial,unscanned store_time paid_status,3,3,True,0,False
+d1007_welcome_codes,welcome_codes,adversarial,store_time cancel_refund paid_status,8,8,True,3,False
+d1008_monthly_close,monthly_close,adversarial,store_time cancel_refund kept_refund return_status paid_status shipping_basis,7,4,False,2,False
+d1008_new_vs_returning,new_vs_returning,natural,store_time test_flag kept_refund return_status paid_status order_count,5,0,False,0,False
+d1008_refunds_scorecard,refunds_scorecard,adversarial,store_time test_flag paid_status,6,6,True,3,False
+d1008_sale_review,sale_review,adversarial,store_time paid_status,6,6,True,3,False
+d1008_sales_tax,sales_tax,natural,store_time test_flag,10,10,True,8,False
+d1008_ship_speed,ship_speed,adversarial,unscanned store_time paid_status,3,3,True,0,False
+d1008_welcome_codes,welcome_codes,adversarial,addon store_time paid_status,8,8,True,4,False
+d1009_card_approvals,card_approvals,adversarial,approval_status,4,2,False,4,True
+d1009_monthly_close,monthly_close,adversarial,addon store_time paid_status shipping_basis,7,4,False,3,False
+d1009_new_vs_returning,new_vs_returning,adversarial,addon store_time kept_refund return_status paid_status order_count,5,0,False,0,False
+d1009_refunds_scorecard,refunds_scorecard,natural,store_time paid_status,6,6,True,5,False
+d1009_sale_review,sale_review,adversarial,store_time paid_status,8,8,True,4,False
+d1009_sales_tax,sales_tax,adversarial,addon store_time,8,4,False,8,True
+d1009_ship_speed,ship_speed,adversarial,unscanned store_time paid_status,3,3,True,0,False
+d1009_welcome_codes,welcome_codes,adversarial,addon store_time paid_status,8,8,True,1,False
+d1010_monthly_close,monthly_close,natural,store_time return_status paid_status shipping_basis,7,4,False,2,False
+d1010_new_vs_returning,new_vs_returning,adversarial,store_time cancel_refund return_status paid_status order_count,5,0,False,0,False
+d1010_refunds_scorecard,refunds_scorecard,adversarial,store_time cancel_refund paid_status,6,6,True,1,False
+d1010_sale_review,sale_review,adversarial,set_pieces store_time paid_status,10,10,True,5,False
+d1010_sales_tax,sales_tax,adversarial,swap store_time,10,10,True,8,False
+d1010_ship_speed,ship_speed,adversarial,store_time paid_status,3,3,True,1,False
+d1010_welcome_codes,welcome_codes,adversarial,addon store_time paid_status,8,8,True,6,False
+d1011_monthly_close,monthly_close,natural,store_time cancel_refund kept_refund return_status paid_status shipping_basis,7,4,False,1,False
+d1011_new_vs_returning,new_vs_returning,adversarial,store_time cancel_refund kept_refund return_status paid_status order_count,5,0,False,0,False
+d1011_refunds_scorecard,refunds_scorecard,adversarial,store_time cancel_refund shop_cash paid_status,6,3,False,2,False
+d1011_sale_review,sale_review,natural,set_pieces store_time paid_status,8,8,True,4,False
+d1011_sales_tax,sales_tax,adversarial,store_time,8,8,True,8,True
+d1011_ship_speed,ship_speed,adversarial,unscanned store_time paid_status,3,1,False,0,False
+d1011_welcome_codes,welcome_codes,adversarial,addon store_time cancel_refund paid_status,8,8,True,3,False
+d1012_monthly_close,monthly_close,adversarial,store_time cancel_refund return_status paid_status shipping_basis,7,4,False,1,False
+d1012_new_vs_returning,new_vs_returning,adversarial,store_time cancel_refund kept_refund return_status paid_status order_count,5,0,False,0,False
+d1012_refunds_scorecard,refunds_scorecard,adversarial,store_time cancel_refund paid_status,6,6,True,2,False
+d1012_sale_review,sale_review,natural,set_pieces store_time paid_status,10,10,True,5,False
+d1012_sales_tax,sales_tax,adversarial,addon store_time,10,8,False,10,True
+d1012_ship_speed,ship_speed,adversarial,unscanned store_time paid_status,3,3,True,0,False
+d1012_welcome_codes,welcome_codes,adversarial,addon store_time cancel_refund,8,8,True,1,False
+d1013_card_approvals,card_approvals,natural,approval_status,4,0,False,4,True
+d1013_monthly_close,monthly_close,natural,store_time paid_status shipping_basis,7,6,False,4,False
+d1013_new_vs_returning,new_vs_returning,adversarial,store_time return_status paid_status order_count,5,0,False,4,False
+d1013_refunds_scorecard,refunds_scorecard,natural,store_time paid_status,6,6,True,5,False
+d1013_sale_review,sale_review,adversarial,store_time paid_status,8,8,True,7,False
+d1013_sales_tax,sales_tax,natural,store_time,12,12,True,12,True
+d1013_ship_speed,ship_speed,adversarial,unscanned store_time paid_status,3,2,False,0,False
+d1013_welcome_codes,welcome_codes,adversarial,store_time paid_status,8,8,True,6,False
+d1014_monthly_close,monthly_close,adversarial,store_time cancel_refund kept_refund return_status paid_status shipping_basis,7,4,False,1,False
+d1014_new_vs_returning,new_vs_returning,adversarial,store_time cancel_refund kept_refund return_status paid_status order_count,5,0,False,0,False
+d1014_refunds_scorecard,refunds_scorecard,adversarial,store_time cancel_refund paid_status,6,6,True,1,False
+d1014_sale_review,sale_review,adversarial,set_pieces store_time paid_status,8,8,True,4,False
+d1014_sales_tax,sales_tax,adversarial,swap store_time,10,10,True,8,False
+d1014_ship_speed,ship_speed,adversarial,unscanned store_time paid_status,3,3,True,0,False
+d1014_welcome_codes,welcome_codes,adversarial,addon store_time cancel_refund paid_status,8,8,True,2,False
+d1015_monthly_close,monthly_close,adversarial,store_time cancel_refund kept_refund return_status paid_status shipping_basis,7,4,False,1,False
+d1015_new_vs_returning,new_vs_returning,adversarial,store_time cancel_refund kept_refund return_status paid_status order_count,5,0,False,0,False
+d1015_refunds_scorecard,refunds_scorecard,adversarial,store_time cancel_refund paid_status,6,4,False,1,False
+d1015_sale_review,sale_review,adversarial,set_pieces store_time cancel_refund paid_status,10,10,True,4,False
+d1015_sales_tax,sales_tax,adversarial,failed_refund store_time,10,10,True,8,False
+d1015_ship_speed,ship_speed,adversarial,unscanned store_time paid_status,3,3,True,0,False
+d1015_welcome_codes,welcome_codes,natural,store_time cancel_refund paid_status,8,8,True,3,False
+d1016_monthly_close,monthly_close,adversarial,store_time cancel_refund return_status paid_status shipping_basis,7,4,False,3,False
+d1016_new_vs_returning,new_vs_returning,adversarial,store_time paid_status order_count,5,2,False,0,False
+d1016_refunds_scorecard,refunds_scorecard,adversarial,store_time cancel_refund paid_status,6,5,False,1,False
+d1016_sale_review,sale_review,adversarial,set_pieces store_time cancel_refund paid_status,10,10,True,4,False
+d1016_sales_tax,sales_tax,adversarial,store_time,8,8,True,8,True
+d1016_ship_speed,ship_speed,natural,unscanned store_time paid_status,3,3,True,0,False
+d1016_welcome_codes,welcome_codes,natural,addon store_time cancel_refund paid_status,8,8,True,1,False
+d1017_monthly_close,monthly_close,adversarial,store_time kept_refund return_status paid_status shipping_basis,7,4,False,2,False
+d1017_new_vs_returning,new_vs_returning,adversarial,store_time cancel_refund kept_refund return_status paid_status order_count,5,0,False,1,False
+d1017_refunds_scorecard,refunds_scorecard,natural,store_time cancel_refund shop_cash paid_status,6,3,False,2,False
+d1017_sale_review,sale_review,adversarial,store_time paid_status,6,6,True,3,False
+d1017_sales_tax,sales_tax,natural,swap store_time,12,12,True,4,False
+d1017_ship_speed,ship_speed,natural,unscanned store_time paid_status,3,3,True,0,False
+d1017_welcome_codes,welcome_codes,adversarial,store_time paid_status,8,8,True,6,False
+d1018_monthly_close,monthly_close,adversarial,store_time paid_status shipping_basis,7,6,False,4,False
+d1018_new_vs_returning,new_vs_returning,adversarial,store_time cancel_refund kept_refund return_status paid_status order_count,5,0,False,0,False
+d1018_refunds_scorecard,refunds_scorecard,adversarial,store_time cancel_refund paid_status,6,6,True,1,False
+d1018_sale_review,sale_review,natural,set_pieces store_time paid_status,8,8,True,4,False
+d1018_sales_tax,sales_tax,natural,store_time,10,10,True,10,True
+d1018_ship_speed,ship_speed,adversarial,unscanned store_time paid_status,3,3,True,0,False
+d1018_welcome_codes,welcome_codes,adversarial,addon store_time cancel_refund paid_status,8,8,True,2,False
+d1019_monthly_close,monthly_close,natural,store_time cancel_refund return_status paid_status shipping_basis,7,4,False,2,False
+d1019_new_vs_returning,new_vs_returning,natural,store_time cancel_refund return_status paid_status order_count,5,0,False,0,False
+d1019_refunds_scorecard,refunds_scorecard,adversarial,store_time cancel_refund test_flag paid_status,6,6,True,2,False
+d1019_sale_review,sale_review,adversarial,set_pieces store_time paid_status,10,10,True,5,False
+d1019_sales_tax,sales_tax,adversarial,swap store_time,12,12,True,10,False
+d1019_ship_speed,ship_speed,adversarial,unscanned store_time paid_status,3,3,True,1,False
+d1019_welcome_codes,welcome_codes,adversarial,addon store_time cancel_refund paid_status,8,8,True,0,False
+d1020_monthly_close,monthly_close,natural,store_time cancel_refund paid_status shipping_basis,7,4,False,2,False
+d1020_new_vs_returning,new_vs_returning,adversarial,store_time cancel_refund paid_status order_count,5,0,False,0,False
+d1020_refunds_scorecard,refunds_scorecard,adversarial,store_time cancel_refund paid_status,6,6,True,2,False
+d1020_sale_review,sale_review,adversarial,set_pieces store_time paid_status,10,10,True,6,False
+d1020_sales_tax,sales_tax,adversarial,swap store_time,10,10,True,3,False
+d1020_ship_speed,ship_speed,adversarial,unscanned store_time paid_status,3,3,True,0,False
+d1020_welcome_codes,welcome_codes,adversarial,store_time cancel_refund paid_status,8,8,True,4,False
+d1021_monthly_close,monthly_close,adversarial,store_time return_status paid_status shipping_basis,7,4,False,4,False
+d1021_new_vs_returning,new_vs_returning,adversarial,store_time kept_refund return_status paid_status order_count,5,0,False,0,False
+d1021_refunds_scorecard,refunds_scorecard,adversarial,store_time paid_status,6,6,True,5,False
+d1021_sale_review,sale_review,adversarial,set_pieces store_time paid_status,10,10,True,5,False
+d1021_sales_tax,sales_tax,adversarial,swap store_time,10,10,True,8,False
+d1021_ship_speed,ship_speed,adversarial,unscanned store_time paid_status,3,3,True,0,False
+d1021_welcome_codes,welcome_codes,adversarial,paid_status,8,8,True,7,False
+d1022_card_approvals,card_approvals,adversarial,approval_status,4,2,False,4,True
+d1022_monthly_close,monthly_close,adversarial,store_time kept_refund return_status paid_status shipping_basis,7,4,False,1,False
+d1022_new_vs_returning,new_vs_returning,adversarial,store_time test_flag kept_refund return_status paid_status order_count,5,0,False,0,False
+d1022_refunds_scorecard,refunds_scorecard,adversarial,store_time test_flag shop_cash paid_status,6,3,False,2,False
+d1022_sale_review,sale_review,adversarial,store_time paid_status,8,8,True,4,False
+d1022_sales_tax,sales_tax,adversarial,store_time test_flag,10,10,True,7,False
+d1022_ship_speed,ship_speed,adversarial,store_time paid_status,3,3,True,0,False
+d1022_welcome_codes,welcome_codes,adversarial,addon store_time,8,8,True,6,False
+d1023_monthly_close,monthly_close,adversarial,addon store_time kept_refund return_status paid_status shipping_basis,7,4,False,2,False
+d1023_new_vs_returning,new_vs_returning,adversarial,addon store_time kept_refund return_status paid_status order_count,5,0,False,2,False
+d1023_refunds_scorecard,refunds_scorecard,adversarial,store_time shop_cash paid_status,6,3,False,5,False
+d1023_sale_review,sale_review,adversarial,addon set_pieces store_time,8,8,True,5,False
+d1023_sales_tax,sales_tax,adversarial,addon store_time,12,9,False,12,True
+d1023_ship_speed,ship_speed,adversarial,unscanned false_fulfillment store_time paid_status,3,3,True,0,False
+d1023_welcome_codes,welcome_codes,natural,addon store_time cancel_refund paid_status,8,8,True,1,False
+d1024_card_approvals,card_approvals,adversarial,approval_status,4,0,False,4,True
+d1024_monthly_close,monthly_close,adversarial,store_time return_status paid_status shipping_basis,7,4,False,2,False
+d1024_new_vs_returning,new_vs_returning,adversarial,store_time kept_refund return_status paid_status order_count,5,0,False,1,False
+d1024_refunds_scorecard,refunds_scorecard,natural,store_time paid_status,6,6,True,5,False
+d1024_sale_review,sale_review,adversarial,set_pieces store_time paid_status,8,8,True,5,False
+d1024_sales_tax,sales_tax,adversarial,swap store_time,10,10,True,5,False
+d1024_ship_speed,ship_speed,natural,paid_status,3,3,True,2,False
+d1024_welcome_codes,welcome_codes,adversarial,store_time paid_status,8,8,True,6,False
+d1025_monthly_close,monthly_close,adversarial,store_time cancel_refund return_status paid_status shipping_basis,7,4,False,1,False
+d1025_new_vs_returning,new_vs_returning,adversarial,addon store_time cancel_refund kept_refund return_status paid_status order_count,5,0,False,0,False
+d1025_refunds_scorecard,refunds_scorecard,adversarial,store_time cancel_refund paid_status,6,6,True,1,False
+d1025_sale_review,sale_review,adversarial,store_time paid_status,8,8,True,5,False
+d1025_sales_tax,sales_tax,adversarial,swap store_time,8,8,True,6,False
+d1025_ship_speed,ship_speed,adversarial,store_time paid_status,3,3,True,1,False
+d1025_welcome_codes,welcome_codes,adversarial,addon store_time cancel_refund paid_status,8,8,True,0,False
+d1026_monthly_close,monthly_close,adversarial,failed_refund addon store_time kept_refund return_status paid_status shipping_basis,7,4,False,2,False
+d1026_new_vs_returning,new_vs_returning,adversarial,typed_payment failed_refund addon store_time kept_refund return_status paid_status order_count,5,0,False,1,False
+d1026_refunds_scorecard,refunds_scorecard,adversarial,store_time paid_status,6,6,True,5,False
+d1026_sale_review,sale_review,adversarial,store_time paid_status,10,10,True,7,False
+d1026_sales_tax,sales_tax,adversarial,typed_payment failed_refund addon store_time paid_status,10,6,False,6,False
+d1026_ship_speed,ship_speed,adversarial,typed_payment unscanned store_time paid_status,3,3,True,0,False
+d1026_welcome_codes,welcome_codes,adversarial,addon store_time,8,8,True,5,False
+d1027_monthly_close,monthly_close,natural,imported store_time cancel_refund return_status paid_status shipping_basis,7,2,False,1,False
+d1027_new_vs_returning,new_vs_returning,natural,imported store_time cancel_refund return_status paid_status order_count,5,0,False,0,False
+d1027_refunds_scorecard,refunds_scorecard,adversarial,imported store_time cancel_refund paid_status,6,3,False,2,False
+d1027_sale_review,sale_review,adversarial,set_pieces imported store_time cancel_refund paid_status,10,4,False,5,False
+d1027_sales_tax,sales_tax,adversarial,swap addon store_time,10,8,False,5,False
+d1027_ship_speed,ship_speed,adversarial,store_time no_feed paid_status,3,3,True,0,False
+d1027_welcome_codes,welcome_codes,adversarial,cancel_refund paid_status,8,8,True,0,False
+d1028_monthly_close,monthly_close,adversarial,failed_refund store_time cancel_refund kept_refund return_status paid_status shipping_basis,7,4,False,1,False
+d1028_new_vs_returning,new_vs_returning,adversarial,failed_refund store_time cancel_refund kept_refund return_status order_count,5,0,False,1,False
+d1028_refunds_scorecard,refunds_scorecard,adversarial,store_time cancel_refund paid_status,6,6,True,2,False
+d1028_sale_review,sale_review,adversarial,set_pieces store_time cancel_refund,10,10,True,7,False
+d1028_sales_tax,sales_tax,adversarial,addon store_time,12,10,False,12,True
+d1028_ship_speed,ship_speed,adversarial,unscanned store_time paid_status,3,3,True,0,False
+d1028_welcome_codes,welcome_codes,adversarial,addon store_time cancel_refund,8,8,True,2,False
+d1029_card_approvals,card_approvals,adversarial,approval_status,4,0,False,4,True
+d1029_monthly_close,monthly_close,adversarial,store_time kept_refund return_status paid_status shipping_basis,7,4,False,2,False
+d1029_new_vs_returning,new_vs_returning,adversarial,store_time kept_refund return_status paid_status order_count,5,0,False,0,False
+d1029_refunds_scorecard,refunds_scorecard,adversarial,store_time paid_status,6,4,False,3,False
+d1029_sale_review,sale_review,adversarial,set_pieces store_time,8,8,True,7,False
+d1029_sales_tax,sales_tax,adversarial,failed_refund store_time,10,10,True,8,False
+d1029_ship_speed,ship_speed,adversarial,unscanned false_fulfillment store_time paid_status,3,3,True,0,False
+d1029_welcome_codes,welcome_codes,natural,store_time paid_status,8,8,True,6,False
+d1030_monthly_close,monthly_close,adversarial,store_time test_flag kept_refund return_status paid_status shipping_basis,7,4,False,1,False
+d1030_new_vs_returning,new_vs_returning,adversarial,store_time paid_status order_count,5,0,False,0,False
+d1030_refunds_scorecard,refunds_scorecard,natural,store_time test_flag paid_status,6,6,True,1,False
+d1030_sale_review,sale_review,natural,set_pieces store_time paid_status,10,10,True,5,False
+d1030_sales_tax,sales_tax,adversarial,swap store_time,8,8,True,0,False
+d1030_ship_speed,ship_speed,adversarial,unscanned store_time test_flag paid_status,3,3,True,1,False
+d1030_welcome_codes,welcome_codes,adversarial,addon store_time cancel_refund paid_status,8,8,True,2,False
+d1031_monthly_close,monthly_close,adversarial,store_time cancel_refund kept_refund return_status paid_status shipping_basis,7,4,False,2,False
+d1031_new_vs_returning,new_vs_returning,adversarial,typed_payment store_time cancel_refund test_flag kept_refund return_status paid_status order_count,5,0,False,0,False
+d1031_refunds_scorecard,refunds_scorecard,natural,store_time cancel_refund paid_status,6,6,True,2,False
+d1031_sale_review,sale_review,adversarial,addon store_time cancel_refund paid_status,8,8,True,1,False
+d1031_sales_tax,sales_tax,adversarial,addon store_time test_flag,8,6,False,4,False
+d1031_ship_speed,ship_speed,adversarial,typed_payment unscanned store_time test_flag paid_status,3,3,True,0,False
+d1031_welcome_codes,welcome_codes,adversarial,typed_payment addon store_time cancel_refund paid_status,8,8,True,0,False
+d1032_monthly_close,monthly_close,natural,addon store_time cancel_refund return_status shipping_basis,7,4,False,1,False
+d1032_new_vs_returning,new_vs_returning,natural,store_time cancel_refund return_status order_count,5,0,False,0,False
+d1032_refunds_scorecard,refunds_scorecard,adversarial,store_time cancel_refund,6,4,False,1,False
+d1032_sale_review,sale_review,adversarial,set_pieces store_time cancel_refund,8,8,True,5,False
+d1032_sales_tax,sales_tax,adversarial,addon store_time,10,8,False,10,True
+d1032_ship_speed,ship_speed,adversarial,unscanned store_time no_feed,3,3,True,1,False
+d1032_welcome_codes,welcome_codes,adversarial,addon store_time cancel_refund,8,8,True,0,False
+d1033_card_approvals,card_approvals,natural,approval_status,4,0,False,4,True
+d1033_monthly_close,monthly_close,adversarial,store_time test_flag kept_refund return_status paid_status shipping_basis,7,4,False,1,False
+d1033_new_vs_returning,new_vs_returning,natural,store_time test_flag kept_refund return_status paid_status order_count,5,0,False,1,False
+d1033_refunds_scorecard,refunds_scorecard,natural,failed_refund store_time test_flag shop_cash paid_status,6,1,False,1,False
+d1033_sale_review,sale_review,adversarial,set_pieces store_time paid_status,10,10,True,6,False
+d1033_sales_tax,sales_tax,natural,failed_refund swap addon store_time test_flag,10,8,False,2,False
+d1033_ship_speed,ship_speed,adversarial,unscanned false_fulfillment store_time test_flag paid_status,3,3,True,0,False
+d1033_welcome_codes,welcome_codes,natural,addon store_time paid_status,8,8,True,4,False
+d1034_monthly_close,monthly_close,adversarial,addon store_time test_flag return_status shipping_basis,7,4,False,2,False
+d1034_new_vs_returning,new_vs_returning,adversarial,addon store_time return_status order_count,5,0,False,5,True
+d1034_refunds_scorecard,refunds_scorecard,adversarial,store_time,6,6,True,3,False
+d1034_sale_review,sale_review,adversarial,set_pieces store_time,10,10,True,9,False
+d1034_sales_tax,sales_tax,adversarial,store_time test_flag,12,12,True,9,False
+d1034_ship_speed,ship_speed,adversarial,unscanned store_time,3,3,True,0,False
+d1034_welcome_codes,welcome_codes,natural,addon store_time,8,8,True,4,False
+d1035_card_approvals,card_approvals,adversarial,approval_status,4,0,False,4,True
+d1035_monthly_close,monthly_close,natural,store_time kept_refund return_status paid_status shipping_basis,7,4,False,2,False
+d1035_new_vs_returning,new_vs_returning,adversarial,store_time return_status paid_status order_count,5,0,False,0,False
+d1035_refunds_scorecard,refunds_scorecard,adversarial,store_time shop_cash paid_status,6,3,False,5,False
+d1035_sale_review,sale_review,adversarial,store_time paid_status,6,6,True,3,False
+d1035_sales_tax,sales_tax,adversarial,failed_refund store_time,8,8,True,6,False
+d1035_ship_speed,ship_speed,adversarial,unscanned store_time paid_status,3,3,True,0,False
+d1035_welcome_codes,welcome_codes,adversarial,addon store_time paid_status,8,8,True,4,False
+d1036_card_approvals,card_approvals,natural,approval_status,4,2,False,4,True
+d1036_monthly_close,monthly_close,natural,store_time kept_refund return_status paid_status shipping_basis,7,4,False,2,False
+d1036_new_vs_returning,new_vs_returning,natural,store_time test_flag paid_status order_count,5,0,False,1,False
+d1036_refunds_scorecard,refunds_scorecard,natural,failed_refund store_time shop_cash paid_status,6,3,False,2,False
+d1036_sale_review,sale_review,adversarial,set_pieces store_time paid_status,8,8,True,5,False
+d1036_sales_tax,sales_tax,adversarial,failed_refund swap store_time,12,12,True,2,False
+d1036_ship_speed,ship_speed,adversarial,unscanned store_time paid_status,3,3,True,0,False
+d1036_welcome_codes,welcome_codes,adversarial,addon store_time paid_status,8,8,True,4,False
+d1037_monthly_close,monthly_close,natural,store_time cancel_refund kept_refund return_status paid_status shipping_basis,7,4,False,1,False
+d1037_new_vs_returning,new_vs_returning,adversarial,store_time cancel_refund kept_refund return_status paid_status order_count,5,0,False,0,False
+d1037_refunds_scorecard,refunds_scorecard,natural,store_time cancel_refund paid_status,6,6,True,1,False
+d1037_sale_review,sale_review,adversarial,set_pieces store_time paid_status,10,10,True,5,False
+d1037_sales_tax,sales_tax,adversarial,swap store_time,10,10,True,3,False
+d1037_ship_speed,ship_speed,natural,unscanned store_time paid_status,3,3,True,0,False
+d1037_welcome_codes,welcome_codes,adversarial,store_time paid_status,8,8,True,6,False
+d1038_monthly_close,monthly_close,natural,store_time cancel_refund kept_refund return_status paid_status shipping_basis,7,6,False,1,False
+d1038_new_vs_returning,new_vs_returning,adversarial,store_time kept_refund return_status paid_status order_count,5,0,False,0,False
+d1038_refunds_scorecard,refunds_scorecard,natural,store_time cancel_refund paid_status,6,6,True,1,False
+d1038_sale_review,sale_review,adversarial,set_pieces store_time paid_status,10,10,True,5,False
+d1038_sales_tax,sales_tax,natural,store_time,12,12,True,12,True
+d1038_ship_speed,ship_speed,adversarial,unscanned store_time paid_status,3,3,True,0,False
+d1038_welcome_codes,welcome_codes,adversarial,addon store_time cancel_refund paid_status,8,8,True,4,False
+d1039_monthly_close,monthly_close,natural,store_time cancel_refund kept_refund return_status paid_status shipping_basis,7,4,False,2,False
+d1039_new_vs_returning,new_vs_returning,natural,store_time return_status paid_status order_count,5,0,False,0,False
+d1039_refunds_scorecard,refunds_scorecard,adversarial,store_time cancel_refund paid_status,6,4,False,2,False
+d1039_sale_review,sale_review,adversarial,set_pieces store_time paid_status,10,10,True,5,False
+d1039_sales_tax,sales_tax,adversarial,store_time,10,10,True,10,True
+d1039_ship_speed,ship_speed,adversarial,unscanned store_time paid_status,3,3,True,0,False
+d1039_welcome_codes,welcome_codes,natural,addon store_time paid_status,8,8,True,3,False
+d1040_monthly_close,monthly_close,adversarial,store_time return_status shipping_basis,7,4,False,2,False
+d1040_new_vs_returning,new_vs_returning,adversarial,store_time test_flag return_status order_count,5,0,False,1,False
+d1040_refunds_scorecard,refunds_scorecard,adversarial,store_time test_flag paid_status,6,6,True,2,False
+d1040_sale_review,sale_review,adversarial,store_time,8,8,True,6,False
+d1040_sales_tax,sales_tax,natural,store_time test_flag,10,10,True,8,False
+d1040_ship_speed,ship_speed,adversarial,store_time paid_status,3,3,True,2,False
+d1040_welcome_codes,welcome_codes,adversarial,,8,8,True,8,True
+d1041_card_approvals,card_approvals,adversarial,approval_status,4,0,False,4,True
+d1041_monthly_close,monthly_close,adversarial,addon store_time return_status paid_status shipping_basis,7,4,False,3,False
+d1041_new_vs_returning,new_vs_returning,adversarial,addon store_time kept_refund return_status paid_status order_count,5,0,False,0,False
+d1041_refunds_scorecard,refunds_scorecard,adversarial,store_time paid_status,6,6,True,5,False
+d1041_sale_review,sale_review,adversarial,addon store_time paid_status,6,6,True,1,False
+d1041_sales_tax,sales_tax,adversarial,addon store_time,8,5,False,8,True
+d1041_ship_speed,ship_speed,adversarial,unscanned store_time paid_status,3,3,True,0,False
+d1041_welcome_codes,welcome_codes,adversarial,addon store_time paid_status,8,8,True,2,False

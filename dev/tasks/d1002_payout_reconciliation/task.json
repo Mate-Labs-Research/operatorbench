@@ -1,0 +1,41 @@
+{
+ "id": "d1002_payout_reconciliation",
+ "split": "dev",
+ "world": 1002,
+ "store": "w1002",
+ "store_zip": "dev/stores/w1002_payments.zip",
+ "store_orders": 23837,
+ "track": "finance",
+ "family": "payout_reconciliation",
+ "title": "Card payouts that landed in October 2026",
+ "fields": [
+  {
+   "name": "deposited",
+   "type": "money"
+  },
+  {
+   "name": "card_sales_from_month_orders",
+   "type": "money"
+  },
+  {
+   "name": "card_sales_from_earlier_orders",
+   "type": "money"
+  },
+  {
+   "name": "processing_fees",
+   "type": "money"
+  },
+  {
+   "name": "refunds",
+   "type": "money"
+  },
+  {
+   "name": "chargebacks",
+   "type": "money"
+  }
+ ],
+ "draw": "natural",
+ "control": false,
+ "key": "dev/tasks/d1002_payout_reconciliation/key/answer_key.json",
+ "solution": "dev/tasks/d1002_payout_reconciliation/SOLUTION.md"
+}

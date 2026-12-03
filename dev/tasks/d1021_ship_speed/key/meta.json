@@ -1,0 +1,29 @@
+{
+ "id": "d1021_ship_speed",
+ "world": 1021,
+ "split": "dev",
+ "family": "ship_speed",
+ "title": "How fast October 2026's orders went out",
+ "tests": "Parcels taken as the records show it (TAKEN_DEF): a label with no tracking event counts from the label unless its goods were sent again because it never left; lines an app marked sent in a parcel that had already left were never sent.",
+ "track": "operations",
+ "store": "Synthetic store: Skincare brand in the US, on Central time, selling in USD; runs returns through a portal that keeps a $5.00 fee on refunds to card.",
+ "country": "US",
+ "currency": "USD",
+ "vertical": "skincare",
+ "export_at": "2026-12-02T14:52:00+00:00",
+ "orders": 22634,
+ "draw": "adversarial",
+ "trap_blind_answer": {
+  "orders": 1492,
+  "first_parcel_within_2_business_days_pct": 76.94,
+  "not_fully_sent_by_cutoff": 148
+ },
+ "trap_blind_passes": false,
+ "control": false,
+ "mechanisms_moving_answer": [
+  "unscanned",
+  "store_time",
+  "no_feed",
+  "paid_status"
+ ]
+}
